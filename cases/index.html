@@ -250,6 +250,8 @@ body[data-tab="conj"] .numsw button { white-space: nowrap; font-size: 13px; padd
 #cList .c3r.pat { padding-top: 12px; font-weight: 750; border-bottom: 1px solid var(--line); }
 #cList .c3r.pat .sp { grid-column: 1 / -1; }
 #cList .c3r.pat .n { font-weight: 500; color: var(--muted); font-size: 12.5px; }
+#cList .pl { justify-self: start; display: inline-block; padding: 1px 9px; margin-left: -9px; border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 14%, transparent); color: var(--c); }
 #cList .fam, #cList .c3k { break-inside: avoid; }
 #cList .fam + .fam, #cList .c3k + .fam, #cList .c3k + .c3k { border-top: 1px solid var(--line); }
 #cList .fam .c3r:hover { background: var(--soft); }
@@ -1257,7 +1259,7 @@ function renderConj() {
     <tr>${TS.map(t => (CJP[t.id] || ['aš', 'jis']).map(p => `<th${p === 'jis' ? ' title="jis, ji · jie, jos"' : ''}>${p}</th>`).join('')).join('')}</tr></thead>`;
   const vrow = (v, k) => `<tr class="${k ? 'fm' : 'f0'}"><td class="vc">${cseg(v.inf)}</td>${TS.map(t => v.f[t.id].map(x => `<td>${cseg(x)}</td>`).join('')).join('')}<td class="ruc">${esc(v.ru)}</td></tr>`;
   const sec = s => `<tbody><tr class="sec"><td colspan="${W}">${esc(s.end)}<span class="se">${PRS.map(([p, lt], i) => `${p === '3' ? 'jis' : esc(lt)} <b>-${esc(s.ends[i])}</b>`).join(' · ')}</span></td></tr></tbody>`;
-  const pat = (s, p, j) => `<tbody><tr class="pat" id="cp-${s.id}-${j}"><td colspan="${W}">${esc(p.lbl)}<span class="n">${p.k}</span></td></tr>${p.fams.map(f => f.map(vrow).join('')).join('')}</tbody>`;
+  const pat = (s, p, j) => `<tbody><tr class="pat" id="cp-${s.id}-${j}"><td colspan="${W}"><span class="pl">${esc(p.lbl)}</span><span class="n">${p.k}</span></td></tr>${p.fams.map(f => f.map(vrow).join('')).join('')}</tbody>`;
   if (S.cv === '3') { renderConj3(); return; }
   $('#cList').innerHTML = `<table class="cj">${head}${CJ.secs.map(s => sec(s) + s.pats.map((p, j) => pat(s, p, j)).join('')).join('')}</table>`;
 }
@@ -1269,7 +1271,7 @@ function renderConj3() {
   const fam = f => `<div class="fam">${f.map(row).join('')}</div>`;
   const lab = (p, more) => {
     const ps = p.lbl.split(' · '), n = more ? '· продолжение' : p.k;
-    return ps.length === 3 ? ps.map(x => `<span>${esc(x)}</span>`).join('') + `<span class="n">${n}</span>` : `<span class="sp">${esc(p.lbl)} <span class="n">${n}</span></span>`;
+    return ps.length === 3 ? ps.map(x => `<span class="pl">${esc(x)}</span>`).join('') + `<span class="n">${n}</span>` : `<span class="sp"><span class="pl">${esc(p.lbl)}</span> <span class="n">${n}</span></span>`;
   };
   // the label stays in one block with the first family: no label alone at the foot of a column
   const head = (s, p, j, f, more) => `<div class="c3k"${more ? '' : ` id="cp-${s.id}-${j}"`}><div class="c3r pat">${lab(p, more)}</div>${fam(f)}</div>`;
