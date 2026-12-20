@@ -4,8 +4,8 @@ Two study pages for Lithuanian (A1–A2) for Russian speakers.
 
 | Page | Link | Contents |
 |---|---|---|
-| Cases (Падежи) | https://vikingrock.github.io/lt-pages/cases/ | Case endings, questions and prepositions, with example sentences in Lithuanian and Russian, and drills |
-| Etymology (Корни слов) | https://vikingrock.github.io/lt-pages/etym/ | Quiz words in groups by root, with related Belarusian, Russian, Ukrainian and Polish words |
+| Cases (Падежи) | https://bulbahub.github.io/lt-pages/cases/ | Case endings, questions and prepositions, with example sentences in Lithuanian and Russian, and drills |
+| Etymology (Корни слов) | https://bulbahub.github.io/lt-pages/etym/ | Quiz words in groups by root, with related Belarusian, Russian, Ukrainian and Polish words |
 
 Each page is one HTML file with no build step. The etymology page loads D3 from cdnjs.
 
