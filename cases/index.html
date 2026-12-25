@@ -32,15 +32,17 @@ button { cursor: pointer; }
 .c-In { --c: var(--cIn); } .c-Vt { --c: var(--cVt); } .c-S { --c: var(--cS); }
 
 header.top { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
-.top-inner { padding: 0 16px; display: flex; align-items: flex-end; gap: 20px; }
-.tabs { display: flex; gap: 2px; }
-.numsw { margin-left: auto; align-self: center; flex: 0 0 170px; }
+.top-inner { padding: 0 16px 0 8px; display: flex; align-items: flex-end; gap: 12px; }
+.tabs { display: flex; gap: 1px; }
+/* groups: words | cases | verbs | training */
+.tabs .dv { flex: none; align-self: center; width: 1px; height: 18px; margin: 0 7px; background: var(--muted2); opacity: .55; }
+.numsw { margin-left: auto; align-self: center; flex: 0 0 138px; }
 .numsw.off { visibility: hidden; }
 .themesw { align-self: center; flex: 0 0 auto; width: 30px; height: 30px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line); background: var(--card); border-radius: 50%; color: var(--muted); cursor: pointer; }
 .themesw:hover { color: var(--text); }
 .themesw svg { width: 16px; height: 16px; }
-.tabs button { flex: 0 0 auto; border: 0; background: none; padding: 14px 12px 11px; border-bottom: 3px solid transparent;
-  font-weight: 650; font-size: 15px; line-height: 1.15; color: var(--muted); }
+.tabs button { flex: 0 0 auto; border: 0; background: none; padding: 14px 7px 12px; border-bottom: 3px solid transparent;
+  font-weight: 650; font-size: 14px; line-height: 1.15; color: var(--muted); }
 .tabs button small { display: block; font-weight: 450; font-size: 11px; }
 .tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
 
@@ -267,7 +269,7 @@ mark, .ph { background: none; color: var(--c); font-weight: 700; }
 /* «3 формы»: verb · jis present · jis past · RU, pattern blocks in 2 columns */
 #cList .c3h { position: sticky; top: var(--t1, 0); z-index: 2; background: var(--card); display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; border-bottom: 1px solid var(--line); padding-top: 9px; }
 #cList .c3c { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; align-items: start; }
-body[data-tab="conj"] .numsw button { white-space: nowrap; font-size: 13px; padding-left: 3px; padding-right: 3px; }
+body[data-tab="conj"] .numsw button { flex: 1 1 auto; white-space: nowrap; font-size: 13px; padding-left: 8px; padding-right: 8px; }
 #cList .c3r { display: grid; grid-template-columns: 175px 145px 145px minmax(0, 1fr); gap: 0 10px; padding: 3px 6px; align-items: baseline; font-size: 15.5px; line-height: 1.35; }
 #cList .c3h .c3r { font-size: 13.5px; font-weight: 750; color: var(--c); padding-bottom: 4px; }
 #cList .c3r .vc { font-weight: 650; }
@@ -399,18 +401,21 @@ table.forms td.f.na { color: var(--muted); }
 <body>
 <header class="top"><div class="top-inner">
   <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="overview">Падежи</button>
-    <button role="tab" data-tab="rules">Выбор падежа</button>
-    <button role="tab" data-tab="word">Склонение</button>
-    <button role="tab" data-tab="case">Окончания</button>
-    <button role="tab" data-tab="plural">Ед. → мн.</button>
-    <button role="tab" data-tab="adj">Прил. и мест.</button>
-    <button role="tab" data-tab="num">Числа</button>
-    <button role="tab" data-tab="gov">Управление</button>
-    <button role="tab" data-tab="tense">Времена</button>
-    <button role="tab" data-tab="conj">Глаголы</button>
-    <button role="tab" data-tab="lists">Слова</button>
-    <button role="tab" data-tab="train">Тренировка</button>
+    <button role="tab" data-tab="plural" title="Множественное число: существительные, прилагательные, местоимения">Ед. → мн.</button>
+    <button role="tab" data-tab="lists" title="Слова по темам: месяцы, дни, связки, направления, наоборот …">Слова</button>
+    <span class="dv"></span>
+    <button role="tab" data-tab="overview" title="Все 7 падежей на одном экране: когда нужны и какие окончания">Падежи</button>
+    <button role="tab" data-tab="rules" title="Какой падеж выбрать: где, куда, когда, чей, отрицание, часть; типичные ошибки">Выбор падежа</button>
+    <button role="tab" data-tab="word" title="Число + прилагательное + существительное во всех падежах; можно и одно слово">Склонение фраз</button>
+    <button role="tab" data-tab="case" title="Окончания существительных по группам; для каждого падежа — когда он нужен">Окончания сущ.</button>
+    <button role="tab" data-tab="adj" title="Прилагательные, степени сравнения, наречия, местоимения">Прил. и мест.</button>
+    <button role="tab" data-tab="num" title="Числа по падежам, порядковые числа, даты, цены, время">Числа</button>
+    <button role="tab" data-tab="gov" title="Какой падеж нужен после глагола или предлога">Глаголы и предлоги</button>
+    <span class="dv"></span>
+    <button role="tab" data-tab="tense" title="Времена и наклонения глагола по лицам">Времена</button>
+    <button role="tab" data-tab="conj" title="Список глаголов: 3 основные формы или все формы">Формы глаголов</button>
+    <span class="dv"></span>
+    <button role="tab" data-tab="train" title="Все задания: формы слов, степени, времена">Тренировка</button>
   </nav>
   <div class="seg numsw" id="numSw" title="Число для таблиц"></div>
   <button class="themesw" id="themeSw" type="button"></button>
@@ -619,7 +624,7 @@ function renderNumSw() {
   const sw = $('#numSw'), w = S.tab === 'word' ? fixState() : null;
   sw.classList.toggle('off', S.tab === 'word' ? isPhrase() : !NUM_TABS.includes(S.tab) && S.tab !== 'tense' && S.tab !== 'conj');
   if (S.tab === 'conj') {
-    sw.innerHTML = [['3', '3 формы'], ['all', 'Все формы']].map(([v, t]) => `<button data-v="${v}" aria-pressed="${S.cv === v}">${t}</button>`).join('');
+    sw.innerHTML = [['3', '3 формы'], ['all', 'Все']].map(([v, t]) => `<button data-v="${v}" aria-pressed="${S.cv === v}">${t}</button>`).join('');
     sw.querySelectorAll('button').forEach(b => b.onclick = () => { S.cv = b.dataset.v; save(); renderNumSw(); renderConj(); stickConj(); });
     return;
   }
