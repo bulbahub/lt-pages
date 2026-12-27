@@ -6,11 +6,13 @@ const PASS = 60;
 // task id: [number in the part, first question number, number of points]
 const TASKS = {
   l1: [1, 1, 5], l2: [2, 6, 5], l3: [3, 11, 5], l4: [4, 16, 5],
-  r1: [1, 1, 6], r2: [2, 7, 6], r3: [3, 13, 6], r4: [4, 19, 5], r5: [5, 24, 7], r6: [6, 31, 5], r7: [7, 36, 5], w1: [8, 0, 5], w2: [9, 0, 5]
+  r1: [1, 1, 6], r2: [2, 7, 6], r3: [3, 13, 6], r4: [4, 19, 5], r5: [5, 24, 7], r6: [6, 31, 5], r7: [7, 36, 5], r8: [8, 41, 6], w1: [9, 0, 5], w2: [10, 0, 5],
+  l5: [1, 1, 5], l6: [2, 6, 5], r9: [3, 11, 6], r10: [4, 17, 5], r11: [5, 22, 6], r12: [6, 28, 6], r13: [7, 34, 6], r14: [8, 40, 6], w3: [9, 0, 5]
 };
 const PARTS = {
   k: { name: 'Klausymas', head: 'I sandas. Klausymas', min: 30, max: 20, tasks: ['l1', 'l2', 'l3', 'l4'], info: 'Klausymo sandą sudaro 4 užduotys. 30 min.; 20 taškų.' },
-  s: { name: 'Skaitymas ir rašymas', head: 'II sandas. Skaitymas ir rašymas', min: 90, max: 50, tasks: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'w1', 'w2'], info: 'Skaitymo ir rašymo sandą sudaro 9 užduotys. 1 val. 30 min.; 50 taškų: skaitymas – 40, rašymas – 10.' },
+  s: { name: 'Skaitymas ir rašymas', head: 'II sandas. Skaitymas ir rašymas', min: 90, max: 56, tasks: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6', 'r7', 'r8', 'w1', 'w2'], info: 'Skaitymo ir rašymo sandą sudaro 10 užduočių. 1 val. 30 min.; 56 taškai: skaitymas – 46, rašymas – 10.' },
+  p: { name: 'Papildomos užduotys', head: 'Papildomos užduotys', min: 90, max: 50, tasks: ['l5', 'l6', 'r9', 'r10', 'r11', 'r12', 'r13', 'r14', 'w3'], info: 'Tokių užduočių yra kituose oficialiuose NŠA testuose. 9 užduotys. 1 val. 30 min.; 50 taškų: klausymas – 10, skaitymas – 35, rašymas – 5.' },
   b: { name: 'Kalbėjimas' }, z: { name: 'Žodžiai' }
 };
 
@@ -26,21 +28,24 @@ const tidy = s => String(s || '').toLowerCase().trim().replace(/[.,!?;:]+$/, '')
 const rightOf = (e, t, i) => ({
   l1: () => e.l1.items[i].a, l2: () => e.l2.items[i].a, l3: () => e.l3.items[i].a, l4: () => e.l4.items[i][1],
   r1: () => e.r1.items[i].a, r2: () => e.r2.a[i + 1], r3: () => e.r3.items[i][1], r4: () => e.r4.a[i + 1],
-  r5: () => e.r5.gaps[i + 1][1], r6: () => e.r6.items[i][1] ? 0 : 1, r7: () => e.r7.items[i].a
+  r5: () => e.r5.gaps[i + 1][1], r8: () => e.r8.gaps[i + 1][1], r6: () => e.r6.items[i][1] ? 0 : 1, r7: () => e.r7.items[i].a,
+  l5: () => e.l5.a[i + 1], l6: () => e.l6.items[i][1] ? 0 : 1, r9: () => i + 1, r10: () => e.r10.a[i + 1], r11: () => e.r11.items[i][1],
+  r12: () => e.r12.gaps[i + 1], r13: () => e.r13.items[i].a, r14: () => e.r14.gaps[i + 1][1]
 }[t]());
 function isRight(e, t, i) {
   const v = st(e.n).a[t + '-' + (i + 1)], k = rightOf(e, t, i);
-  return t === 'l4' ? k.some(x => plain(tidy(x)) === plain(tidy(v))) : v === k;
+  return Array.isArray(k) ? k.some(x => plain(tidy(x)) === plain(tidy(v))) : v === k;
 }
 const has = v => v !== undefined && String(v).trim() !== '';
 const isW = t => t[0] === 'w';
+const WORDS = { w2: [20, 30], w3: [25, 30] };
 function score(e, t) {
   if (isW(t)) return st(e.n).g[t];
   let n = 0; for (let i = 0; i < TASKS[t][2]; i++) n += isRight(e, t, i); return n;
 }
 function empty(e, t) {
   const a = st(e.n).a;
-  if (t === 'w2') return has(a.w2) ? 0 : 1;
+  if (WORDS[t]) return has(a[t]) ? 0 : 1;
   let n = 0; for (let i = 1; i <= TASKS[t][2]; i++) n += !has(a[t + '-' + i]); return n;
 }
 function result(e, p) {
@@ -68,7 +73,7 @@ const legend = a => `<ul class="legend">${a.map((x, i) => `<li><b>${ABC[i]}.</b>
 const egLetter = v => `<div class="eg">Pavyzdys: <b>${v}</b></div>`;
 
 function abcRows(e, t, ex, items) {
-  const row = (q, i) => `<div class="q"><span class="no">${i ? TASKS[t][1] + i - 1 : 0}.</span><div>${esc(q.q)}${i ? '' : ' <span class="eg">(pavyzdys)</span>'}</div>
+  const row = (q, i) => `<div class="q"><span class="no">${i ? TASKS[t][1] + i - 1 : 0}.</span><div>${esc(q.q)}${q.lead ? `<br><b>${esc(q.lead)}:</b>` : ''}${i ? '' : ' <span class="eg">(pavyzdys)</span>'}</div>
     <div class="opts">${q.o.map((o, v) => i ? radio(e, t, i, v, 'opt', `<b>${ABC[v]}.</b><span>${esc(o)}</span>`)
       : `<div class="opt eg"><span><b>${ABC[v]}.</b><span>${v === q.a ? `<u><b>${esc(o)}</b></u>` : esc(o)}</span></span></div>`).join('')}</div></div>`;
   return row(ex, 0) + items.map((q, i) => row(q, i + 1)).join('');
@@ -88,15 +93,25 @@ const TXT = {
   r5: e => `Perskaitykite ${e.r5.from} laišką. Kiekvienam 24–30 punktui parinkite tinkamą žodžio formą.`,
   r6: () => 'Perskaitykite pokalbį. Pažymėkite, kurie 31–35 teiginiai yra teisingi, kurie – neteisingi.',
   r7: e => `Perskaitykite tekstą apie ${e.r7.about}. Pažymėkite teisingą atsakymą – A, B ar C.`,
+  r8: () => 'Perskaitykite tekstą. Kiekvienam 41–46 punktui parinkite tinkamą variantą.',
   w1: () => 'Perskaitykite skelbimą ir užpildykite anketą.',
-  w2: e => `${e.w2.task} Parašykite ${e.w2.what} (20–30 žodžių) ir nurodykite:`
+  w2: e => `${e.w2.task} Parašykite ${e.w2.what} (20–30 žodžių) ir nurodykite:`,
+  l5: e => `Šioje užduotyje girdėsite pokalbį apie ${e.l5.about}. Perskaitykite abu sąrašus. Atsakymų yra daugiau. Pokalbį girdėsite du kartus. Prie 1–5 punktų pažymėkite teisingo atsakymo raidę A–G.`,
+  l6: e => `Šioje užduotyje girdėsite ${e.l6.about}. Perskaitykite 6–10 teiginius. Įrašą girdėsite du kartus. Pažymėkite, kurie teiginiai yra teisingi, kurie – neteisingi.`,
+  r9: () => 'Perskaitykite laiškus. Kiekvienam 11–16 tarpui parinkite kortelę su tinkamu žodžiu. Kortelių yra daugiau.',
+  r10: e => `Sudarykite dialogą. ${e.r10.ask} Prie 17–21 punktų pasirinkite tinkamo atsakymo raidę A–G. Viena fraze yra daugiau.`,
+  r11: e => ({ ad: 'Perskaitykite skelbimus A, B ir C. Kuriame skelbime yra ši informacija?', msg: 'Perskaitykite draugų žinutes A, B ir C. Apie kurį draugą arba draugę yra šis teiginys?', film: 'Perskaitykite filmų aprašymus A, B ir C. Apie kurį filmą yra šis teiginys?' }[e.r11.kind]),
+  r12: () => 'Perskaitykite laiškus. Į kiekvieną 28–33 tarpą įrašykite vieną tinkamą žodį.',
+  r13: () => 'Perskaitykite 34–39 tekstus. Pažymėkite, kuris teiginys – A, B ar C – yra teisingas.',
+  r14: () => 'Perskaitykite laišką. Kiekvienam 40–45 tarpui parinkite tinkamą žodį.',
+  w3: e => `Pažiūrėkite į paveikslėlį. ${e.w3.task} (25–30 žodžių) ir nurodykite:`
 };
 const gradeRow = (e, t, hint) => {
   const g = st(e.n).g[t];
   return `<div class="act"><b>Įvertinkite patys:</b> ${[0, 1, 2, 3, 4, 5].map(v => `<button class="mini${g === v ? ' pri' : ''}" data-grade="${t}" data-v="${v}" aria-pressed="${g === v}">${v}</button>`).join('')}</div><p class="muted small">${hint}</p>`;
 };
 const wordCount = s => (String(s || '').trim().match(/\S*[\p{L}\d]\S*/gu) || []).length;
-const wcText = n => `Žodžių: ${n}` + (n >= 20 && n <= 30 ? ' ✓' : ' (reikia 20–30)');
+const wcText = (n, [min, max]) => `Žodžių: ${n}` + (n >= min && n <= max ? ' ✓' : ` (reikia ${min}–${max})`);
 
 const BODY = {
   l1: e => `<div class="two"><div>${[e.l1.ex, ...e.l1.items].map((q, i) => `<div class="li"><span class="no">${i}.</span><div>
@@ -105,14 +120,11 @@ const BODY = {
       <div class="tiles">${q.o.map((o, v) => i ? radio(e, 'l2', i, v, 'tile', optHtml(o, v)) : `<div class="tile"><span${v === q.a ? ' style="border-color:var(--ok);background:var(--ok-soft)"' : ''}>${optHtml(o, v)}</span></div>`).join('')}</div>${script(e, 'l2', q.s)}</div>`).join(''),
   l3: e => `<p>${clip('l3')}</p>` + abcRows(e, 'l3', e.l3.ex, e.l3.items) + script(e, 'l3', e.l3.s),
   l4: e => {
-    const s = st(e.n);
     return `<p>${clip('l4')}</p><h3 style="text-align:center">${esc(e.l4.title)}</h3>` +
       `<div class="li"><span class="no">0.</span><div>${esc(e.l4.ex[0])} <u><b>${esc(e.l4.ex[1])}</b></u>${tail(e.l4.ex[2])} <span class="eg">(pavyzdys)</span></div></div>` +
       e.l4.items.map((q, i) => {
-        const id = 'l4-' + (i + 1), v = s.a[id] || '', done = s.c.l4, ok = done && isRight(e, 'l4', i);
-        const exact = q[1].some(x => tidy(x) === tidy(v));
-        return `<div class="li"><span class="no">${i + 16}.</span><div>${esc(q[0])} <input type="text" class="fill${done ? (ok ? ' okv' : ' badv') : ''}" data-text="${id}" value="${esc(v)}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${i + 16} punktas"${done ? ' disabled' : ''}>${tail(q[2])}
-          ${done && (!ok || !exact) ? `<span class="fix">${ok ? 'Rašyba: ' : ''}${esc(q[1].join(' / '))}</span>` : ''}</div></div>`;
+        const [input, fix] = typed(e, 'l4', i);
+        return `<div class="li"><span class="no">${i + 16}.</span><div>${esc(q[0])} ${input}${tail(q[2])} ${fix}</div></div>`;
       }).join('') + script(e, 'l4', e.l4.s);
   },
   r1: e => abcRows(e, 'r1', e.r1.ex, e.r1.items),
@@ -124,30 +136,62 @@ const BODY = {
       e.r3.items.map((q, i) => `<div class="st"><span class="no">${i + 13}.</span><span>${esc(q[0])}</span>${chips(e, 'r3', i + 1, ['A', 'B'])}</div>`).join('');
   },
   r4: e => matchBody(e, 'r4', e.r4.signs, e.r4.desc, e.r4.a, w => `<span class="sign">${esc(w)}</span>`),
-  r5: e => {
-    const g = e.r5.gaps, done = st(e.n).c.r5;
-    const html = e.r5.text.split('\n').map(p => `<div>${esc(p).replace(/\{(\d)\}/g, (_, i) => +i
-      ? `<span class="gap"><b>${23 + +i}</b>${g[i][0].map((o, v) => radio(e, 'r5', +i, v, 'chip', esc(o))).join('')}</span>`
-      : `<span class="gap"><b>0</b> <u><b>${esc(g[0][0][g[0][1]])}</b></u></span>`) || '&nbsp;'}</div>`).join('');
-    return `<p class="eg">Pavyzdys (0): ${g[0][0].map((o, v) => v === g[0][1] ? `<u><b>${esc(o)}</b></u>` : esc(o)).join(' / ')}</p><div class="letter">${html}</div>` +
-      (done ? `<h3>Kodėl taip?</h3><ul class="why">${g.slice(1).map((x, i) => `<li><b>${24 + i}.</b> ${isRight(e, 'r5', i) ? '✓' : '<span class="bad-t">✗</span>'} ${esc(x[2])}</li>`).join('')}</ul>` : '');
-  },
+  r5: e => gapBody(e, 'r5'),
   r6: e => `<div class="text">${e.r6.s.map(([n, t]) => `<p><b>${esc(n)}:</b> ${esc(t)}</p>`).join('')}</div>
       <div class="st eg"><span class="no">0.</span><span>${esc(e.r6.ex[0])}</span><span>Pavyzdys: <b>${e.r6.ex[1] ? 'teisingas' : 'neteisingas'}</b></span></div>` +
       e.r6.items.map((q, i) => `<div class="st"><span class="no">${i + 31}.</span><span>${esc(q[0])}</span>${chips(e, 'r6', i + 1, ['Teisingas', 'Neteisingas'])}</div>`).join(''),
   r7: e => `<div class="text"><h3 style="margin-top:0;text-align:center">${esc(e.r7.title)}</h3>${e.r7.p.map(x => `<p>${esc(x)}</p>`).join('')}</div>` + abcRows(e, 'r7', e.r7.ex, e.r7.items),
+  r8: e => gapBody(e, 'r8'),
   w1: e => {
     const s = st(e.n), done = s.c.w1;
     return adHtml(e.w1) + `<h3 style="text-align:center">${esc(e.w1.title)}</h3><div class="form">${e.w1.q.map((q, i) => `<label for="w1-${i}"><b>${i}.</b> ${esc(q)}</label>
       <input type="text" id="w1-${i}" data-text="w1-${i}" value="${esc(s.a['w1-' + i] || '')}" autocomplete="off" spellcheck="false"${done ? ' readonly' : ''}>${done ? `<div class="m">${esc(e.w1.model[i])}</div>` : ''}`).join('')}</div>` +
       (done ? gradeRow(e, 'w1', 'Žalias tekstas – atsakymų pavyzdžiai. Siūlomas vertinimas: 1 taškas už kiekvieną aiškų atsakymą (1–5 klausimai).') : '');
   },
-  w2: e => {
-    const s = st(e.n), done = s.c.w2;
-    return `<ul>${e.w2.bullets.map(b => `<li><b>${esc(b)}</b></li>`).join('')}</ul><textarea data-text="w2" spellcheck="false" aria-label="Jūsų tekstas"${done ? ' readonly' : ''}>${esc(s.a.w2 || '')}</textarea><p class="muted small" id="wc">${wcText(wordCount(s.a.w2))}</p>` +
-      (done ? `<div class="model"><b>Teksto pavyzdys</b><p>${esc(e.w2.model)}</p></div>` + gradeRow(e, 'w2', 'Siūlomas vertinimas: po 1 tašką už kiekvieną punktą ir iki 2 taškų už taisyklingą kalbą.') : '');
-  }
+  w2: e => textBody(e, 'w2'),
+  l5: e => `<p>${clip('l5')}</p><h3>${esc(e.l5.q)}</h3>` + matchBody(e, 'l5', e.l5.who, e.l5.opts, e.l5.a, esc) + script(e, 'l5', e.l5.s),
+  l6: e => `<p>${clip('l6')}</p>` + pickRows(e, 'l6', ['Teisingas', 'Neteisingas'], e.l6.ex[1] ? 'teisingas' : 'neteisingas') + script(e, 'l6', e.l6.s),
+  r9: e => {
+    const C = e.r9.cards, s = st(e.n), done = s.c.r9, list = C.map((_, i) => i).sort((x, y) => C[x].localeCompare(C[y], 'lt'));
+    return `<div class="cards">${list.map(i => `<span data-card="${i}">${esc(C[i])}</span>`).join('')}</div>` + letters2(e.r9.l, i => {
+      if (!i) return `<u><b>${esc(C[0])}</b></u>`;
+      const my = s.a['r9-' + i], ok = done && my === i;
+      return `<select data-gap="r9-${i}" aria-label="${i + 10} tarpas"${done ? ` disabled class="${ok ? 'okv' : 'badv'}"` : ''}><option value="">…</option>${list.filter(x => x).map(x => `<option value="${x}"${my === x ? ' selected' : ''}>${esc(C[x])}</option>`).join('')}</select>${done && !ok ? ` <span class="fix">${esc(C[i])}</span>` : ''}`;
+    }, TASKS.r9[1]) + whyHtml(e, 'r9', e.r9.why);
+  },
+  r10: e => {
+    const { who, q, opts, a } = e.r10, done = st(e.n).c.r10;
+    return `<div class="two"><div>${q.map((line, i) => `<p class="say"><b>${esc(who[0])}:</b> ${esc(line)}</p>` + (i > 5 ? '' : `<div class="li"><span class="no">${i ? i + 16 : 0}.</span><div><b>${esc(who[1])}:</b> ${i ? chips(e, 'r10', i, letters(7)) : `<span class="eg"><b>${ABC[a[0]]}</b> – ${esc(opts[a[0]])}</span>`}${i && done ? `<div class="fix">${ABC[a[i]]} – ${esc(opts[a[i]])}</div>` : ''}</div></div>`)).join('')}</div>${legend(opts)}</div>`;
+  },
+  r11: e => `<div class="three">${e.r11.t.map(([h, x], i) => `<div class="note"><h3>${ABC[i]}. ${esc(h)}</h3><p>${esc(x)}</p></div>`).join('')}</div>` + pickRows(e, 'r11', letters(3), ABC[e.r11.ex[1]]),
+  r12: e => letters2(e.r12.l, i => i ? typed(e, 'r12', i - 1, ' short').join(' ') : `<u><b>${esc(e.r12.gaps[0][0])}</b></u>`, TASKS.r12[1]) + whyHtml(e, 'r12', e.r12.why),
+  r13: e => abcRows(e, 'r13', e.r13.ex, e.r13.items),
+  r14: e => gapBody(e, 'r14'),
+  w3: e => textBody(e, 'w3')
 };
+// One text field: [the field, the right answer when it is needed after the check]
+function typed(e, t, i, cls = '') {
+  const s = st(e.n), id = `${t}-${i + 1}`, v = s.a[id] || '', done = s.c[t], k = rightOf(e, t, i), ok = done && isRight(e, t, i), exact = k.some(x => tidy(x) === tidy(v));
+  return [`<input type="text" class="fill${cls}${done ? (ok ? ' okv' : ' badv') : ''}" data-text="${id}" value="${esc(v)}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${TASKS[t][1] + i} punktas"${done ? ' disabled' : ''}>`,
+    done && (!ok || !exact) ? `<span class="fix">${ok ? 'Rašyba: ' : ''}${esc(k.join(' / '))}</span>` : ''];
+}
+const pickRows = (e, t, labels, eg) => `<div class="st eg"><span class="no">0.</span><span>${esc(e[t].ex[0])}</span><span>Pavyzdys: <b>${eg}</b></span></div>` +
+  e[t].items.map((q, i) => `<div class="st"><span class="no">${TASKS[t][1] + i}.</span><span>${esc(q[0])}</span>${chips(e, t, i + 1, labels)}</div>`).join('');
+const letters2 = (l, gap, from) => `<div class="two">${l.map(x => `<div class="letter">${x.split('\n').map(p => `<div>${esc(p).replace(/\{(\d)\}/g, (_, i) => `<span class="gap"><b>${+i && from - 1 + +i}</b> ${gap(+i)}</span>`)}</div>`).join('')}</div>`).join('')}</div>`;
+const whyHtml = (e, t, w) => st(e.n).c[t] ? `<h3>Kodėl taip?</h3><ul class="why">${w.map((x, i) => `<li><b>${TASKS[t][1] + i}.</b> ${isRight(e, t, i) ? '✓' : '<span class="bad-t">✗</span>'} ${esc(x)}</li>`).join('')}</ul>` : '';
+function textBody(e, t) {
+  const s = st(e.n), done = s.c[t], w = e[t], more = 5 - w.bullets.length;
+  return (w.pic ? `<a class="one" href="pics/${w.pic}.jpg" target="_blank"><img src="pics/${w.pic}.jpg" alt="Paveikslėlis"></a>` : '') +
+    `<ul>${w.bullets.map(b => `<li><b>${esc(b)}</b></li>`).join('')}</ul><textarea data-text="${t}" spellcheck="false" aria-label="Jūsų tekstas"${done ? ' readonly' : ''}>${esc(s.a[t] || '')}</textarea><p class="muted small" id="wc">${wcText(wordCount(s.a[t]), WORDS[t])}</p>` +
+    (done ? `<div class="model"><b>Teksto pavyzdys</b><p>${esc(w.model)}</p></div>` + gradeRow(e, t, `Siūlomas vertinimas: po 1 tašką už kiekvieną punktą ir iki ${more} ${more > 1 ? 'taškų' : 'taško'} už taisyklingą kalbą.`) : '');
+}
+function gapBody(e, t) {
+  const g = e[t].gaps, from = TASKS[t][1];
+  const html = e[t].text.split('\n').map(p => `<div>${esc(p).replace(/\{(\d)\}/g, (_, i) => +i
+    ? `<span class="gap"><b>${from - 1 + +i}</b>${g[i][0].map((o, v) => radio(e, t, +i, v, 'chip', esc(o))).join('')}</span>`
+    : `<span class="gap"><b>0</b> <u><b>${esc(g[0][0][g[0][1]])}</b></u></span>`) || '&nbsp;'}</div>`).join('');
+  return `<p class="eg">Pavyzdys (0): ${g[0][0].map((o, v) => v === g[0][1] ? `<u><b>${esc(o)}</b></u>` : esc(o)).join(' / ')}</p><div class="letter">${e[t].title ? `<h3>${esc(e[t].title)}</h3>` : ''}${html}</div>` + whyHtml(e, t, g.slice(1).map(x => x[2]));
+}
 function tail(s) { return s ? (/^[.,!?]/.test(s) ? '' : ' ') + esc(s) : ''; }
 const adHtml = x => `<div class="ad"><span class="i">${x.icon}</span><div>${x.ad.map(l => `<p>${esc(l)}</p>`).join('')}</div></div>`;
 function matchBody(e, t, items, desc, keys, show) {
@@ -165,7 +209,7 @@ function totalHtml(e, p) {
   const wait = P.tasks.filter(t => isW(t) && s.c[t] && s.g[t] === undefined).length;
   const verdict = !r.full ? '' : pct(r) >= PASS ? `<p class="ok-t">Išlaikyta: ${pct(r)} % (reikia ${PASS} %).</p>` : `<p class="bad-t">Dar neišlaikyta: ${pct(r)} % (reikia ${PASS} %).</p>`;
   return `<section class="card" id="total"><h2>Rezultatas <small>${P.name}</small></h2>
-    <p style="margin-top:8px"><b>${r.pts} / ${r.max}</b>${left ? ` <span class="muted">– nepatikrintų užduočių: ${left}</span>` : ''}${wait ? ` <span class="muted">– įvertinkite rašymo užduotis (8 ir 9)</span>` : ''}</p>${verdict}
+    <p style="margin-top:8px"><b>${r.pts} / ${r.max}</b>${left ? ` <span class="muted">– nepatikrintų užduočių: ${left}</span>` : ''}${wait ? ` <span class="muted">– įvertinkite rašymo užduotis (${P.tasks.filter(isW).map(t => TASKS[t][0]).join(' ir ')})</span>` : ''}</p>${verdict}
     <div class="act">${left ? `<button class="pri" data-checkall="${p}">Tikrinti visą dalį</button>` : ''}<button data-resetall="${p}">Pradėti dalį iš naujo</button></div></section>`;
 }
 
@@ -197,8 +241,8 @@ function homeHtml() {
     return `<div class="l"><span>${PARTS[p].name}</span><span>${v}</span></div>`;
   };
   return `<h1>A2 egzaminai: ${EXAMS.length} variantų</h1>
-    <p>Kiekvieną egzaminą sudaro klausymas (30 min., 20 taškų), skaitymas ir rašymas (1 val. 30 min., 50 taškų) ir kalbėjimas. Kiekvienoje dalyje surinkite bent ${PASS} % taškų. Atsakymai lieka šioje naršyklėje.</p>
-    <div class="grid" style="margin-top:16px">${EXAMS.map(e => `<a class="ex" href="#${e.n}-k"><div class="t"><span>${e.icon}</span><span>${e.n}. ${esc(e.title)}</span></div>${line(e, 'k')}${line(e, 's')}<div class="l"><span>Kalbėjimas</span><span>${st(e.n).c.b ? '<span class="ok-t">atlikta</span>' : '–'}</span></div></a>`).join('')}</div>`;
+    <p>Kiekvieną egzaminą sudaro klausymas (30 min., 20 taškų), skaitymas ir rašymas (1 val. 30 min., 56 taškai), papildomos užduotys (1 val. 30 min., 50 taškų) ir kalbėjimas. Papildomos užduotys – tai užduočių tipai iš kitų oficialių NŠA testų. Kiekvienoje dalyje surinkite bent ${PASS} % taškų. Atsakymai lieka šioje naršyklėje.</p>
+    <div class="grid" style="margin-top:16px">${EXAMS.map(e => `<a class="ex" href="#${e.n}-k"><div class="t"><span>${e.icon}</span><span>${e.n}. ${esc(e.title)}</span></div>${line(e, 'k')}${line(e, 's')}${line(e, 'p')}<div class="l"><span>Kalbėjimas</span><span>${st(e.n).c.b ? '<span class="ok-t">atlikta</span>' : '–'}</span></div></a>`).join('')}</div>`;
 }
 function topHtml() {
   if (!cur) return '';
@@ -206,15 +250,17 @@ function topHtml() {
     <nav class="tabs">${Object.entries(PARTS).map(([k, p]) => `<a href="#${cur.n}-${k}"${k === tab ? ' class="on" aria-current="page"' : ''}>${p.name}</a>`).join('')}</nav></div>`;
 }
 function render() {
-  const m = location.hash.match(/^#(\d+)-([ksbz])$/), e = m && EXAMS.find(x => x.n === +m[1]);
+  const m = location.hash.match(/^#(\d+)-([kspbz])$/), e = m && EXAMS.find(x => x.n === +m[1]);
   stop(); clearPrep(); cur = e || null; tab = e ? m[2] : 'k';
   document.title = e ? `${e.n}. ${e.title} – A2 egzaminai` : 'A2 egzaminai';
   $('#top').innerHTML = topHtml(); $('#top').hidden = !e;
   $('#main').innerHTML = !e ? homeHtml() : tab === 'b' ? speakHtml(e) : tab === 'z' ? wordsHtml(e)
     : `<h1>${PARTS[tab].head}</h1><p class="muted">${PARTS[tab].info}</p>` + PARTS[tab].tasks.map(t => taskHtml(e, t)).join('') + totalHtml(e, tab);
-  scrollTo(0, 0); tick();
+  $('.tabs .on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+  scrollTo(0, 0); tick(); markCards();
 }
-function redraw(t) { $('#' + t).outerHTML = taskHtml(cur, t); $('#total').outerHTML = totalHtml(cur, tab); tick(); }
+function redraw(t) { $('#' + t).outerHTML = taskHtml(cur, t); $('#total').outerHTML = totalHtml(cur, tab); tick(); markCards(); }
+function markCards() { const used = ['0', ...$$('select[data-gap]').map(x => x.value)]; $$('[data-card]').forEach(x => x.classList.toggle('used', used.includes(x.dataset.card))); }
 
 /* ---------- timer ---------- */
 const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
@@ -289,11 +335,18 @@ document.addEventListener('click', ev => {
 document.addEventListener('change', ev => {
   const x = ev.target;
   if (x.type === 'radio' && cur) { st(cur.n).a[x.name] = +x.value; save(); }
+  if (x.dataset.gap) {
+    const a = st(cur.n).a, v = x.value;
+    // One card fits one gap: take it out of the gap that had it.
+    if (v) $$('select[data-gap]').filter(o => o !== x && o.value === v).forEach(o => { o.value = ''; delete a[o.dataset.gap]; });
+    if (v) a[x.dataset.gap] = +v; else delete a[x.dataset.gap];
+    save(); markCards();
+  }
   if (x.id === 'showq') { db.hideq = !x.checked; save(); $('#speak').classList.toggle('hideq', db.hideq); }
 });
 document.addEventListener('input', ev => {
   const id = ev.target.dataset.text; if (!id || !cur) return;
-  st(cur.n).a[id] = ev.target.value; save(); if (id === 'w2') $('#wc').textContent = wcText(wordCount(ev.target.value));
+  st(cur.n).a[id] = ev.target.value; save(); if (WORDS[id]) $('#wc').textContent = wcText(wordCount(ev.target.value), WORDS[id]);
 });
 addEventListener('hashchange', render);
 render();

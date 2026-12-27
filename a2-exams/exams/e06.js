@@ -155,6 +155,15 @@ r7: {
     { q: 'Jeigu pasiklydote, reikia', o: ['laukti vienoje vietoje.', 'bėgti prie kelio.', 'garsiai dainuoti.'], a: 0 }
   ]
 },
+r8: {
+  title: 'Gandras – Lietuvos paukštis',
+  text: `Gandras yra Lietuvos nacionalinis paukštis. Jis baltas su juodais sparnais, o jo kojos ilgos ir raudonos. Pavasarį gandrai grįžta iš {0} kraštų. Dažniausiai jie atskrenda kovo {1}. Žmonės džiaugiasi, kai pamato pirmą gandrą.
+
+Gandrai mėgsta gyventi šalia {2}. Savo lizdą jie stato {3} medyje arba ant stulpo. Gandrai gaudo varles, peles ir {4} vabzdžius. Vasarą jie visą dieną neša maistą {5} gandriukams.
+
+Rugpjūčio pabaigoje gandrai, {6} vasarą gyveno Lietuvoje, vėl skrenda į Afriką. Kelionė ilga ir sunki, bet kitais metais jie dažnai grįžta į tą patį lizdą.`,
+  gaps: [[['šilti', 'šiltų', 'šiltus'], 1, 'iš kokių kraštų? → iš šiltų'], [['mėnuo', 'mėnesio', 'mėnesį'], 2, 'kada? → kovo mėnesį'], [['žmonės', 'žmonių', 'žmones'], 1, 'šalia ko? → šalia žmonių'], [['aukštas', 'aukštą', 'aukštame'], 2, 'kokiame medyje? → aukštame'], [['didelius', 'dideli', 'didelių'], 0, 'gaudo kokius vabzdžius? → didelius'], [['maži', 'mažiems', 'mažus'], 1, 'neša kam? → mažiems gandriukams'], [['kurie', 'kuriuos', 'kurių'], 0, 'gandrai gyveno → kurie']]
+},
 w1: {
   icon: '🐾', ad: ['Gyvūnų prieglauda „Letenėlė“ ieško savanorių!', 'Padėkite mums vedžioti šunis ir maitinti kates.', 'Savanorio anketa: letenele.lt'], title: 'SAVANORIO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kur jūs gyvenate?', 'Ar turite arba turėjote gyvūnų?', 'Kodėl norite padėti prieglaudai?', 'Ką galite daryti prieglaudoje?', 'Kiek valandų per savaitę galite dirbti?'],
@@ -164,6 +173,133 @@ w2: {
   task: 'Dingo jūsų katė.', what: 'skelbimą',
   bullets: ['kada ir kur ji dingo;', 'kaip ji atrodo;', 'ką turi daryti žmogus, kuris ją rado.'],
   model: 'Dėmesio! Vakar, sekmadienį, Antakalnio gatvėje dingo mūsų katė Micė. Ji pilka, viena koja balta, akys žalios. Jeigu ją radote, prašome paskambinti telefonu +37061234567. Labai laukiame! Ivanas ir Irina'
+},
+// Papildomos užduotys
+l5: {
+  about: 'draugų gyvūnus', q: 'Kokį gyvūną kas turi?',
+  who: ['Eglė', 'Justinas', 'Povilas', 'Renata', 'Silvija', 'Ramūnas'],
+  opts: ['arklys', 'triušis', 'katė', 'šuo', 'vėžlys', 'papūga', 'žuvytės'], a: [2, 6, 3, 1, 5, 0],
+  s: `F Labas, Justinai. Einu pas gyvūnų gydytoją: mano katė nieko nevalgo.
+M Labas, Egle. Vargšė katė! O aš einu pirkti maisto savo žuvytėms.
+F Žuvytėms? Aš galvojau, kad tu nori šuns.
+M Norėjau, bet mano butas per mažas. Šunį nusipirko Povilas. Jis gyvena name su sodu.
+F O mano sesuo Renata turi triušį. Jis baltas ir labai gražus, bet suvalgė visas mano gėles!
+M Oi! O ar girdėjai Silvijos papūgą? Ji kiekvieną rytą sako „labas vakaras“!
+F Girdėjau! Labai juokinga. O ar žinai, kad Ramūnas nusipirko arklį?
+M Arklį? Bet jis gyvena mieste!
+F Arklys gyvena kaime, pas jo tėvus. Ramūnas ten važiuoja kiekvieną savaitgalį.
+M Įdomu. Mano sūnus labai nori vėžlio. Jis sako, kad vėžliai gyvena šimtą metų.
+F Vėžlys? Su juo net pažaisti negalima. Nepirk!
+M Gerai, dar pagalvosiu. Tegul tavo katė greičiau pasveiksta!
+F Ačiū! Iki!`
+},
+l6: {
+  about: 'radijo pokalbį apie bites mieste',
+  ex: ['Algirdo bitės gyvena ant viešbučio.', 1],
+  items: [
+    ['Viešbučio svečiams bitės yra pavojingos.', 0],
+    ['Mieste bitės randa daug maisto.', 1],
+    ['Viešbučio svečiai gali valgyti šio medaus.', 1],
+    ['Šio medaus galima nusipirkti.', 0],
+    ['Vaikams pamatyti bičių negalima.', 0]
+  ],
+  s: `F Mūsų svečias Algirdas augina bites miesto centre, ant viešbučio stogo! Algirdai, ar tai ne pavojinga?
+M Ne, mano bitės labai ramios. Per trejus metus jos įgėlė tik man, o viešbučio svečiams – niekada.
+F O ar bitės mieste randa maisto?
+M Taip, net daugiau negu kaime! Parkuose ir soduose visą vasarą yra gėlių.
+F Koks yra miesto medus?
+M Labai skanus! Pernai turėjome šimtą kilogramų. Viešbutis jo duoda svečiams per pusryčius.
+F Ar galima jo nusipirkti?
+M Deja, ne. Medaus per mažai, todėl jo neparduodame.
+F Gaila! O ar galima ateiti ir pamatyti bites?
+M Taip, kiekvieną pirmadienį pas mus ateina vaikai iš mokyklų. Aš jiems viską parodau ir papasakoju.`
+},
+r9: {
+  l: [
+    'Sveika, Jolanta,\nsavaitgalį važiuojame į {0}. Ar gali maitinti mūsų katiną? Jo maistas yra {1} šaldytuvo. Katinas valgo du kartus {2} dieną. Tik neduok {3} pieno!\nTadas',
+    'Labas, Tadai,\ngerai, ateisiu ir ryte, {4} vakare. Ar galiu ateiti {5} dukra? Ji labai myli gyvūnus, {6} namie mes jų neturime.\nJolanta'
+  ],
+  cards: ['kaimą', 'ant', 'per', 'jam', 'ir', 'su', 'bet', 'kad', 'mane'],
+  why: ['yra kur? → ant šaldytuvo', 'du kartus per dieną', 'neduok kam? katinui → jam', 'ir ryte, ir vakare', 'ateiti su kuo? → su dukra', 'myli gyvūnus, bet jų neturi']
+},
+r10: {
+  ask: 'Ką moteris sako vyrui?', who: ['Vyras', 'Moteris'],
+  q: [
+    'Labas rytas, Nijole! Kur eini taip anksti su krepšiu?',
+    'O aš grybų visai nepažįstu. Ar tai nepavojinga?',
+    'Protinga. Ir ką darai su grybais?',
+    'Skanu! O ar nebijai viena miške pasiklysti?',
+    'Aš irgi norėčiau kada nors pabandyti. Ar galiu eiti kartu?',
+    'Gerai, tuoj apsiausiu. Tik krepšio neturiu. Ką pasiimti?',
+    'Supratau. Po penkių minučių ateisiu!'
+  ],
+  opts: [
+    'Ne, šiame ežere maudytis negalima.',
+    'Ne, šį mišką pažįstu nuo vaikystės. Ir telefone turiu žemėlapį.',
+    'Tiks ir kibiras. Tik neimk plastikinio maišelio.',
+    'Į mišką. Vakar lijo, todėl šiandien turi būti daug grybų.',
+    'Renku tik tuos, kuriuos gerai žinau. Kitų neliečiu.',
+    'Žinoma! Tik apsiauk aukštus batus, nes žolė šlapia.',
+    'Vienus iš karto kepu su svogūnais, kitus džiovinu žiemai.'
+  ],
+  a: [3, 4, 6, 1, 5, 2]
+},
+r11: {
+  kind: 'msg',
+  t: [
+    ['Rokas', 'Sveiki! Sekmadienį einu į žygį per mišką iki ežero. Eisime apie 12 kilometrų. Gal norite kartu? Susitinkame 9 val. autobusų stotelėje. Pasiimkite vandens ir sumuštinių. Karštos arbatos atnešiu visiems.'],
+    ['Ugnė', 'Labas, Rokai! Labai noriu eiti. Ar galiu pasiimti savo šunį? Jis jaunas ir mėgsta ilgai bėgioti. Tik prašau – ne taip anksti! Gal susitinkame dešimtą? Savaitgalį noriu pamiegoti.'],
+    ['Dainius', 'Labas! Man dvylika kilometrų per daug, nes dar skauda koją. Atvažiuosiu automobiliu prie ežero ir ten jūsų palauksiu. Atvešiu malkų, ant laužo iškepsime dešrelių. Vakare jus visus parvešiu namo.']
+  ],
+  ex: ['Kviečia draugus į žygį.', 0],
+  items: [
+    ['Negali daug vaikščioti.', 2],
+    ['Nori ateiti su gyvūnu.', 1],
+    ['Turės karšto gėrimo.', 0],
+    ['Nori susitikti vėliau.', 1],
+    ['Nori gaminti maistą lauke.', 2],
+    ['Rašo, ką reikia pasiimti.', 0]
+  ]
+},
+r12: {
+  l: [
+    'Labas, Vytai,\nvakar atvažiavau {0} senelius į kaimą. Čia nėra nei automobilių, {1} triukšmo. Šiandien ryte, {2} visi dar miegojo, nuėjau prie ežero ir pamačiau stirną! Ji stovėjo ir žiūrėjo tiesiai {3} mane.\nGiedrė',
+    'Sveika, Giedre,\nkaip tau gera! Ar seneliai dar turi arklį, {4} mus vežiojo, kai buvome maži? Labai norėčiau jį vėl pamatyti. Penktadienį vakare galiu atvažiuoti autobusu {5} Vilniaus. Autobusas išvažiuoja šeštą, tad būsiu pas jus {6} dviejų valandų, aštuntą.\nVytas'
+  ],
+  gaps: [['pas'], ['nei'], ['kai', 'kol'], ['į'], ['kuris'], ['iš'], ['po']],
+  why: ['nei automobilių, nei triukšmo', 'kada? → kai visi miegojo', 'žiūrėjo kur? → į mane', 'arklys, kuris mus vežiojo', 'autobusas iš kur? → iš Vilniaus', 'kada? → po dviejų valandų']
+},
+r13: {
+  ex: { q: 'Prašome nemaitinti gyvūnų!', o: ['Gyvūnams duoti maisto negalima.', 'Gyvūnai šiandien nieko nevalgė.', 'Gyvūnų maistą pirkite kasoje.'], a: 0 },
+  items: [
+    { q: 'Parke šunį vedžiokite su pavadėliu.', o: ['Su šunimi į parką eiti negalima.', 'Šuo negali bėgioti po parką vienas.', 'Parke galima nusipirkti šunį.'], a: 1 },
+    { q: 'Rytoj vakare bus stiprus vėjas ir lietus. Neikite į mišką!', o: ['Rytoj vakare bus blogas oras.', 'Šiandien lyja.', 'Rytoj bus geras oras vaikščioti miške.'], a: 0 },
+    { q: 'Benai, laistyk mano gėles du kartus per savaitę, bet kaktuso nelaistyk! Teta Onutė', lead: 'Benas turi', o: ['laistyti gėles kasdien.', 'nupirkti kaktusą.', 'kaktusui vandens neduoti.'], a: 2 },
+    { q: 'Parduodame medų. Atvažiuokite savaitgalį į mūsų ūkį ir pamatykite, kaip gyvena bitės.', o: ['Ūkyje galima ir nusipirkti medaus, ir pamatyti bites.', 'Ūkis parduoda bites.', 'Medų atveža į namus.'], a: 0 },
+    { q: 'Maudytis negalima: vanduo nešvarus.', o: ['Vanduo labai šaltas.', 'Čia plaukioti negalima.', 'Šį vandenį galima gerti.'], a: 1 },
+    { q: 'Radome rudą katiną. Jis labai ramus ir laukia savo šeimininko.', o: ['Kažkas parduoda katiną.', 'Katinas jau grįžo namo.', 'Šeimininkas gali pasiimti katiną.'], a: 2 }
+  ]
+},
+r14: {
+  text: `Labas, Justai,
+mano {0} gyvena ežys! Ten daug lapų ir krūmų, jam labai patinka. Dieną jis {1}, o naktį ieško maisto. Jis ėda vabalus, todėl labai {2} man auginti daržoves.
+Pradžioje aš duodavau jam pieno, bet tai buvo {3}: nuo pieno ežiams skauda pilvą. Dabar vakare padedu lėkštę su {4}, nes vasara karšta ir jis nori gerti.
+Greitai bus ruduo. Ežys daug ėda, nes {5} jis tik miegos. Lapų nedeginsiu: po jais ežys turės šiltus {6}. Atvažiuok jo pamatyti!
+Danguolė`,
+  gaps: [
+    [['bute', 'kišenėje', 'sode'], 2],
+    [['dirba', 'miega', 'medžioja'], 1, 'naktį ieško maisto, o dieną miega'],
+    [['padeda', 'trukdo', 'draudžia'], 0, 'ėda vabalus → padeda man'],
+    [['dovana', 'tiesa', 'klaida'], 2, 'nuo pieno skauda pilvą → tai buvo klaida'],
+    [['vandeniu', 'druska', 'šakute'], 0, 'nori gerti → lėkštė su vandeniu'],
+    [['vasarą', 'žiemą', 'vakar'], 1, 'po rudens, žiemą, ežys miega'],
+    [['batus', 'namus', 'pietus'], 1, 'po lapais ežys gyvens → namus']
+  ]
+},
+w3: {
+  pic: 'P06', task: 'Paveikslėlyje matote valgyklą, kurioje jūs pietaujate. Parašykite kolegai žinutę',
+  bullets: ['kur yra ši valgykla', 'ar joje daug žmonių', 'ką ten galima valgyti', 'ar jums ten patinka'],
+  model: 'Labas, Igoriau! Radau gerą valgyklą prie savo darbo. Per pietus čia daug žmonių, todėl sunku rasti laisvą stalą. Galima valgyti sriubą, žuvį ir salotas. Maistas skanus ir pigus. Ateik rytoj!'
 },
 s1: ['Ar turite arba norėtumėte turėti naminį gyvūną?', 'Koks metų laikas jums labiausiai patinka? Kodėl?', 'Ką mėgstate veikti gamtoje?', 'Ar mėgstate rinkti grybus arba žvejoti?', 'Papasakokite apie savo šalies gamtą.'],
 s2: { pics: ['A09', 'P24'], topic: 'gamtą ir atostogas', q: ['Kur jūs ilsitės vasarą?', 'Ar mėgstate nakvoti palapinėje? Kodėl?', 'Ką pasiimate, kai einate į mišką?'], ask: ['Ar jūs mėgstate rinkti grybus?', 'Ar jums patinka maudytis ežere?'] },

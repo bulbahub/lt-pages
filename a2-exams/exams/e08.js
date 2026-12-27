@@ -153,6 +153,15 @@ r7: {
     { q: 'Miestą geriau pažinsite, jeigu', o: ['turėsite gerą telefoną.', 'važiuosite autobusu.', 'eisite į naujas gatves.'], a: 2 }
   ]
 },
+r8: {
+  title: 'Užupis – rajonas su prezidentu',
+  text: `Užupis yra {0} Vilniaus rajonas prie upės. Seniau butai čia buvo pigūs, o dabar – labai brangūs. Užupyje gyvena daug {1}.
+
+1997 metų balandžio {2} dieną žmonės čia sukūrė savo „respubliką“. Ji turi prezidentą, vėliavą ir konstituciją. Joje parašyta, kad žmogus turi teisę būti laimingas. Konstitucija kabo ant {3} sienos, todėl ją gali perskaityti visi.
+
+Per Užupio {4} čia būna labai linksma: groja muzika, žmonės šoka gatvėje. Rajono centre stovi angelas, {5} fotografuoja turistai. Vakare gera pasėdėti {6} kavinėse prie upės.`,
+  gaps: [[['nedidelis', 'nedidelį', 'nedidelio'], 0, 'koks rajonas? → nedidelis'], [['menininkai', 'menininkus', 'menininkų'], 2, 'daug ko? → menininkų'], [['pirma', 'pirmą', 'pirmos'], 1, 'kada? → balandžio pirmą dieną'], [['ilga', 'ilgą', 'ilgos'], 2, 'ant kokios sienos? → ant ilgos'], [['šventė', 'šventę', 'šventės'], 1, 'per ką? → per šventę'], [['kurį', 'kuris', 'kurio'], 0, 'fotografuoja ką? angelą → kurį'], [['jaukios', 'jaukių', 'jaukiose'], 2, 'kokiose kavinėse? → jaukiose']]
+},
 w1: {
   icon: '🎶', ad: ['Miesto choras „Daina“ ieško naujų dainininkų!', 'Dainuojame senas ir naujas lietuviškas dainas.', 'Choro dalyvio anketa: choras-daina.lt'], title: 'CHORO DALYVIO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kiek laiko gyvenate šiame mieste?', 'Kokią muziką mėgstate?', 'Ar grojate kokiu nors instrumentu?', 'Ar jau dainavote chore? Kur?', 'Kuriais vakarais turite laiko?'],
@@ -162,6 +171,137 @@ w2: {
   task: 'Jūs turite du bilietus į koncertą, bet negalite eiti.', what: 'skelbimą',
   bullets: ['koks tai koncertas, kur ir kada jis vyks;', 'kodėl negalite eiti;', 'kiek kainuoja bilietai ir kaip jums paskambinti.'],
   model: 'Parduodu du bilietus į džiazo koncertą. Jis vyks birželio 3 dieną, 19 valandą, Kaune. Negaliu eiti, nes važiuoju atostogauti. Bilietai kainuoja 30 eurų. Skambinkite telefonu +37061234567. Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'miesto savaitės renginius', q: 'Kada ir kokie renginiai vyks?',
+  who: ['Antradienis', 'Trečiadienis', 'Ketvirtadienis', 'Penktadienis', 'Šeštadienis', 'Sekmadienis'],
+  opts: ['spektaklis', 'choro koncertas', 'šokių vakaras', 'mugė aikštėje', 'filmas parke', 'paskaita', 'dviračių žygis'], a: [5, 2, 4, 0, 6, 1],
+  s: `F Šarūnai, šią savaitę mieste labai daug renginių! Žiūrėk, čia visa programa.
+M Įdomu! Nuo ko pradėsime?
+F Rytoj, antradienį, bibliotekoje bus paskaita apie Lietuvos miestus.
+M Gerai, galime nueiti. O šokių vakaras irgi rytoj?
+F Ne, šokti galėsime trečiadienį. Mokytojas viską parodys, todėl mokėti šokti nereikia.
+M Puiku. O spektaklis? Girdėjau, kad jis bus ketvirtadienį.
+F Ketvirtadienį teatras nedirba. Tą vakarą parke rodys filmą. Reikės pasiimti šiltų drabužių, nes sėdėsime ant žolės.
+M O spektaklis?
+F Penktadienį. Tik bilietų jau beveik nėra!
+M Tada tuoj juos nupirksiu. O savaitgalį? Ar aikštėje bus mugė?
+F Mugė buvo praėjusį savaitgalį. Šeštadienį visi važiuosime dviračiais aplink ežerą.
+M Dviračiais? Mano dviratis sugedo.
+F Paimk brolio. O sekmadienį bažnyčioje dainuos choras. Mano sesuo irgi dainuos.
+M Kokia savaitė! O kada ilsėsimės?
+F Kitą pirmadienį!`
+},
+l6: {
+  about: 'pokalbį su gatvės muzikantu',
+  ex: ['Emilis groja gatvėje.', 1],
+  items: [
+    ['Gatvėje Emilis dažniausiai groja gitara.', 0],
+    ['Už leidimą groti Emilis nemokėjo.', 1],
+    ['Emilis groja ir tada, kai lyja.', 0],
+    ['Žiemą Emilis groja kitoje šalyje.', 1],
+    ['Šiandien Emilis negros.', 0]
+  ],
+  s: `F Sveikas, Emili! Tu jau penkerius metus groji Vilniaus gatvėse. Kodėl ne koncertų salėje?
+M Salėje žmonės sėdi toli, o gatvėje matau jų veidus. Man tai labai svarbu.
+F Kuo tu groji?
+M Dažniausiai smuiku. Moku groti ir gitara, bet gatvėje jos beveik negirdėti.
+F Ar gatvės muzikantui reikia leidimo?
+M Taip, reikia. Leidimą gavau nemokamai. Groti galima nuo dešimtos ryto iki dešimtos vakaro.
+F O ką darai, kai lyja arba šalta?
+M Kai lyja, negroju, nes smuikas bijo vandens. O žiemą važiuoju į Ispaniją ir groju ten.
+F Papasakok linksmą istoriją!
+M Kartą grojau valsą, ir dvi močiutės pradėjo šokti vidury gatvės. Paskui šoko visi!
+F Kaip gražu! Kur tave galima išgirsti šiandien?
+M Po pietų grosiu Pilies gatvėje. Ateikite!`
+},
+r9: {
+  l: [
+    'Sveikas, Dominykai,\npenktadienį aikštėje bus {0} koncertas. Ar nori eiti {1} manimi? Koncertas prasidės aštuntą, {2} geriau ateiti anksčiau. Paskui galime nueiti {3} kavinę.\nErika',
+    'Labas, Erika,\nlabai ačiū {4} kvietimą! Aš tikrai noriu eiti. Tik nežinau, {5} ten nuvažiuoti. Ar gali {6} parašyti tikslų adresą?\nDominykas'
+  ],
+  cards: ['nemokamas', 'su', 'bet', 'į', 'už', 'kaip', 'man', 'be', 'mane'],
+  why: ['eiti su kuo? → su manimi', 'prasidės aštuntą, bet geriau ateiti anksčiau', 'nueiti kur? → į kavinę', 'ačiū už ką? → už kvietimą', 'nežinau, kaip nuvažiuoti', 'parašyti kam? → man']
+},
+r10: {
+  ask: 'Ką vyras sako moteriai?', who: ['Moteris', 'Vyras'],
+  q: [
+    'Atsiprašau, gal galite padėti? Ieškau miesto muziejaus.',
+    'O kaip ten nueiti?',
+    'Ačiū. Ar ilgai reikės eiti?',
+    'Gerai, eisiu pėsčiomis. Gal žinote, iki kelintos valandos muziejus dirba?',
+    'Tada turiu daug laiko. Norėčiau pirmiausia papietauti.',
+    'Puiku! O ar jūs pats buvote tame muziejuje?',
+    'Būtinai pamatysiu. Labai jums ačiū!'
+  ],
+  opts: [
+    'Daug kartų! Antrame aukšte yra labai įdomių senų nuotraukų.',
+    'Žinoma. Jis netoli, kitoje upės pusėje.',
+    'Ne, maždaug dešimt minučių. Autobuso laukti nereikia.',
+    'Prie tilto yra gera kavinė. Ten skanu ir nebrangu.',
+    'Eikite tiesiai iki tilto, o už tilto pasukite į kairę.',
+    'Ne, bilietų į šį spektaklį jau nėra.',
+    'Šiandien ketvirtadienis, todėl iki aštuntos vakaro. Kitomis dienomis – tik iki šeštos.'
+  ],
+  a: [1, 4, 2, 6, 3, 0]
+},
+r11: {
+  kind: 'film',
+  t: [
+    ['„PASKUTINIS TRAUKINYS“', 'Du broliai po daugelio metų susitinka traukinyje iš Varšuvos į Vilnių. Per vieną naktį jie papasakoja vienas kitam visą savo gyvenimą. Filmas lenkų kalba su lietuviškais subtitrais. Žiūrovams nuo 12 metų. Trukmė – 2 val. 10 min.'],
+    ['„KATINAS PREZIDENTAS“', 'Linksmas animacinis filmas visai šeimai. Katinas Rainis nori tapti miesto prezidentu, bet šunys jam trukdo. Katino balsu kalba žinomas Lietuvos aktorius. Filmą rodome kasdien 11 ir 15 val. Trukmė – 1 val. 20 min.'],
+    ['„JŪROS DUGNAS“', 'Filmas apie gyvūnus, kurie gyvena labai giliai jūroje. Režisierius jį kūrė penkerius metus. Po filmo režisierius atsakys į jūsų klausimus. Rodome tik trečiadienį 18 val. Įėjimas nemokamas, bet reikia užsiregistruoti.']
+  ],
+  ex: ['Šis filmas yra apie brolius.', 0],
+  items: [
+    ['Už šį filmą mokėti nereikia.', 2],
+    ['Šis filmas yra juokingas.', 1],
+    ['Šis filmas – ne lietuvių kalba.', 0],
+    ['Šį filmą galima pamatyti kiekvieną dieną.', 1],
+    ['Po šio filmo galima pasikalbėti su jo autoriumi.', 2],
+    ['Šis filmas trunka ilgiau kaip dvi valandas.', 0]
+  ]
+},
+r12: {
+  l: [
+    'Sveikas, Andriau,\npenktadienį atvažiuoju {0} Vilnių! Būsiu tris dienas. Noriu pasivaikščioti senamiestyje {1} nueiti į kokį nors muziejų. Kaip manai, {2} muziejus yra įdomiausias?\nHenrikas',
+    'Labas, Henrikai,\nman labiausiai patinka Pinigų muziejus. Bilieto pirkti nereikia, jis nemokamas. Susitikime šeštadienį, {3} penktadienį aš dirbu iki vėlaus vakaro. Žinau jaukią kavinę, {4} vakarais groja gyva muzika. Parašyk, {5} valandą atvyksta tavo traukinys. Pasitiksiu {6} stotyje!\nAndrius'
+  ],
+  gaps: [['į'], ['ir', 'bei', 'arba', 'ar'], ['kuris', 'koks'], ['nes', 'kadangi', 'mat', 'o'], ['kur', 'kurioje'], ['kelintą', 'kurią', 'kokią'], ['tave']],
+  why: ['pasivaikščioti ir nueiti į muziejų', 'kuris muziejus?', 'kodėl šeštadienį? → nes penktadienį dirbu', 'kavinė, kur groja muzika', 'kada? → kelintą valandą', 'pasitiksiu ką? → tave']
+},
+r13: {
+  ex: { q: 'Pirmadieniais muziejus nedirba.', o: ['Pirmadienį muziejus uždarytas.', 'Muziejus dirba tik pirmadienį.', 'Pirmadienį bilietai pigesni.'], a: 0 },
+  items: [
+    { q: 'Spektaklis prasideda 18 val. Vėliau į salę įeiti negalima.', o: ['Į spektaklį galima ateiti bet kada.', 'Spektaklis baigiasi šeštą valandą.', 'Reikia ateiti iki šeštos valandos.'], a: 2 },
+    { q: 'Lukai, turiu du bilietus į rytojaus koncertą. Ar eisi su manimi? Parašyk šiandien! Ema', lead: 'Lukas turi', o: ['nupirkti bilietus.', 'atsakyti, ar eis.', 'ateiti į koncertą šiandien.'], a: 1 },
+    { q: 'Parodoje fotografuoti galima, bet paveikslų neliesti!', o: ['Parodoje galima daryti nuotraukas.', 'Fotografuoti parodoje negalima.', 'Parodoje galima liesti paveikslus.'], a: 0 },
+    { q: 'Ekskursija po senamiestį – kiekvieną šeštadienį 11 val. Susitinkame prie Rotušės. Registruotis nereikia.', o: ['Ekskursija vyksta kiekvieną dieną.', 'Reikia iš anksto parašyti gidui.', 'Reikia tiesiog ateiti prie Rotušės.'], a: 2 },
+    { q: 'Šiandien miesto šventė! Autobusai į centrą nevažiuoja.', o: ['Šventės šiandien nebus.', 'Šiandien autobusu į centrą nenuvažiuosite.', 'Šventė vyksta autobusų stotyje.'], a: 1 },
+    { q: 'Ieškome žmonių, kurie bibliotekoje skaitytų vaikams knygas. Užteks vienos valandos per savaitę.', o: ['Bibliotekai reikia pagalbos.', 'Biblioteka parduoda knygas vaikams.', 'Skaityti reikės kiekvieną dieną.'], a: 0 }
+  ]
+},
+r14: {
+  text: `Labas, Adele,
+vakar pirmą {0} gyvenime buvau operoje! Mano sesuo ten {1} smuiku, todėl bilietas buvo nemokamas. Sėdėjau pirmoje {2}, labai arti scenos. Dainininkai dainavo itališkai, bet virš scenos buvo lietuviškas {3}, ir aš viską supratau.
+Pabaigoje žmonės labai ilgai {4}, kai kurie net atsistojo. Paskui su seserimi ėjome namo pėsčiomis. Naktį mieste labai {5}: nėra nei automobilių, nei žmonių.
+Kitą mėnesį bus baletas. Bilietai {6} pigūs, tik penkiolika eurų. Ar eisi su manimi?
+Monika`,
+  gaps: [
+    [['metą', 'kartą', 'vietą'], 1],
+    [['groja', 'šoka', 'žaidžia'], 0, 'smuiku groja'],
+    [['gatvėje', 'klasėje', 'eilėje'], 2, 'teatro salėje sėdime eilėje'],
+    [['vertimas', 'paveikslas', 'megztinis'], 0, 'dainavo itališkai, bet supratau → buvo vertimas'],
+    [['miegojo', 'plojo', 'valgė'], 1, 'spektaklis patiko → žmonės plojo'],
+    [['garsu', 'karšta', 'tylu'], 2, 'nėra nei automobilių, nei žmonių → tylu'],
+    [['per', 'gana', 'nelabai'], 1, 'tik penkiolika eurų → gana pigūs']
+  ]
+},
+w3: {
+  pic: 'P12', task: 'Paveikslėlyje matote savo brolio šeimą. Parašykite draugei žinutę apie juos',
+  bullets: ['kur jie dabar yra', 'ką jie valgo ir geria', 'ką veikia sūnus', 'kiek metų vaikams'],
+  model: 'Labas, Vida! Siunčiu savo brolio šeimos nuotrauką. Ryte jie pusryčiauja virtuvėje: geria sultis, valgo bandeles ir vaisius. Sūnui dešimt metų, jis visada žiūri į telefoną. Dukrai šešeri. Ji labai linksma.'
 },
 s1: ['Kas jums patinka jūsų mieste?', 'Kaip dažnai einate į kiną arba teatrą?', 'Kokią muziką mėgstate?', 'Kokias vietas parodytumėte svečiams?', 'Koks miestas jums patinka labiausiai? Kodėl?'],
 s2: { pics: ['P21', 'P05'], topic: 'miestą ir kultūrą', q: ['Kokiame koncerte arba spektaklyje buvote paskutinį kartą?', 'Kokią vietą Vilniuje patartumėte aplankyti?', 'Ar jums labiau patinka kinas, ar teatras? Kodėl?'], ask: ['Ar jūs dažnai einate į teatrą?', 'Kokia jūsų mėgstamiausia vieta mieste?'] },

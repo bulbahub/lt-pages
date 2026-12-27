@@ -160,6 +160,15 @@ r7: {
     { q: 'Langams valyti tinka', o: ['vanduo su actu.', 'tik brangios priemonės.', 'vanduo su druska.'], a: 0 }
   ]
 },
+r8: {
+  title: 'Kaip atsirado liftas?',
+  text: `Šiandien daug žmonių gyvena {0} namuose ir kasdien važiuoja liftu. Seniau visi lipo laiptais, o sunkius daiktus kėlė rankomis.
+
+{1} saugų liftą sukūrė amerikietis Otisas. Žmonės bijojo važiuoti, bet jis parodė, kad liftas nekrenta. 1857 metais toks liftas pradėjo veikti vienoje Niujorko {2}. Iki {3} aukšto žmonės jau galėjo važiuoti, o ne lipti.
+
+Dabar liftai yra daug {4}. Jie labai padeda {5} žmonėms ir šeimoms, {6} turi mažų vaikų. Bet gydytojai sako, kad lipti laiptais sveika. Jeigu galite, kartais lipkite laiptais!`,
+  gaps: [[['aukštuose', 'aukšti', 'aukštų'], 0, 'kokiuose namuose? → aukštuose'], [['Pirmam', 'Pirmą', 'Pirmo'], 1, 'sukūrė kokį liftą? → pirmą'], [['parduotuvė', 'parduotuvės', 'parduotuvėje'], 2, 'kur? → vienoje parduotuvėje'], [['penkto', 'penktas', 'penktą'], 0, 'iki ko? → iki penkto aukšto'], [['greitesnius', 'greitesni', 'greitesnių'], 1, 'liftai yra kokie? → greitesni'], [['seni', 'senus', 'seniems'], 2, 'padeda kam? → seniems žmonėms'], [['kurias', 'kurios', 'kurių'], 1, 'šeimos turi vaikų → kurios']]
+},
 w1: {
   icon: '🧰', ad: ['Meistras į jūsų namus!', 'Taisome baldus, duris, lempas ir skalbimo mašinas.', 'Užsakymo anketa: meistras-namuose.lt'], title: 'UŽSAKYMO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Koks jūsų adresas?', 'Kas sugedo jūsų namuose?', 'Kada tai atsitiko?', 'Kada meistras gali atvažiuoti?', 'Koks jūsų telefono numeris?'],
@@ -169,6 +178,136 @@ w2: {
   task: 'Jūs norite parduoti sofą.', what: 'skelbimą',
   bullets: ['kokia yra sofa;', 'kiek ji kainuoja;', 'kur ir kada galima ją pamatyti.'],
   model: 'Parduodu didelę pilką sofą. Ji patogi ir beveik nauja. Kaina – 120 eurų. Sofą galima pamatyti Antakalnio gatvėje darbo dienomis po šeštos valandos. Skambinkite telefonu +37061234567. Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'kaimynų darbus kieme', q: 'Ką kas darys?',
+  who: ['Rimas', 'Daiva', 'Petras', 'Lukas', 'Zita', 'Ona'],
+  opts: ['dažys suolą', 'plaus langus', 'tvarkys rūsį', 'pjaus žolę', 'virs sriubą', 'taisys duris', 'sodins gėles'], a: [3, 1, 5, 0, 4, 6],
+  s: `F Rimai, šeštadienį visi kaimynai tvarkys kiemą ir namą. Reikia nuspręsti, ką kas darys.
+M Gerai. Aš galiu pjauti žolę, kaip ir pernai.
+F Puiku. O aš norėčiau sodinti gėles.
+M Daiva, gėles visada sodina ponia Ona. Ji jau nupirko tulpių.
+F Tiesa, pamiršau. Tada aš plausiu laiptinės langus.
+M Labai gerai, jie tikrai nešvarūs. O Petras? Gal jis dažys suolą?
+F Petras nemėgsta dažyti. Bet jis geras meistras, todėl gali pataisyti lauko duris.
+M Taip, durys jau visą mėnesį blogai užsidaro. O suolą tada dažys Lukas.
+F Lukas? Jam tik penkiolika metų!
+M Na ir kas? Suolas nedidelis. Vakar Lukas pats manęs paklausė, ar gali jį dažyti.
+F Gerai. O ką darys Zita? Jai skauda nugarą, sunkiai dirbti ji negali.
+M Zita labai skaniai gamina. Gal ji išvirs visiems sriubos?
+F Puiki mintis! Po darbo visi norės valgyti.
+M O kas sutvarkys rūsį?
+F Rūsį tvarkysime kitą mėnesį. Šeštadienį neturėsime tiek laiko.
+M Sutinku. Parašysiu visiems žinutę.`
+},
+l6: {
+  about: 'radijo pokalbį apie labai mažą namą',
+  ex: ['Mindaugas gyvena mažame name.', 1],
+  items: [
+    ['Mindaugui namą statyti padėjo tėvas.', 1],
+    ['Jie statė namą dvejus metus.', 0],
+    ['Mindaugo namuose yra skalbimo mašina.', 0],
+    ['Už šildymą Mindaugas moka nedaug.', 1],
+    ['Sode yra vietos dar vienam namui.', 1]
+  ],
+  s: `F Laba diena! Šiandien mūsų svečias – Mindaugas. Jis gyvena labai mažame name. Mindaugai, ar tikrai jis toks mažas?
+M Laba diena. Taip, tik dvidešimt penki kvadratiniai metrai. Namą pastačiau pats, man padėjo tėvas.
+F Ar ilgai statėte?
+M Vieną vasarą. Pradėjome gegužę, o rugpjūtį aš jau gyvenau naujame name.
+F Ar jums užtenka vietos?
+M Man vienam užtenka. Turiu lovą, stalą ir mažą virtuvę. Tik skalbimo mašinos neturiu, drabužius skalbiu pas seserį.
+F O kaip žiemą? Ar nešalta?
+M Ne, mažame name greitai pasidaro šilta. Už šildymą per mėnesį moku tik dvidešimt eurų.
+F O jeigu kada nors turėsite šeimą?
+M Tada šalia pastatysiu antrą namą! Vietos sode daug.`
+},
+r9: {
+  l: [
+    'Sveikas, Mariau,\nšeštadienį persikraustau į {0} butą. Baldai sunkūs, {1} man reikia pagalbos. Ar gali atvažiuoti dešimtą valandą {2} savo dideliu automobiliu? Po darbo visi valgysime picą!\nAsta',
+    'Labas, Asta,\nžinoma, {3} galiu! Atvažiuosiu ne dešimtą, o vienuoliktą, {4} ryte turiu eiti {5} gydytoją. Parašyk {6} savo naują adresą.\nIki šeštadienio!\nMarius'
+  ],
+  cards: ['naują', 'todėl', 'su', 'kad', 'nes', 'pas', 'man', 'prie', 'mane'],
+  why: ['baldai sunkūs → todėl reikia pagalbos', 'atvažiuoti su kuo? → su automobiliu', 'žinoma, kad galiu', 'kodėl vienuoliktą? → nes ryte turiu eiti', 'eiti pas ką? → pas gydytoją', 'parašyk kam? → man']
+},
+r10: {
+  ask: 'Ką moteris sako vyrui?', who: ['Vyras', 'Moteris'],
+  q: [
+    'Laba diena. Skambinu dėl buto nuomos. Ar butas dar laisvas?',
+    'Geriau rytoj. Kelintą valandą galiu ateiti?',
+    'Tinka. O ar bute yra baldų?',
+    'Stalą aš turiu. Dar noriu paklausti: turiu šunį. Ar tai ne problema?',
+    'Jis labai ramus. O kur galiu palikti automobilį?',
+    'Puiku. Koks tikslus namo adresas?',
+    'Gerai, ačiū. Iki rytojaus!'
+  ],
+  opts: [
+    'Jeigu jis mažas ir tylus – ne. Kaimynai nemėgsta triukšmo.',
+    'Po darbo, apie šeštą. Ar jums tinka?',
+    'Ne, vonios nėra, tik dušas.',
+    'Laba diena. Taip, laisvas. Galite jį pamatyti šiandien arba rytoj.',
+    'Liepų gatvė devyni. Kai ateisite, paskambinkite – aš atidarysiu duris.',
+    'Virtuvėje yra viskas, o kambaryje – tik lova ir spinta. Stalą reikės nusipirkti.',
+    'Kieme vietos nedaug, bet gatvėje galima stovėti nemokamai.'
+  ],
+  a: [3, 1, 5, 0, 6, 4]
+},
+r11: {
+  kind: 'ad',
+  t: [
+    ['NUOMOJAMAS KAMBARYS', 'Nuomojame kambarį studentui arba studentei netoli universiteto. Kambaryje yra lova, stalas ir spinta. Virtuve ir vonia naudositės kartu su šeimininke. Kaina – 180 eurų per mėnesį, vanduo ir šildymas įskaičiuoti. Rūkyti bute negalima. Skambinkite po 18 val.'],
+    ['NUOMOJAMAS BUTAS CENTRE', 'Vieno kambario butas naujame name, penktame aukšte. Name yra liftas. Bute – nauji baldai ir balkonas, pro langus matyti upė. Galima gyventi su katinu arba mažu šunimi. Kaina – 450 eurų per mėnesį. Butas laisvas nuo rugsėjo 1 d.'],
+    ['NUOMOJAMAS NAMAS', 'Trijų kambarių namas su sodu ramioje vietoje, 8 km nuo miesto. Yra garažas ir vieta dviem automobiliams. Baldų nėra, tik virtuvėje yra viryklė ir šaldytuvas. Autobusas į miestą važiuoja kas valandą. Kaina – 600 eurų per mėnesį.']
+  ],
+  ex: ['Čia galima gyventi su gyvūnu.', 1],
+  items: [
+    ['Čia reikės nusipirkti lovą.', 2],
+    ['Virtuve naudosis ne tik nuomininkas.', 0],
+    ['Čia yra kur palikti automobilį.', 2],
+    ['Į butą nereikia lipti laiptais.', 1],
+    ['Už šildymą papildomai mokėti nereikia.', 0],
+    ['Čia galima persikraustyti rudenį.', 1]
+  ]
+},
+r12: {
+  l: [
+    'Labas, Viktorija,\nrašau tau {0} naujo buto! Jis nedidelis, {1} labai šviesus. Lovos dar neturiu, todėl miegu {2} sofos. Šeštadienį važiuosiu {3} baldų parduotuvę. Gal nori važiuoti kartu?\nLaurynas',
+    'Sveikas, Laurynai,\nsveikinu! Žinoma, važiuosiu kartu {4} tavimi. Tik parašyk, {5} valandą susitinkame. Ar jau pažįsti savo kaimynus? Mano kaimynė, {6} gyvena antrame aukšte, kiekvieną rytą garsiai dainuoja!\nViktorija'
+  ],
+  gaps: [['iš'], ['bet', 'tačiau', 'užtat'], ['ant'], ['į'], ['su'], ['kelintą', 'kurią', 'kokią'], ['kuri']],
+  why: ['nedidelis, bet šviesus', 'miegu kur? → ant sofos', 'važiuosiu kur? → į parduotuvę', 'kartu su kuo? → su tavimi', 'kada? → kelintą valandą', 'kaimynė, kuri gyvena antrame aukšte']
+},
+r13: {
+  ex: { q: 'Dėmesio! Rytoj nuo 10 iki 14 val. nebus vandens.', o: ['Vandens nebus visą dieną.', 'Vandens nebus kelias valandas.', 'Vandens nėra šiandien.'], a: 1 },
+  items: [
+    { q: 'Mantai, raktus palikau pas kaimynę Aldoną. Ji namie iki šešių. Rasa', lead: 'Mantas turi', o: ['palikti raktus Aldonai.', 'laukti Rasos namie.', 'pasiimti raktus iš kaimynės.'], a: 2 },
+    { q: 'Mieli kaimynai, šeštadienio vakarą švęsiu gimtadienį. Gali būti triukšmo. Atsiprašau! 15 butas', o: ['Kaimynas prašo tylos.', 'Šeštadienį vakare bus garsu.', 'Visus kaimynus kviečia į šventę.'], a: 1 },
+    { q: 'Liftas sugedo. Meistras atvyks rytoj. Prašome eiti laiptais.', o: ['Šiandien liftu važiuoti negalima.', 'Laiptais eiti negalima.', 'Meistras jau taiso liftą.'], a: 0 },
+    { q: 'Parduodu sofą. Pirkau prieš dvejus metus, labai gera. Reikia pasiimti patiems. 120 Eur', o: ['Sofa yra visai nauja.', 'Pardavėjas atveš sofą.', 'Pirkėjas turi atvažiuoti sofos.'], a: 2 },
+    { q: 'Ieva, po valandos iš skalbimo mašinos išimk drabužius, prašau. Aš jau darbe. Mama', lead: 'Ieva turi', o: ['išimti drabužius.', 'nupirkti skalbimo mašiną.', 'paskambinti mamai į darbą.'], a: 0 },
+    { q: 'Kieme gali stovėti tik namo gyventojų automobiliai. Svečiams – aikštelė prie parko.', o: ['Svečiai gali palikti automobilį kieme.', 'Svečių automobiliams yra kita vieta.', 'Gyventojai turi stovėti prie parko.'], a: 1 }
+  ]
+},
+r14: {
+  text: `Labas, Akvile,
+pagaliau gyvenu savo name! Jis senas, todėl manęs dar {0} daug darbo. Vakar su broliu {1} svetainės sienas: dabar jos geltonos. Šaldytuvo dar neturiu, todėl maistą laikau {2}, kur šalta.
+Kaimynai labai {3}: pirmą dieną jie atnešė man pyrago. Tik jų šuo naktį garsiai {4}, ir aš negaliu miegoti.
+Šeštadienį kviečiu tave į svečius. Iš stoties važiuok septintu {5}, jis sustoja prie pat mano namo. Jeigu nerasi, {6} man, aš tave pasitiksiu.
+Rugilė`,
+  gaps: [
+    [['laukia', 'žino', 'perka'], 0],
+    [['skalbėme', 'dažėme', 'kepėme'], 1, 'dabar sienos geltonos → jas dažėme'],
+    [['rūsyje', 'orkaitėje', 'lovoje'], 0, 'šalta yra rūsyje'],
+    [['pikti', 'tušti', 'malonūs'], 2, 'atnešė pyrago → malonūs žmonės'],
+    [['miega', 'loja', 'skaito'], 1, 'šuo loja'],
+    [['autobusu', 'lėktuvu', 'laivu'], 0, 'važiuoti iš stoties, sustoja → autobusu'],
+    [['pakalbėk', 'paklausyk', 'paskambink'], 2, 'paskambink kam? → man']
+  ]
+},
+w3: {
+  pic: 'P29', task: 'Paveikslėlyje matote savo kaimynę Ritą prekybos centre. Parašykite draugei žinutę apie ją',
+  bullets: ['kur ji yra', 'su kuo ji yra', 'ką ji nusipirko', 'ką ji mėgsta'],
+  model: 'Labas, Egle! Šiandien mačiau savo kaimynę Ritą. Ji buvo prekybos centre su drauge. Jos nešė daug pakelių. Rita nusipirko suknelę ir batus. Ji labai mėgsta gražius drabužius!'
 },
 s1: ['Ar gyvenate bute, ar name?', 'Kiek kambarių yra jūsų namuose?', 'Kas jums labiausiai patinka jūsų namuose? Kodėl?', 'Ką namuose darote jūs, o ką daro kiti šeimos nariai?', 'Ar pažįstate savo kaimynus? Papasakokite apie juos.'],
 s2: { pics: ['P34', 'A14'], topic: 'namus', q: ['Koks kambarys jums patinka labiausiai? Kodėl?', 'Kokių baldų yra jūsų svetainėje?', 'Ar norėtumėte gyventi name prie miško? Kodėl?'], ask: ['Ar jūs gyvenate bute, ar name?', 'Ar jūsų namuose yra balkonas?'] },

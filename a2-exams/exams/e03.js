@@ -158,6 +158,13 @@ r7: {
     { q: 'Savaitgalį gera idėja', o: ['eiti į žygį su draugais.', 'ilgiau miegoti.', 'važiuoti dviračiu.'], a: 0 }
   ]
 },
+r8: {
+  title: 'Krepšinis Lietuvoje',
+  text: `Krepšinis yra {0} sportas Lietuvoje. 1937 ir 1939 metais Lietuvos krepšininkai laimėjo Europos čempionatus. Po {1} pergalės krepšinį mylėjo jau visa šalis. 1944 metais Kaune atsirado „Žalgirio“ komanda, {2} žino visa Europa. Dabar komanda žaidžia didelėje arenoje prie upės.
+
+Šiandien krepšinį žaidžia ir vaikai, ir suaugusieji. Daug {3} nori būti krepšininkais. Krepšinio aikštelė yra beveik {4} kieme. Kai žaidžia Lietuvos komanda, gatvės būna tuščios. Žmonės susitinka {5} ir žiūri rungtynes su {6}. Kai komanda laimi, visi dainuoja ir džiaugiasi iki ryto.`,
+  gaps: [[['populiariausias', 'populiariausią', 'populiariausio'], 0, 'koks sportas? → populiariausias'], [['antra', 'antrą', 'antros'], 2, 'po ko? → po antros pergalės'], [['kuri', 'kurią', 'kurios'], 1, 'žino ką? komandą → kurią'], [['berniukų', 'berniukai', 'berniukus'], 0, 'daug ko? → berniukų'], [['kiekvienas', 'kiekvieną', 'kiekviename'], 2, 'kur? → kiekviename kieme'], [['kavinės', 'kavinėse', 'kavines'], 1, 'kur? → kavinėse'], [['draugai', 'draugų', 'draugais'], 2, 'su kuo? → su draugais']]
+},
 w1: {
   icon: '🏊', ad: ['Plaukimo pamokos suaugusiesiems!', 'Mažos grupės, geri treneriai, šiltas vanduo.', 'Registracijos anketa: ismok-plaukti.lt'], title: 'REGISTRACIJOS ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kada jūs gimėte?', 'Ar mokate plaukti?', 'Kodėl norite lankyti pamokas?', 'Kokiomis dienomis ir kada galite ateiti?', 'Ar turite sveikatos problemų?'],
@@ -167,6 +174,135 @@ w2: {
   task: 'Jūs sergate ir negalite ateiti į darbą.', what: 'žinutę vadovui',
   bullets: ['kas jums atsitiko;', 'kiek laiko nebūsite darbe;', 'kas padarys jūsų darbą.'],
   model: 'Laba diena! Šiandien negaliu ateiti į darbą, nes sergu: skauda gerklę ir turiu temperatūros. Darbe nebūsiu tris dienas. Mano darbą padarys kolega Tomas. Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'draugų sportą', q: 'Kaip kas sportuoja?',
+  who: ['Rasa', 'Mindaugas', 'Egidijus', 'Vytenis', 'Jurga', 'Lina'],
+  opts: ['lanko jogą', 'žaidžia tenisą', 'bėgioja', 'važiuoja dviračiu', 'šoka', 'plaukia', 'žaidžia krepšinį'], a: [5, 3, 1, 6, 4, 2],
+  s: `F Mindaugai, ar tu sportuoji?
+M Dabar jau taip. Gydytojas pasakė, kad man reikia daugiau judėti. O tu, Rasa?
+F Aš du kartus per savaitę einu į baseiną. Plaukti man patinka labiausiai.
+M O aš vandens nemėgstu. Pirmiausia pradėjau bėgioti, bet man skaudėjo koją. Todėl nusipirkau dviratį ir važiuoju juo kiekvieną vakarą.
+F Šaunuolis! O tavo brolis Egidijus? Ar jis dar žaidžia krepšinį?
+M Krepšinį jis žaidė mokykloje. Dabar jis su kolegomis žaidžia tenisą.
+F Įdomu! O mano vyras Vytenis be krepšinio negali gyventi. Jis žaidžia jau dvidešimt metų.
+M O Jurga? Ji turbūt bėgioja?
+F Ne, Jurga šoka. Kitą mėnesį ji šoks net televizijoje!
+M Oho, to nežinojau. O Lina? Ji anksčiau lankė jogą.
+F Jogos ji jau nelanko, jai buvo nuobodu. Dabar ji kiekvieną rytą bėgioja parke su savo šunimi.
+M Su šunimi tikrai linksmiau! Gal ir man nusipirkti šunį?
+F Pirmiausia nusipirk šalmą. Važiuoti dviračiu be šalmo pavojinga!
+M Tu teisi. Šiandien pat nusipirksiu.`
+},
+l6: {
+  about: 'pokalbį su gydytoja apie miegą',
+  ex: ['Gydytoja kalba apie miegą.', 1],
+  items: [
+    ['Prieš miegą gydytoja pataria žiūrėti televizorių.', 0],
+    ['Vaikai turi miegoti ilgiau negu suaugusieji.', 1],
+    ['Savaitgalį gydytoja pataria miegoti iki pietų.', 0],
+    ['Geriausia sportuoti vėlai vakare.', 0],
+    ['Miegamajame neturi būti karšta.', 1]
+  ],
+  s: `M Gydytoja, daug žmonių sako, kad blogai miega. Ką jiems daryti?
+F Pirmiausia pagalvokite, kiek kavos geriate. Po pietų kavos geriau negerti.
+M O ar vakare galima žiūrėti televizorių?
+F Prieš miegą geriau ne. Valandą prieš miegą išjunkite ir televizorių, ir telefoną. Paskaitykite knygą arba paklausykite ramios muzikos.
+M Kiek valandų turi miegoti suaugęs žmogus?
+F Septynias arba aštuonias. Vaikams reikia daugiau, apie dešimt valandų.
+M O ar savaitgalį galima miegoti iki pietų?
+F Suprantu, kad labai norisi! Bet geriau keltis tuo pačiu laiku, kaip ir darbo dienomis.
+M Ar padeda sportas?
+F Taip, bet ne vėlai vakare. Geriausia sportuoti ryte arba dieną. Ir dar: miegamajame turi būti vėsu.
+M Ačiū, gydytoja! Šį vakarą taip ir padarysiu.`
+},
+r9: {
+  l: [
+    'Labas, Dovile,\nšiandien neisiu į {0}. Ryte buvau {1} gydytoją. Jis pasakė, {2} aš turiu gulėti lovoje ir gerti vaistus {3} valgio.\nJustas',
+    'Sveikas, Justai,\nnesijaudink! Treneriui aš paskambinsiu ir viską {4} pasakysiu. Galiu nueiti į vaistinę, {5} tau reikia vaistų. Vakare atnešiu medaus {6} citrinų.\nDovilė'
+  ],
+  cards: ['baseiną', 'pas', 'kad', 'po', 'jam', 'jeigu', 'ir', 'į', 'mane'],
+  why: ['buvau pas ką? → pas gydytoją', 'jis pasakė, kad turiu gulėti', 'gerti kada? → po valgio', 'pasakysiu kam? treneriui → jam', 'galiu nueiti, jeigu tau reikia', 'medaus ir citrinų']
+},
+r10: {
+  ask: 'Ką gydytoja sako pacientui?', who: ['Pacientas', 'Gydytoja'],
+  q: [
+    'Laba diena, gydytoja.',
+    'Nugarą. Negaliu nei sėdėti, nei vairuoti.',
+    'Prieš tris dienas. Padėjau draugui nešti šaldytuvą.',
+    'Ne, vaistų namie neturiu.',
+    'Gerai. O ar galiu sportuoti?',
+    'Suprantu. Kada man vėl ateiti pas jus?',
+    'Labai ačiū. Viso gero!'
+  ],
+  opts: [
+    'Aišku, šaldytuvas labai sunkus. Ar gėrėte kokių nors vaistų?',
+    'Šią savaitę – ne. Tik ramiai vaikščiokite. Vėliau bus gerai plaukioti baseine.',
+    'Kada tai prasidėjo?',
+    'Po dešimties dienų. Jeigu skaudės labiau, skambinkite iš karto.',
+    'Laba diena. Prašom sėstis. Ką jums skauda?',
+    'Jūsų akys sveikos, akinių nereikia.',
+    'Tada išrašysiu jums receptą. Vieną tabletę gersite ryte, kitą – vakare.'
+  ],
+  a: [4, 2, 0, 6, 1, 3]
+},
+r11: {
+  kind: 'ad',
+  t: [
+    ['MASAŽO SALONAS „RANKOS“', 'Ar jums skauda nugarą? Ateikite pas mus! Masažas trunka nuo 30 minučių iki valandos. Pirmą kartą mokėsite perpus mažiau. Dirbame kasdien nuo 9 iki 21 val., net ir sekmadieniais. Užsiregistruoti galite tik internetu.'],
+    ['DANTŲ KLINIKA „ŠYPSENA“', 'Gydome suaugusiųjų ir vaikų dantis. Mūsų gydytojai kalba lietuviškai, angliškai ir ukrainietiškai. Jeigu dantį labai skauda, priimsime tą pačią dieną. Klinika yra prekybos centre, antrame aukšte.'],
+    ['VAISTINĖ „RAMUNĖ“', 'Mūsų vaistinė yra prie ligoninės ir dirba visą parą. Čia rasite vaistų, vitaminų ir kremų. Vaistininkė nemokamai pamatuos jūsų kraujospūdį. Vyresniems kaip 65 metų žmonėms trečiadieniais taikome 10 % nuolaidą.']
+  ],
+  ex: ['Čia padės, kai skauda dantį.', 1],
+  items: [
+    ['Čia dirba ir naktį.', 2],
+    ['Pirmas kartas čia kainuoja pigiau.', 0],
+    ['Čia kalba užsienio kalbomis.', 1],
+    ['Čia negalima užsiregistruoti telefonu.', 0],
+    ['Vieną dieną per savaitę senesni žmonės čia moka mažiau.', 2],
+    ['Čia gydo ir vaikus.', 1]
+  ]
+},
+r12: {
+  l: [
+    'Labas, Audriau,\ngirdėjau, {0} tu ligoninėje. Kas atsitiko? Rytoj, iš karto {1} darbo, noriu tave aplankyti. Parašyk, {2} tau atnešti: gal vaisių, gal sulčių? Ar tiesa, kad lankyti galima tik nuo trečios {3} septintos valandos?\nEdita',
+    'Sveika, Edita,\nnieko baisaus! Slidinėjau ir susilaužiau koją. Jaučiuosi gerai, {4} vaikščioti dar negaliu. Vaisių turiu, geriau atnešk knygą {5} sportą. Ligoninė yra netoli parko, {6} upės. Aš guliu trečiame aukšte.\nAudrius'
+  ],
+  gaps: [['kad'], ['po'], ['ką', 'ko'], ['iki', 'ligi'], ['bet', 'tačiau', 'tik', 'nors', 'o'], ['apie'], ['prie', 'už', 'šalia', 'netoli', 'greta', 'anapus']],
+  why: ['rytoj, iš karto po darbo', 'ką atnešti? → vaisių, sulčių', 'nuo trečios iki septintos', 'jaučiuosi gerai, bet negaliu vaikščioti', 'knyga apie sportą', 'yra kur? → prie upės']
+},
+r13: {
+  ex: { q: 'Gydytoja Rimkienė serga. Jos pacientus priima gydytojas Jankus.', o: ['Šiandien pacientų niekas nepriima.', 'Gydytojas Jankus serga.', 'Pacientai turi eiti pas kitą gydytoją.'], a: 2 },
+  items: [
+    { q: 'Gerti du kartus per dieną, po valgio. Vaikams iki 12 metų netinka.', o: ['Šiuos vaistus reikia gerti prieš pusryčius.', 'Dešimties metų vaikas negali jų gerti.', 'Juos reikia gerti kas dvi valandas.'], a: 1 },
+    { q: 'Primename: rytoj 9.20 val. jūsų vizitas pas dantų gydytoją. Jeigu negalite atvykti, paskambinkite šiandien.', o: ['Pacientas turi atvykti rytoj.', 'Gydytojas rytoj nedirba.', 'Pacientas turi paskambinti rytoj.'], a: 0 },
+    { q: 'Baseine bėgioti negalima! Grindys šlapios.', o: ['Baseinas šiandien uždarytas.', 'Čia reikia eiti lėtai.', 'Vanduo baseine šaltas.'], a: 1 },
+    { q: 'Sveika, trenere! Šiandien į treniruotę neateisiu, skauda koją. Kitą savaitę būsiu. Julius', o: ['Julius nori kitos trenerės.', 'Šį vakarą Julius ateis vėliau.', 'Šiandien Julius nesportuos.'], a: 2 },
+    { q: 'Ieškote draugų bėgioti? Susitinkame antradieniais 19 val. parke. Greitai bėgti nereikia!', o: ['Čia kviečia tik gerus bėgikus.', 'Susitikimai vyksta rytais.', 'Bėgioti gali ir tie, kurie bėga lėtai.'], a: 2 },
+    { q: 'Kraujo tyrimai – tik ryte, nuo 7.30 iki 10 val. Prieš tyrimą nevalgykite.', o: ['Pusryčiauti reikia po tyrimo.', 'Tyrimą galima daryti ir po pietų.', 'Prieš tyrimą reikia papusryčiauti.'], a: 0 }
+  ]
+},
+r14: {
+  text: `Labas, Linai,
+mano gyvenimas labai pasikeitė! Prieš metus daug sirgau ir dažnai {0} pas gydytoją. Jis pasakė, kad turiu mažiau sėdėti ir daugiau {1}. Dabar į darbą einu pėsčiomis, o liftu beveik {2} nevažiuoju. Vietoj saldumynų valgau {3}: obuolius, kriaušes, bananus.
+Pradžioje buvo labai {4}, greitai pavargdavau. Bet po trijų mėnesių jau buvau daug {5}. Dabar gerai miegu ir man neskauda galvos.
+Pavasarį noriu bėgti maratoną. Gal ir tu nori {6} kartu su manimi?
+Skirmantas`,
+  gaps: [
+    [['žaisdavau', 'pirkdavau', 'eidavau'], 2],
+    [['judėti', 'gulėti', 'žiūrėti'], 0, 'mažiau sėdėti → daugiau judėti'],
+    [['visada', 'niekada', 'dažnai'], 1, 'niekada nevažiuoju'],
+    [['daržoves', 'pyragus', 'vaisius'], 2, 'obuoliai, kriaušės, bananai → vaisius'],
+    [['sunku', 'lengva', 'skanu'], 0, 'greitai pavargdavau → buvo sunku'],
+    [['silpnesnis', 'stipresnis', 'jaunesnis'], 1, 'gerai miegu, neskauda galvos → stipresnis'],
+    [['bėgioti', 'gydytis', 'ilsėtis'], 0, 'noriu bėgti maratoną → bėgioti kartu']
+  ]
+},
+w3: {
+  pic: 'P03', task: 'Paveikslėlyje matote miesto aikštę, kurioje jūs švenčiate. Parašykite draugei žinutę',
+  bullets: ['kokia šiandien šventė', 'kas stovi aikštėje', 'kaip žmonės apsirengę', 'kaip jūs jaučiatės'],
+  model: 'Sveika, Rūta! Linksmų Kalėdų! Dabar esu miesto aikštėje. Čia stovi didelė eglutė, o danguje – fejerverkai. Žmonės dėvi šiltas striukes ir kepures. Man labai smagu. Gaila, kad tavęs čia nėra!'
 },
 s1: ['Kaip šiandien jaučiatės?', 'Ką darote, kai sergate?', 'Ar sportuojate? Kaip dažnai?', 'Ką reikia daryti, jeigu žmogus nori būti sveikas?', 'Kada paskutinį kartą buvote pas gydytoją?'],
 s2: { pics: ['P16b', 'P39'], topic: 'sveikatą ir sportą', q: ['Ar jūs dažnai sergate?', 'Kokį sportą mėgstate žiūrėti?', 'Ar jūs darbe daug sėdite? Ar tai sveika?'], ask: ['Ar jūs sportuojate?', 'Kaip dažnai jūs einate pas gydytoją?'] },

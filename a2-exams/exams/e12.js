@@ -157,6 +157,15 @@ r7: {
     { q: 'Jeigu darbas netoli, geriausia', o: ['važiuoti automobiliu.', 'dirbti namie.', 'eiti pėsčiomis.'], a: 2 }
   ]
 },
+r8: {
+  title: 'Kaip atsirado dantų šepetėlis?',
+  text: `{0} rytą mes valome dantis. Seniau žmonės tai darė ne šepetėliu, o plonu {1}. Dantų šepetėliai atsirado {2} maždaug prieš penkis šimtus metų. Juos gamino iš bambuko ir {3} plaukų. Į Europą šepetėliai atkeliavo daug vėliau.
+
+Šiuolaikinis šepetėlis atsirado 1938 metais Amerikoje. Jis buvo daug {4}. Dabar galima nusipirkti ir elektrinį šepetėlį.
+
+Gydytojai sako, kad dantis reikia valyti du {5} per dieną: ryte ir vakare, maždaug dvi minutes. O po {6} mėnesių reikia nusipirkti naują šepetėlį. Vaikams reikia mažesnio šepetėlio negu suaugusiems.`,
+  gaps: [[['Kiekvienas', 'Kiekvieną', 'Kiekvieno'], 1, 'kada? → kiekvieną rytą'], [['pagaliuku', 'pagaliukas', 'pagaliuką'], 0, 'valė kuo? → plonu pagaliuku'], [['Kinija', 'Kinijos', 'Kinijoje'], 2, 'kur? → Kinijoje'], [['gyvūnai', 'gyvūnų', 'gyvūnus'], 1, 'iš kieno plaukų? → iš gyvūnų'], [['patogesnis', 'patogesnį', 'patogesnio'], 0, 'šepetėlis buvo koks? → patogesnis'], [['kartai', 'kartus', 'kartų'], 1, 'kiek kartų? → du kartus'], [['trys', 'tris', 'trijų'], 2, 'po kiek mėnesių? → po trijų']]
+},
 w1: {
   icon: '📋', ad: ['Studentai klausia: kaip jūs gyvenate?', 'Papasakokite apie savo dieną ir gaukite kino bilietą!', 'Anketa: mano-diena.lt'], title: 'ANKETA „MANO DIENA“',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kada keliatės ir kada einate miegoti?', 'Ką valgote pusryčiams?', 'Kiek valandų per dieną dirbate?', 'Kokius darbus darote namuose?', 'Kaip ilsitės vakare?'],
@@ -166,6 +175,134 @@ w2: {
   task: 'Šiandien jūs grįšite namo vėlai.', what: 'žinutę šeimai',
   bullets: ['kodėl vėluosite ir kada grįšite;', 'ką šeima gali valgyti vakarienei;', 'ką dar reikia padaryti namuose.'],
   model: 'Labas! Šiandien grįšiu tik dešimtą valandą, nes turime svarbų susitikimą. Sriuba yra šaldytuve, o duona – ant stalo. Prašau išplauti indus ir nupirkti pieno. Iki vakaro! Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'rytą', q: 'Kada kas keliasi?',
+  who: ['Laima', 'Valdas', 'Gintas', 'Matas', 'Paulina', 'Močiutė'],
+  opts: ['5.30', '6.00', '7.00', '10.00', '7.30', '9.00', '8.00'], a: [1, 4, 0, 2, 6, 5],
+  s: `M Laima, kodėl tu šiandien tokia pavargusi?
+F Aš keliuosi labai anksti, šeštą valandą. Turiu visiems paruošti pusryčius.
+M Šeštą? Aš tuo metu dar miegu! Mano žadintuvas skamba tik pusę aštuonių.
+F Tau gerai, Valdai. O mano vyras Gintas keliasi dar anksčiau, pusę šešių. Jis dirba kepykloje.
+M Kaip anksti! O jūsų vaikai?
+F Sūnus Matas keliasi septintą. Mokykla netoli, todėl jis niekada nevėluoja.
+M O dukra Paulina? Ji jau studentė, tiesa?
+F Taip. Jos paskaitos prasideda dešimtą, bet ji keliasi aštuntą, nes ryte ilgai ruošiasi.
+M Suprantu. Mano dukra tokia pati! O močiutė dar gyvena su jumis?
+F Taip. Ji daug metų kėlėsi anksti, o dabar nori ilgiau pamiegoti. Todėl keliasi tik devintą.
+M Ir teisingai daro! Aš irgi taip norėčiau.
+F Ir aš! Gerai, kad rytoj šeštadienis.`
+},
+l6: {
+  about: 'pokalbį su moterimi, kuri dirba naktimis',
+  ex: ['Edita dirba naktimis.', 1],
+  items: [
+    ['Edita yra gydytoja.', 0],
+    ['Po darbo Edita iš karto eina miegoti.', 0],
+    ['Editos kaimynas groja pianinu.', 1],
+    ['Edita dirba kiekvieną naktį.', 0],
+    ['Naktį dirbti Editai patinka labiau negu dieną.', 1]
+  ],
+  s: `M Šiandien kalbamės su Edita. Ji dirba tada, kai kiti miega. Edita, koks jūsų darbas?
+F Esu slaugytoja. Naktimis dirbu vaikų ligoninėje.
+M Kada prasideda jūsų darbas?
+F Aštuntą vakaro. Namo grįžtu apie devintą ryto.
+M Ir iš karto einate miegoti?
+F Ne, pirma papusryčiauju ir einu pasivaikščioti su šunimi. Miegu nuo vienuoliktos iki penktos.
+M Ar nesunku miegoti dieną?
+F Miegamajame tamsu, todėl miegu gerai. Tik mano kaimynas mėgsta groti pianinu!
+M Ar dirbate kiekvieną naktį?
+F Ne, dvi naktis dirbu, o paskui dvi dienas ilsiuosi. Tada galiu būti su šeima.
+M Ar nenorite dirbti dieną?
+F Bandžiau, bet man nepatiko. Naktį ligoninėje ramu, turiu daugiau laiko kiekvienam vaikui.`
+},
+r9: {
+  l: [
+    'Labas, Gintarai,\nšiandien grįšiu {0}, {1} po darbo einu į kirpyklą. Šaldytuve yra sriuba {2} mėsa. Paimk Luką {3} darželio penktą valandą. Nepamiršk nupirkti duonos!\nKristina',
+    'Labas, Kristina,\nviską padariau. Sriubos jau nėra, {4} vakarienei iškepsiu žuvies. Lukas nori parodyti {5} savo piešinį. Paskambink, {6} baigsi.\nGintaras'
+  ],
+  cards: ['vėlai', 'nes', 'su', 'iš', 'todėl', 'tau', 'kai', 'į', 'tave'],
+  why: ['kodėl vėlai? → nes einu į kirpyklą', 'sriuba su kuo? → su mėsa', 'paimk iš kur? → iš darželio', 'sriubos nėra → todėl iškepsiu žuvies', 'parodyti kam? → tau', 'paskambink kada? → kai baigsi']
+},
+r10: {
+  ask: 'Ką sūnus sako mamai?', who: ['Mama', 'Sūnus'],
+  q: [
+    'Dominai, kelkis! Jau septynios!',
+    'Kodėl? Kas atsitiko?',
+    'Vis tiek kelkis, pusryčiai jau ant stalo.',
+    'Ne, šiandien košė. Blynus kepsiu šeštadienį.',
+    'Gerai, bet pasiimk ir obuolį. Kada šiandien grįši?',
+    'Tada nueik ir į parduotuvę. Namie nėra pieno.',
+    'Pinigai ant šaldytuvo. Geros dienos!'
+  ],
+  opts: [
+    'Nupirksiu. Tik duok man pinigų.',
+    'Tada valgysiu tik sumuštinį. Košės aš nenoriu.',
+    'Matematikos mokytoja serga, todėl pirmos pamokos nebus.',
+    'Ne, kambarį tvarkiau vakar.',
+    'Dar penkias minutes, mama. Šiandien į mokyklą einu tik devintą.',
+    'Gerai, jau einu. Ar iškepei blynų?',
+    'Po pamokų turiu treniruotę, todėl būsiu namie apie šeštą.'
+  ],
+  a: [4, 2, 5, 1, 6, 0]
+},
+r11: {
+  kind: 'msg',
+  t: [
+    ['Monika', 'Labas rytas! Šiandien grįšiu tik dešimtą vakaro, nes po darbo einu į teatrą. Vakar nupirkau daug maisto, valgykite viską, kas yra šaldytuve. Tik palikite man jogurtą! Augustai, šiandien tavo eilė plauti grindis.'],
+    ['Augustas', 'Labas! Grindis jau išploviau šeštą ryto, kai jūs dar miegojote. Dabar važiuoju į stotį pasitikti tėvų. Vakare jie bus pas mus svečiuose. Greta, ar gali iškepti savo skanų obuolių pyragą?'],
+    ['Greta', 'Gerai, iškepsiu! Dirbu namie, todėl turėsiu laiko. Tik nėra cukraus. Augustai, nupirk, kai važiuosi iš stoties. Ir dar: neveikia dušas! Meistras ateis trečią valandą, aš jį įleisiu.']
+  ],
+  ex: ['Šiandien eis į teatrą.', 0],
+  items: [
+    ['Šiandien atsikėlė labai anksti.', 1],
+    ['Laukia meistro.', 2],
+    ['Nenori, kad kiti suvalgytų jogurtą.', 0],
+    ['Šiandien susitiks su tėvais.', 1],
+    ['Vakar pirko maisto.', 0],
+    ['Šiandien dirba namie.', 2]
+  ]
+},
+r12: {
+  l: [
+    'Labas, Tomai,\nkaip sekasi naujame darbe? {0} kelintos valandos dirbi? Aš dabar studijuoju. Gyvenu prie pat universiteto, {1} keliuosi tik aštuntą: paskaitos prasideda devintą. Pietauju kartu {2} draugais. Vakare skaitau arba einu {3} baseiną.\nSkaistė',
+    'Sveika, Skaiste,\ndarbas man patinka. Dirbu {4} aštuntos iki penktos. Vakare, iš karto {5} darbo, važiuoju į ispanų kalbos kursus. Ar gali atspėti, {6} pamokų turiu per savaitę? Net keturias!\nTomas'
+  ],
+  gaps: [['iki'], ['todėl', 'tad', 'taigi', 'tai'], ['su'], ['į'], ['nuo'], ['po', 'iš'], ['kiek']],
+  why: ['gyvenu prie universiteto → todėl keliuosi tik aštuntą', 'kartu su kuo? → su draugais', 'einu kur? → į baseiną', 'nuo aštuntos iki penktos', 'kada? → po darbo', 'kiek pamokų? → keturias']
+},
+r13: {
+  ex: { q: 'Sekmadieniais sporto salė dirba iki 16 val.', o: ['Sekmadienį vakare sporto salė nedirba.', 'Sekmadienį salė uždaryta visą dieną.', 'Salė dirba tik sekmadienį.'], a: 0 },
+  items: [
+    { q: 'Labas rytas! Pusryčiai jau ant stalo. Bėgu, mano autobusas po penkių minučių. Gerda', o: ['Gerda dar miega.', 'Gerda paruošė pusryčius.', 'Gerda laukia pusryčių.'], a: 1 },
+    { q: 'Andriau, kodėl šiandien tavęs nėra biure? Jeigu sergi, paskambink vadovei. Paulius', o: ['Paulius serga.', 'Vadovė skambina Pauliui.', 'Andrius neatėjo į darbą.'], a: 2 },
+    { q: 'Šiąnakt laikrodžius pasukame valanda atgal. Miegosime ilgiau!', o: ['Rytoj galėsime pamiegoti valanda ilgiau.', 'Rytoj reikės keltis anksčiau.', 'Laikrodis neveikia.'], a: 0 },
+    { q: 'Rytoj ateis valytoja. Prašau nepalikti daiktų ant grindų.', o: ['Grindis reikia plauti patiems.', 'Daiktus nuo grindų reikia paimti.', 'Valytoja ateina kiekvieną dieną.'], a: 1 },
+    { q: 'Linai, po darbo nueik į vaistinę. Receptas tavo striukės kišenėje. Vita', lead: 'Linas turi', o: ['nueiti pas gydytoją.', 'nupirkti vaistų.', 'nupirkti striukę.'], a: 1 },
+    { q: 'Šiandien kompiuterių kursų nebus, mokytoja serga. Kita pamoka – ketvirtadienį.', o: ['Kursai jau baigėsi.', 'Pamoka bus šiandien vakare.', 'Į pamoką reikės ateiti ketvirtadienį.'], a: 2 }
+  ]
+},
+r14: {
+  text: `Labas, Eimantai,
+klausi, kaip gyvenu, kai turime du mažus vaikus. Mano diena {0} penktą valandą ryto! Vienas vaikas verkia, o kitas dar {1}. Žmona juos maitina, o aš {2} kavą. Aštuntą sėdu prie kompiuterio. Dirbu namie, todėl dažnai naudoju ausines, kad {3} triukšmo.
+Po pietų visi einame į {4}. Ten daug medžių, vaikai kvėpuoja grynu oru. Vakare aš maudau vaikus, o žmona {5}, nes ji labai pavargsta.
+Į sporto salę jau neinu: visai {6} laiko. Bet aš labai laimingas!
+Titas`,
+  gaps: [
+    [['prasideda', 'pasibaigia', 'vėluoja'], 0],
+    [['dirba', 'miega', 'skaito'], 1, 'vienas verkia, kitas miega'],
+    [['verdu', 'kepu', 'pjaustau'], 0, 'kavą verdu'],
+    [['nematyčiau', 'nerašyčiau', 'negirdėčiau'], 2, 'su ausinėmis triukšmo negirdėčiau'],
+    [['banką', 'parką', 'kiną'], 1, 'daug medžių, grynas oras → parką'],
+    [['ilsisi', 'bėgioja', 'dirba'], 0, 'ji pavargsta → ilsisi'],
+    [['nežinau', 'nemoku', 'neturiu'], 2, 'laiko neturiu']
+  ]
+},
+w3: {
+  pic: 'A09', task: 'Paveikslėlyje matote savo vaikus ir jų draugus. Parašykite žinutę savo mamai',
+  bullets: ['kur yra vaikai', 'ką jie veikia', 'koks yra oras', 'kada jie grįš'],
+  model: 'Sveika, mama! Vaikai šiandien miške su draugais. Berniukai žaidžia futbolą, mergaitė žvejoja, kiti renka grybus. Oras gražus, lietaus nėra. Vakare jie keps dešreles ant laužo. Grįš apie aštuntą. Nesijaudink!'
 },
 s1: ['Papasakokite, ką paprastai darote ryte, dieną ir vakare.', 'Kelintą valandą einate miegoti?', 'Kur paprastai pietaujate darbo dieną?', 'Kokius darbus darote savaitgalį?', 'Ką darėte vakar vakare?'],
 s2: { pics: ['P06', 'P09'], topic: 'savaitės dienas ir poilsį', q: ['Kada ir kur jūs pietaujate?', 'Kaip jūs ilsitės po darbo?', 'Kuri savaitės diena jums patinka labiausiai? Kodėl?'], ask: ['Kelintą valandą jūs keliatės?', 'Ką jūs veikiate vakare?'] },

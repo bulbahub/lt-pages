@@ -155,6 +155,15 @@ r7: {
     { q: 'Kai kalbame su Egle, sakome', o: ['„Labas, Eglė!“', '„Labas, Egle!“', '„Labas, Eglę!“'], a: 1 }
   ]
 },
+r8: {
+  title: 'Motinos diena',
+  text: `Motinos diena Lietuvoje yra {0} gegužės sekmadienį. Ši šventė atsirado maždaug prieš šimtą metų. Tą dieną vaikai sveikina savo mamas ir {1}. Maži vaikai darželyje piešia {2} atvirukus, o suaugusieji perka gėlių. Vaikai, {3} mamos gyvena toli, joms būtinai paskambina.
+
+Dažnai visa šeima susitinka prie {4} stalo ir valgo pyragą su {5}. Jeigu oras gražus, visi kartu eina pasivaikščioti į parką. Mama tą dieną ilsisi: indus plauna tėtis ir vaikai.
+
+Tėvo diena yra birželio pradžioje. {6} vaikai taip pat ruošia dovanas.`,
+  gaps: [[['pirmas', 'pirmą', 'pirmo'], 1, 'kada? → pirmą sekmadienį'], [['močiutės', 'močiučių', 'močiutes'], 2, 'sveikina ką? → močiutes'], [['gražūs', 'gražius', 'gražių'], 1, 'piešia kokius atvirukus? → gražius'], [['kurių', 'kurie', 'kuriuos'], 0, 'kieno mamos? vaikų → kurių'], [['didelis', 'didelį', 'didelio'], 2, 'prie kokio stalo? → prie didelio'], [['uogomis', 'uogos', 'uogas'], 0, 'su kuo? → su uogomis'], [['Tėčiai', 'Tėčiams', 'Tėčius'], 1, 'ruošia kam? → tėčiams']]
+},
 w1: {
   icon: '📺', ad: ['Televizijos laida „Mano šeima“ ieško naujų dalyvių!', 'Papasakokite apie savo šeimą ir laimėkite kelionę.', 'Dalyvio anketa: manoseima-tv.lt'], title: 'DALYVIO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kur ir kada gimėte?', 'Kiek žmonių yra jūsų šeimoje?', 'Kuo dirba jūsų žmona, vyras arba tėvai?', 'Ką jūsų šeima mėgsta veikti kartu?', 'Kodėl norite dalyvauti laidoje?'],
@@ -164,6 +173,137 @@ w2: {
   task: 'Jūsų šeimoje gimė vaikas.', what: 'žinutę draugams',
   bullets: ['kas ir kada gimė;', 'koks vaiko vardas ir kaip jis atrodo;', 'kada draugai gali ateiti į svečius.'],
   model: 'Mieli draugai! Turime gerą naujieną: kovo 3 dieną gimė mūsų sūnus Adomas. Jis sveria keturis kilogramus, jo akys mėlynos. Kviečiame į svečius kitą sekmadienį, trečią valandą. Ivanas ir Irina'
+},
+// Papildomos užduotys
+l5: {
+  about: 'vienos šeimos pomėgius', q: 'Ką kas mėgsta daryti?',
+  who: ['Jolita', 'Remigijus', 'Adomas', 'Miglė', 'Močiutė', 'Senelis'],
+  opts: ['fotografuoti', 'žvejoti', 'skaityti', 'megzti', 'piešti', 'groti gitara', 'gaminti maistą'], a: [2, 0, 5, 4, 6, 1],
+  s: `M Jolita, ką jūsų šeima veikia laisvalaikiu?
+F Visi turime ką veikti! Aš labai mėgstu skaityti. Per savaitę perskaitau vieną knygą.
+M O jūsų vyras? Ar jis irgi mėgsta knygas?
+F Ne, Remigijui skaityti nuobodu. Jis mėgsta fotografuoti. Mūsų namuose ant visų sienų kabo jo nuotraukos!
+M Gražu! O sūnus? Gal irgi fotografuoja?
+F Ne, Adomas groja gitara. Kiekvieną vakarą namie turime koncertą!
+M Linksma! O dukra Miglė?
+F Miglė mėgsta piešti. Ji piešia gyvūnus, dažniausiai kates.
+M Kokia įdomi šeima! Ar močiutė ir senelis gyvena su jumis?
+F Taip. Močiutė anksčiau daug mezgė, bet dabar ji blogai mato. Todėl ji gamina maistą visai šeimai. Jai tai labai patinka.
+M Jums labai pasisekė! O senelis turbūt žiūri televizorių?
+F Ne, savaitgalį jis važiuoja prie ežero žvejoti. Kartais grįžta be žuvies, bet visada laimingas.
+M Suprantu jį. Prie ežero gera ir ramu.
+F Tada kitą kartą važiuokite kartu su juo!
+M Mielai!`
+},
+l6: {
+  about: 'radijo pokalbį su penkių vaikų tėvu',
+  ex: ['Donatas turi penkis vaikus.', 1],
+  items: [
+    ['Jauniausias Donato vaikas yra berniukas.', 0],
+    ['Pusryčius gamina žmona.', 0],
+    ['Vaikai padeda namuose.', 1],
+    ['Šeima važinėja paprastu automobiliu.', 0],
+    ['Penktadienio vakarą tėvai išeina be vaikų.', 1]
+  ],
+  s: `F Šiandien mūsų svečias – Donatas. Jis augina penkis vaikus! Donatai, kiek metų jūsų vaikams?
+M Vyriausiam sūnui šešiolika, o jauniausiai dukrai – tik dveji.
+F Koks yra jūsų rytas?
+M Keliuosi pirmas ir gaminu pusryčius. Žmona tada žadina vaikus. Turime tik vieną vonios kambarį, todėl ryte prie jo visada eilė!
+F Ar vaikai padeda namuose?
+M Taip, kiekvienas turi savo darbą. Vyresni plauna indus, o mažesni tvarko žaislus.
+F O kokį automobilį turite?
+M Mažą autobusą! Paprastame automobilyje mums visiems per mažai vietos.
+F Ar turite laiko sau?
+M Nedaug. Bet penktadienio vakarą pas vaikus ateina močiutė, o mes su žmona einame į kiną.
+F Ar norėtumėte dar vieno vaiko?
+M Ne, ačiū! Dabar norime šuns.`
+},
+r9: {
+  l: [
+    'Sveika, mama,\nturiu {0} naujieną: mums gimė sūnus! Žmona {1} sūnus jaučiasi gerai. Rytoj jie grįš {2} ligoninės. Mūsų dukra labai džiaugiasi, {3} dabar turi brolį.\nMartynas',
+    'Mielas Martynai,\nsveikiname jus! Norime greičiau {4} pamatyti. Atvažiuosime sekmadienį ir atvešime ne žaislų, {5} šiltų drabužių. Jie jau guli {6} stalo!\nMama'
+  ],
+  cards: ['didelę', 'ir', 'iš', 'kad', 'jį', 'o', 'ant', 'jam', 'į'],
+  why: ['žmona ir sūnus', 'grįš iš kur? → iš ligoninės', 'džiaugiasi, kad turi brolį', 'pamatyti ką? anūką → jį', 'ne žaislų, o drabužių', 'guli kur? → ant stalo']
+},
+r10: {
+  ask: 'Ką sesuo sako broliui?', who: ['Brolis', 'Sesuo'],
+  q: [
+    'Labas, Rūta! Ar žinai, kad mamai greitai bus šešiasdešimt metų?',
+    'Gal pakviesime visus į restoraną?',
+    'Gerai, bet kas gamins maistą? Bus trisdešimt žmonių!',
+    'Puiki mintis. O ką padovanosime?',
+    'Tai brangu, bet jeigu visi duosime pinigų, užteks.',
+    'Gerai. Tik nieko nesakyk mamai!',
+    'Tada sutarta. Iki!'
+  ],
+  opts: [
+    'Mama restoranų nemėgsta. Geriau švęskime sodyboje.',
+    'Aš irgi taip galvoju. Paskambinsiu tetai ir paklausiu, kiek ji gali duoti.',
+    'Žinoma! Jau galvoju, kaip švęsime.',
+    'Tikrai nesakysiu. Ji sužinos tik per šventę!',
+    'Kiekviena šeima atveš po vieną patiekalą. O tortą užsakysiu aš.',
+    'Ne, vestuvės bus tik kitais metais.',
+    'Ji seniai nori pamatyti Paryžių. Gal nupirkime kelionę?'
+  ],
+  a: [2, 0, 4, 6, 1, 3]
+},
+r11: {
+  kind: 'ad',
+  t: [
+    ['VASAROS STOVYKLA', 'Kviečiame 8–13 metų vaikus! Savaitė miške: žygiai, plaukimas ir dainos prie laužo. Vaikai gyvena nameliuose po keturis. Telefonais galima naudotis tik vakare, vieną valandą. Kaina – 290 eurų, antram tos pačios šeimos vaikui – 250.'],
+    ['ŠEIMOS FOTOGRAFĖ', 'Fotografuoju šeimas namuose, parke arba prie jūros. Su mažais vaikais dirbu jau dešimt metų. Turiu gražių drabužių vaikams – galėsite pasiskolinti. Po savaitės gausite 50 nuotraukų ir vieną didelę nuotrauką ant sienos.'],
+    ['VAIKŲ GIMTADIENIAI', 'Klounas Bimas atvažiuos pas jus su balionais, muzika ir triušiu! Žaidžiame lauke arba viduje. Tortą galite užsisakyti pas mus arba iškepti patys. Savaitgalį kaina didesnė. Skambinkite bent prieš dvi savaites.']
+  ],
+  ex: ['Čia vaikai kelias dienas gyvena be tėvų.', 0],
+  items: [
+    ['Darbo dienomis tai kainuoja pigiau.', 2],
+    ['Vaikai gali pasiskolinti drabužių.', 1],
+    ['Vaikai negali visą dieną naudotis telefonu.', 0],
+    ['Čia vaikai pamatys gyvūną.', 2],
+    ['Jeigu važiuoja du broliai, už vieną mokėsite mažiau.', 0],
+    ['Rezultato reikia laukti septynias dienas.', 1]
+  ]
+},
+r12: {
+  l: [
+    'Miela sese,\n{0} mus viskas gerai. Vaikai jau dideli: Jokūbas eina {1} mokyklą, o Barbora – į darželį. Mama kiekvieną dieną klausia, {2} tu atvažiuosi: vasarą ar rudenį? Tėtis pastatė namelį sode, {3} dabar turime daug vietos svečiams.\nDovydas',
+    'Mielas Dovydai,\nlabai jūsų pasiilgau! Atvažiuosiu ne vasarą, o žiemą, {4} Kalėdas. Atskrisiu ne viena, o {5} savo draugu Adamu. Labai noriu, {6} jis pamatytų Lietuvą. Galime miegoti ir ant grindų!\nAgota'
+  ],
+  gaps: [['pas'], ['į'], ['kada', 'kuomet'], ['todėl', 'tad', 'taigi', 'tai', 'ir', 'kur', 'kuriame'], ['per', 'prieš', 'apie'], ['su'], ['kad', 'jog']],
+  why: ['eina kur? → į mokyklą', 'kada? → vasarą ar rudenį', 'yra namelis → todėl turime daug vietos', 'kada? → per Kalėdas', 'ne viena → su draugu', 'noriu, kad jis pamatytų']
+},
+r13: {
+  ex: { q: 'Kviečiame į mūsų vestuves birželio 12 d.! Ar ateisite, parašykite iki gegužės 1 d.', o: ['Vestuvės bus gegužės mėnesį.', 'Svečiai turi atsakyti iki gegužės.', 'Vestuvės jau buvo.'], a: 1 },
+  items: [
+    { q: 'Močiute, nupiešiau tau katę. Tai dovana tavo gimtadieniui! Austėja', o: ['Anūkė dovanoja piešinį.', 'Anūkė nori turėti katę.', 'Šiandien anūkės gimtadienis.'], a: 0 },
+    { q: 'Vasarą vaikų darželis nedirba. Jūsų vaikų vėl laukiame nuo rugpjūčio 25 d.', o: ['Darželis dirba visą vasarą.', 'Vaikai į darželį grįš vasaros pabaigoje.', 'Darželis dirbs tik žiemą.'], a: 1 },
+    { q: 'Brangieji, mums gimė dukra Elzė! Ji sveika, mama jaučiasi puikiai. Laimingas tėtis', o: ['Šeimoje dabar yra kūdikis.', 'Dukra serga.', 'Mama jaučiasi blogai.'], a: 0 },
+    { q: 'Dovydai, šiandien tu paimk sesę iš mokyklos, aš būsiu susitikime. Pamokos baigiasi antrą. Tėtis', lead: 'Dovydas turi', o: ['eiti į susitikimą.', 'nuvesti sesę į mokyklą.', 'antrą valandą būti prie mokyklos.'], a: 2 },
+    { q: 'Šeimos bilietas (2 suaugusieji ir iki 3 vaikų) – 25 Eur.', o: ['Šį bilietą gali pirkti tėvai su dviem vaikais.', 'Kiekvienas mokės po 25 eurus.', 'Bilietas tinka penkiems suaugusiesiems.'], a: 0 },
+    { q: 'Teta Regina atvažiuos ne penktadienį, o šeštadienį. Pasitiksi? Mama', o: ['Teta neatvažiuos.', 'Teta atvažiuos penktadienį.', 'Teta atvažiuos diena vėliau.'], a: 2 }
+  ]
+},
+r14: {
+  text: `Miela pussesere,
+klausei apie mūsų {0}, tai rašau viską. Mano seneliai jau nedirba, jie yra {1}. Jie gyvena kaime ir {2} daržoves. Vyresnysis brolis Kazys pernai {3}, jo žmona Rasa yra mokytoja. Jie laukia kūdikio, todėl greitai aš būsiu {4}!
+Jaunesnioji sesuo Saulė dar {5} mokykloje, jai šešiolika metų. Ji labai panaši į mamą.
+O aš? Aš gyvenu Kaune {6}, bet man nenuobodu: turiu katiną Murklį ir daug draugų. Kada atvažiuosi mūsų visų aplankyti?
+Rūta`,
+  gaps: [
+    [['šeimą', 'orą', 'darbą'], 0],
+    [['studentai', 'vaikai', 'pensininkai'], 2, 'seneliai jau nedirba → pensininkai'],
+    [['augina', 'skaito', 'siuva'], 0, 'daržoves augina'],
+    [['ištekėjo', 'vedė', 'išsiskyrė'], 1, 'vyras vedė, moteris ištekėjo'],
+    [['teta', 'močiutė', 'mama'], 0, 'brolis turės vaiką → aš būsiu teta'],
+    [['moko', 'mokosi', 'vėluoja'], 1, 'jai šešiolika metų → ji dar mokosi'],
+    [['kartu', 'dažnai', 'viena'], 2, 'be šeimos → viena']
+  ]
+},
+w3: {
+  pic: 'P07', task: 'Paveikslėlyje matote, kaip šiandien dirba jūsų šeima. Parašykite draugei žinutę',
+  bullets: ['kur jūs esate', 'koks yra oras', 'ką kas daro', 'ką veiksite po darbo'],
+  model: 'Labas, Lauryna! Šiandien visi dirbame sodyboje. Oras gražus ir šiltas. Žmona valo langus, sūnus taiso stalą, o dukra dirba darže. Vakare kepsime mėsą ir ilsėsimės. Atvažiuok pas mus!'
 },
 s1: ['Papasakokite apie save: kas jūs, iš kur esate?', 'Papasakokite apie savo šeimą.', 'Kaip atrodo jūsų geriausias draugas arba draugė?', 'Koks jūsų charakteris?', 'Ką jūsų šeima veikia savaitgalį?'],
 s2: { pics: ['A07', 'A01'], topic: 'šeimą', q: ['Ar jūsų šeima didelė?', 'Kaip dažnai matote savo tėvus?', 'Ką jūsų šeima mėgsta veikti kartu?'], ask: ['Ar jūs turite brolių arba seserų?', 'Kur gyvena jūsų tėvai?'] },

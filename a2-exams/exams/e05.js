@@ -160,6 +160,15 @@ r7: {
     { q: 'Filmų titrai turi būti', o: ['kalba, kurios mokotės.', 'jūsų gimtąja kalba.', 'dviem kalbomis.'], a: 0 }
   ]
 },
+r8: {
+  title: 'Vilniaus universitetas',
+  text: `Vilniaus universitetas yra {0} universitetas Lietuvoje. Jis atsirado 1579 metais, {1} amžiuje. Tada studentai mokėsi lotyniškai.
+
+Universitetas stovi Vilniaus senamiestyje. Jame yra daug {2} kiemų. {3} kieme stovi Šventų Jonų bažnyčia. Iš šios bažnyčios varpinės gerai matyti visas miestas. Vasarą kiemuose vyksta koncertai, į {4} gali ateiti visi. Turistai taip pat mėgsta senąją biblioteką. Ten yra labai senų knygų ir žemėlapių.
+
+Šiandien čia mokosi ir studentai iš {5} šalių. Dažnai jie mokosi ir lietuvių kalbos. Universitetas padeda {6} žmonėms rasti įdomią profesiją.`,
+  gaps: [[['seniausias', 'seniausią', 'seniausio'], 0, 'koks universitetas? → seniausias'], [['šešioliktas', 'šešiolikto', 'šešioliktame'], 2, 'kada? → šešioliktame amžiuje'], [['gražių', 'gražūs', 'gražius'], 0, 'daug kokių kiemų? → gražių'], [['Didžiausias', 'Didžiausiame', 'Didžiausio'], 1, 'kuriame kieme? → didžiausiame'], [['kurie', 'kuriuos', 'kurių'], 1, 'į ką? į koncertus → į kuriuos'], [['kitos', 'kitas', 'kitų'], 2, 'iš kokių šalių? → iš kitų'], [['jauniems', 'jauni', 'jaunus'], 0, 'padeda kam? → jauniems žmonėms']]
+},
 w1: {
   icon: '📷', ad: ['Fotografijos mokykla „Kadras“ kviečia mokytis!', 'Vakariniai kursai suaugusiesiems, spalis–gruodis.', 'Mokinio anketa: kadras.lt'], title: 'MOKINIO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kuo jūs dirbate?', 'Ką ir kur studijavote?', 'Ar turite fotoaparatą?', 'Ką mėgstate fotografuoti?', 'Kada jums patogu lankyti pamokas?'],
@@ -169,6 +178,138 @@ w2: {
   task: 'Jūs ieškote darbo.', what: 'skelbimą',
   bullets: ['kokio darbo ieškote;', 'ką mokate ir kokią patirtį turite;', 'kaip ir kada galima jums paskambinti.'],
   model: 'Ieškau vairuotojo darbo Vilniuje. Turiu B kategorijos pažymėjimą ir penkerių metų patirtį. Moku rusų, anglų ir lietuvių kalbas. Galiu dirbti savaitgaliais. Skambinkite telefonu +37061234567 nuo 9 iki 18 valandos. Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'klasės draugų darbą', q: 'Kuo kas dirba?',
+  who: ['Simona', 'Kęstutis', 'Rolandas', 'Vida', 'Artūras', 'Loreta'],
+  opts: ['policininkas', 'vairuotojas', 'mokytoja', 'gydytoja', 'pardavėjas', 'programuotojas', 'virėja'], a: [3, 1, 5, 2, 0, 6],
+  s: `F Kęstuti, ar čia tu? Nemačiau tavęs nuo mokyklos!
+M Simona! Kaip smagu tave matyti! Kur dabar dirbi?
+F Aš dirbu ligoninėje, esu vaikų gydytoja.
+M Tu visada gerai mokeisi. O aš norėjau būti policininkas, bet dabar vairuoju autobusą.
+F Ar tau patinka?
+M Labai! Kiekvieną dieną matau naujų žmonių. Ar žinai, ką veikia Rolandas?
+F Rolandas dirba banke su kompiuteriais. Jis yra programuotojas.
+M Taip, jis ir mokykloje visą laiką sėdėjo prie kompiuterio. O Vida?
+F Vida dirba mūsų senoje mokykloje. Ji moko vaikus matematikos.
+M Tikrai? Vida matematikos nemėgo!
+F O dabar vaikai ją labai myli. Artūrą mačiau per televizorių: jis dirba policijoje.
+M Artūras? Aš galvojau, kad jis dirba parduotuvėje.
+F Ne, parduotuvę turėjo jo tėvas, bet jau seniai ją uždarė.
+M Aišku. O Loreta? Mokykloje ji kepė labai skanius pyragus.
+F Ji ir dabar kepa! Loreta dirba restorano virtuvėje. Jos patiekalai labai skanūs.
+M Gal visi kartu ten susitikime?
+F Puiki mintis!`
+},
+l6: {
+  about: 'pokalbį su autobuso vairuotoja',
+  ex: ['Jurgita vairuoja autobusą.', 1],
+  items: [
+    ['Anksčiau Jurgita dirbo kirpykloje.', 1],
+    ['Vairavimo egzaminą Jurgita išlaikė iš pirmo karto.', 0],
+    ['Jurgita visada pradeda dirbti po pietų.', 0],
+    ['Jurgita turi vaikų.', 1],
+    ['Jurgitos keleiviai su ja nesisveikina.', 0]
+  ],
+  s: `M Laba diena! Šiandien kalbamės su Jurgita. Ji vairuoja miesto autobusą. Jurgita, ar seniai dirbate šį darbą?
+F Jau šešerius metus. Anksčiau buvau kirpėja.
+M Kodėl pakeitėte darbą?
+F Kirpykloje reikėjo visą dieną stovėti, ir man skaudėjo kojas. O vairuoti aš visada mėgau.
+M Ar sunku buvo išmokti vairuoti autobusą?
+F Mokiausi keturis mėnesius. Egzaminą išlaikiau tik antrą kartą.
+M Kada prasideda jūsų darbo diena?
+F Kartais labai anksti, ketvirtą ryto. Bet tada antrą valandą jau esu namie ir turiu laiko savo vaikams.
+M O kas jums labiausiai patinka?
+F Žmonės! Daug keleivių mane jau pažįsta ir kiekvieną rytą sako „labas rytas“. Viena močiutė per Kalėdas man padovanojo pyragą.
+M Geros kelionės, Jurgita!`
+},
+r9: {
+  l: [
+    'Labas, Karoli,\nrytoj {0} ateiti į darbą, {1} serga mano sūnus. Dirbsiu namie. Dokumentai susitikimui yra {2} mano stalo. Jeigu turėsi klausimų, paskambink {3}.\nInga',
+    'Labas, Inga,\nnesijaudink, dokumentus jau radau. Susitikimas bus ne devintą, {4} dešimtą valandą. Paskui aš {5} parašysiu ir viską papasakosiu. Direktorė sakė, {6} gali dirbti namie visą savaitę.\nKarolis'
+  ],
+  cards: ['negaliu', 'nes', 'ant', 'man', 'o', 'tau', 'kad', 'su', 'į'],
+  why: ['kodėl? → nes serga sūnus', 'yra kur? → ant stalo', 'paskambink kam? → man', 'ne devintą, o dešimtą', 'aš parašysiu kam? → tau', 'sakė, kad gali dirbti namie']
+},
+r10: {
+  ask: 'Ką direktorė sako Tomui?', who: ['Tomas', 'Direktorė'],
+  q: [
+    'Laba diena. Aš Tomas. Atėjau dėl vairuotojo darbo.',
+    'Penkerius metus vairavau sunkvežimį Vokietijoje.',
+    'Taip, gana gerai. Dar moku anglų kalbą.',
+    'Mano šeima gyvena čia. Norėjau būti su vaikais.',
+    'Tai man labai tinka. Kokios darbo valandos?',
+    'Gerai. O koks atlyginimas?',
+    'Sutinku. Kada galiu pradėti?'
+  ],
+  opts: [
+    'Tai turbūt gerai kalbate vokiškai?',
+    'Pirmus tris mėnesius – tūkstantis keturi šimtai eurų. Vėliau bus daugiau.',
+    'Suprantu. Pas mus kiekvieną vakarą būsite namie: prekes vežame tik po Kauną.',
+    'Deja, šiandien parduotuvė jau nedirba.',
+    'Laba diena, Tomai. Prašom sėstis. Kur dirbote anksčiau?',
+    'Nuo septynių iki keturių. Savaitgaliais nedirbame.',
+    'Puiku, kalbos mums reikalingos. O kodėl grįžote į Lietuvą?'
+  ],
+  a: [4, 0, 6, 2, 5, 1]
+},
+r11: {
+  kind: 'ad',
+  t: [
+    ['REIKIA VALYTOJOS (-O)', 'Ieškome žmogaus, kuris valytų biurą. Darbas vakarais, nuo 18 iki 21 val., penkias dienas per savaitę. Patirties nereikia – viską parodysime. Mokame 9 eurus už valandą. Biuras yra miesto centre. Skambinkite Irenai.'],
+    ['DARBAS VAIKŲ DARŽELYJE', 'Darželis „Bitutė“ ieško auklėtojos padėjėjos. Darbo laikas – nuo 7 iki 15 val. Reikia mylėti vaikus ir gerai kalbėti lietuviškai. Vasarą – ilgos atostogos. Pietūs darželyje nemokami. Rašykite mums el. paštu.'],
+    ['DARBAS SANDĖLYJE', 'Didelei parduotuvei reikia sandėlio darbuotojų. Dirbti reikia naktimis, keturias naktis per savaitę. Darbas sunkus, todėl ieškome stiprių žmonių. Mokame 1 600 eurų per mėnesį. Jeigu gyvenate toli, į darbą jus atveš mūsų autobusas.']
+  ],
+  ex: ['Čia dirbsite su vaikais.', 1],
+  items: [
+    ['Čia dirba tik vakare.', 0],
+    ['Čia svarbu mokėti kalbą.', 1],
+    ['Įmonė atveža darbuotojus į darbą.', 2],
+    ['Darbuotojams nereikia mokėti už maistą.', 1],
+    ['Tinka ir žmogus, kuris niekada nedirbo tokio darbo.', 0],
+    ['Čia reikia dirbti, kai kiti miega.', 2]
+  ]
+},
+r12: {
+  l: [
+    'Laba diena, pone Petrai,\nrašau jums {0} darbo jūsų kavinėje. Dvejus metus dirbau restorane, {1} turiu daug patirties. Kalbu lietuviškai, rusiškai {2} truputį angliškai. Ar galiu ateiti {3} pokalbį kitą savaitę?\nAlina',
+    'Laba diena, Alina,\nkviečiu jus ateiti antradienį, dešimtą valandą. Pasiimkite pasą ir diplomą, {4} turiu pamatyti jūsų dokumentus. Kavinė dirba {5} aštuntos ryto iki devintos vakaro. Ją rasite senamiestyje, {6} Rotušės aikštės.\nPetras'
+  ],
+  gaps: [['dėl'], ['todėl', 'tad', 'taigi', 'tai', 'ir'], ['ir', 'bei'], ['į'], ['nes', 'kadangi', 'mat'], ['nuo'], ['prie', 'šalia', 'netoli', 'greta', 'arti', 'ties', 'už']],
+  why: ['dirbau dvejus metus → todėl turiu patirties', 'lietuviškai, rusiškai ir angliškai', 'ateiti kur? → į pokalbį', 'kodėl pasiimti? → nes turiu pamatyti dokumentus', 'nuo aštuntos iki devintos', 'yra kur? → prie aikštės']
+},
+r13: {
+  ex: { q: 'Susitikimas bus ne antrame, o ketvirtame aukšte.', o: ['Susitikimo nebus.', 'Reikia eiti į ketvirtą aukštą.', 'Susitikimas bus ketvirtą valandą.'], a: 1 },
+  items: [
+    { q: 'Evelina, antrą valandą paskambins klientas iš Olandijos. Būk, prašau, prie telefono. Direktorius', lead: 'Evelina turi', o: ['skambinti direktoriui.', 'važiuoti į Olandiją.', 'laukti, kol paskambins klientas.'], a: 2 },
+    { q: 'Ieškome pardavėjos. Dirbti išmokysime. Reikia kalbėti lietuviškai ir rusiškai.', o: ['Tinka ir žmogus, kuris niekada nedirbo parduotuvėje.', 'Reikia mokėti tik vieną kalbą.', 'Parduotuvė ieško kalbų mokytojos.'], a: 0 },
+    { q: 'Kolegos, virtuvėje rasite tortą. Šiandien mano gimtadienis! Skanaus! Zita', o: ['Zita prašo nupirkti tortą.', 'Zita vaišina kolegas.', 'Zita šiandien nedirba.'], a: 1 },
+    { q: 'Liepos mėnesį biblioteka dirba tik pirmadieniais–ketvirtadieniais, nuo 10 iki 16 val.', o: ['Liepą biblioteka uždaryta.', 'Liepą biblioteka dirba ir penktadieniais.', 'Liepą penktą valandą vakaro biblioteka jau nedirba.'], a: 2 },
+    { q: 'Anglų kalbos kursai tiems, kurie tik pradeda mokytis. Pirma pamoka nemokama. Grupėje – iki 8 žmonių.', o: ['Grupės yra nedidelės.', 'Visi kursai yra nemokami.', 'Kursai tinka tiems, kurie gerai kalba angliškai.'], a: 0 },
+    { q: 'Laba diena, mokytoja. Domas šiandien į mokyklą neateis, jo temperatūra aukšta. Domo mama', o: ['Mokytoja serga.', 'Domas serga.', 'Domas ateis vėliau.'], a: 1 }
+  ]
+},
+r14: {
+  text: `Sveikas, Nerijau,
+pirmasis mėnuo naujame darbe jau {0}! Dirbu didelėje įmonėje, kuri {1} baldus. Mano kolegos draugiški, o vadovė viską {2}, kai ko nors nesuprantu.
+Darbas {3} aštuntą ryto, todėl turiu keltis šeštą. Dvyliktą valandą turime {4}. Tada visi einame į valgyklą. Ten galima ir pavalgyti, ir pasikalbėti.
+Šiandien gavau savo pirmą {5}: tūkstantį du šimtus eurų! Vakare kviečiu draugus į kavinę. Šį kartą už visus {6} aš. Ateik ir tu!
+Viltė`,
+  gaps: [
+    [['atidarė', 'baigėsi', 'grįžo'], 1],
+    [['gamina', 'valgo', 'mokosi'], 0, 'įmonė gamina baldus'],
+    [['pamiršta', 'paaiškina', 'nusiperka'], 1, 'ko nors nesuprantu → vadovė paaiškina'],
+    [['prasideda', 'pasibaigia', 'vėluoja'], 0, 'keliuosi šeštą, nes darbas prasideda aštuntą'],
+    [['pamoką', 'atostogas', 'pertrauką'], 2, 'einame valgyti → turime pertrauką'],
+    [['dokumentą', 'atlyginimą', 'laišką'], 1, 'gavau eurų už darbą → atlyginimą'],
+    [['gyvenu', 'dirbu', 'moku'], 2, 'už visus kavinėje moku aš']
+  ]
+},
+w3: {
+  pic: 'A07', task: 'Paveikslėlyje matote savo draugo šeimą. Jūs esate pas juos svečiuose. Parašykite savo sesei žinutę',
+  bullets: ['kokia tai šeima', 'ką daro tėtis ir sūnus', 'ką daro seneliai', 'ar jums ten patinka'],
+  model: 'Labas, Kristina! Esu svečiuose pas draugo šeimą. Šeima didelė: tėvai, vaikai ir seneliai. Tėtis padeda sūnui daryti namų darbus. Močiutė skaito, o senelis žiūri televizorių. Man čia labai patinka!'
 },
 s1: ['Kur ir kuo jūs dirbate?', 'Kada prasideda ir baigiasi jūsų darbo diena?', 'Kas jums patinka jūsų darbe, o kas nepatinka?', 'Kur mokėtės po mokyklos?', 'Kodėl mokotės lietuvių kalbos?'],
 s2: { pics: ['P07', 'P02'], topic: 'darbus namuose', q: ['Kokius darbus darote namuose?', 'Kas jūsų šeimoje tvarko namus?', 'Ar jums patinka dirbti sode? Kodėl?'], ask: ['Ar jūs mėgstate gaminti maistą?', 'Kada jūs tvarkote namus?'] },

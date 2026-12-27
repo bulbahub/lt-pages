@@ -154,6 +154,15 @@ r7: {
     { q: 'Jeigu norite draugauti, geriau', o: ['laukti skambučio.', 'paskambinti pirmam.', 'būti vienam.'], a: 1 }
   ]
 },
+r8: {
+  title: 'Kaip atsirado telefonas?',
+  text: `Šiandien telefonas yra mūsų {0} draugas. O kaip jis atsirado? 1876 metais Aleksandras Belas paskambino savo {1}, {2} buvo kitame kambaryje. Belas pasakė: „Ateikite čia, noriu jus pamatyti!“
+
+Lietuvoje telefonas atsirado 1882 metais mažame {3} – Rietave. Pirmieji telefonai buvo dideli, o skambinti buvo brangu.
+
+1973 metais žmonės pamatė pirmą mobilųjį telefoną. Jis svėrė daugiau negu vieną {4}! Dabar telefonai daug lengvesni. Jais galima ne tik skambinti, bet ir klausytis {5}, rašyti {6} žinutes, fotografuoti arba mokėti parduotuvėje. Tik nepamirškite kartais telefono išjungti!`,
+  gaps: [[['geriausias', 'geriausią', 'geriausio'], 0, 'koks draugas? → geriausias'], [['kolega', 'kolegą', 'kolegai'], 2, 'paskambino kam? → kolegai'], [['kuris', 'kurį', 'kuriam'], 0, 'kolega buvo kambaryje → kuris'], [['miestelis', 'miestelyje', 'miestelio'], 1, 'kur? → mažame miestelyje'], [['kilogramas', 'kilogramo', 'kilogramą'], 2, 'svėrė kiek? → vieną kilogramą'], [['muzika', 'muziką', 'muzikos'], 2, 'klausytis ko? → muzikos'], [['trumpos', 'trumpas', 'trumpų'], 1, 'rašyti kokias žinutes? → trumpas']]
+},
 w1: {
   icon: '💬', ad: ['Kalbų kavinė ieško naujų draugų!', 'Kiekvieną antradienį kalbamės lietuviškai, angliškai ir rusiškai.', 'Dalyvio anketa: kalbu-kavine.lt'], title: 'DALYVIO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kokia jūsų gimtoji kalba?', 'Kiek laiko mokotės lietuvių kalbos?', 'Ką mėgstate veikti laisvalaikiu?', 'Apie ką mėgstate kalbėtis?', 'Kas jums papasakojo apie mūsų kavinę?'],
@@ -163,6 +172,138 @@ w2: {
   task: 'Jūs negalite ateiti į draugės gimtadienį.', what: 'jai žinutę',
   bullets: ['kodėl negalite ateiti;', 'ko jai linkite;', 'kada norite susitikti.'],
   model: 'Labas, Egle! Labai ačiū už kvietimą, bet negaliu ateiti, nes serga dukra. Sveikinu tave su gimtadieniu! Linkiu laimės ir sveikatos. Gal susitinkame kitą šeštadienį kavinėje? Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'svečius', q: 'Kaip kas atvyks į gimtadienį?',
+  who: ['Akvilė', 'Rūta', 'Marius', 'Inga', 'Domantas', 'Aldona'],
+  opts: ['automobiliu', 'dviračiu', 'motociklu', 'pėsčiomis', 'autobusu', 'taksi', 'traukiniu'], a: [4, 6, 1, 3, 0, 5],
+  s: `M Akvile, ačiū, kad padedi! Mano gimtadienis jau rytoj. Kaip tu pati atvažiuosi?
+F Atvažiuosiu autobusu. Jis sustoja prie tavo namo.
+M Puiku. O Rūta? Ji gyvena Kaune.
+F Rūta norėjo važiuoti automobiliu, bet jis sugedo. Todėl ji atvažiuos traukiniu.
+M Gerai, aš ją pasitiksiu stotyje. O Marius turbūt atvažiuos motociklu?
+F Motociklą jis pardavė. Dabar jis visur važiuoja dviračiu, net kai lyja!
+M Šaunuolis! O Inga? Gal ji atvažiuos su tavimi?
+F Ne, ji ateis pėsčiomis. Ji sako, kad iki tavo namų eina tik dešimt minučių.
+M Taip, ji gyvena kitoje parko pusėje. O Domantas?
+F Domantas atvažiuos automobiliu, nes veš gitarą ir didelį tortą.
+M Tortą? Kokį tortą?
+F Oi! Aš nieko nesakiau!
+M Gerai, gerai, nieko negirdėjau. O kaip atvyks teta Aldona? Jai sunku vaikščioti.
+F Jai aš užsakiau taksi. Ji bus pas tave šeštą valandą.
+M Labai ačiū, Akvile! Tu geriausia draugė.`
+},
+l6: {
+  about: 'pokalbį apie kalbų kavinę',
+  ex: ['Vakar Ramunė buvo kalbų kavinėje.', 1],
+  items: [
+    ['Kalbų kavinėje reikia išjungti telefoną.', 1],
+    ['Kalbų kavinėje dirba mokytojas.', 0],
+    ['Už susitikimą mokėti nereikia.', 1],
+    ['Susitikimai vyksta kiekvieną savaitę.', 0],
+    ['Vyras, kuris kalba su Ramune, nenori eiti į kalbų kavinę.', 0]
+  ],
+  s: `M Labas, Ramune! Kur vakar buvai? Skambinau, bet tu neatsakei.
+F Labas! Buvau kalbų kavinėje. Ten telefonus reikia išjungti.
+M Kalbų kavinė? Kas tai?
+F Ten susitinka žmonės iš įvairių šalių, geria kavą ir kalba lietuviškai. Ant kiekvieno stalo yra kortelės su klausimais.
+M Ar ten yra mokytojas?
+F Ne, tai ne pamoka. Bet visada ateina keli lietuviai. Jie mums padeda.
+M O kiek tai kainuoja?
+F Nieko. Moki tik už savo kavą.
+M Įdomu. Bet aš kalbu su klaidomis.
+F Visi kalba su klaidomis! Vakar vienas vyras norėjo pasakyti „noriu sūrio“, o pasakė „noriu sūnaus“. Visi juokėmės, jis irgi.
+M Gerai! Kada tu vėl eisi?
+F Susitinkame du kartus per mėnesį. Kitas susitikimas bus po dviejų savaičių, ketvirtadienį.
+M Puiku, einu su tavimi!`
+},
+r9: {
+  l: [
+    'Sveikas, Ignai,\nšeštadienį švenčiu {0} gimtadienį. Šventė bus kavinėje {1} upės. Atsinešk gitarą, {2} norime dainuoti. Pakviesk ir Robertą, nes aš neturiu {3} telefono numerio.\nGoda',
+    'Labas, Goda,\nlabai ačiū, kad pakvietei {4}! Robertas ateis {5} aštuntą, nes ilgai dirba. Ar galiu ateiti {6} drauge? Jos vardas Emilija.\nIgnas'
+  ],
+  cards: ['savo', 'prie', 'nes', 'jo', 'mane', 'tik', 'su', 'man', 'į'],
+  why: ['kavinė kur? → prie upės', 'kodėl gitarą? → nes norime dainuoti', 'kieno numerio? Roberto → jo', 'pakvietei ką? → mane', 'ne anksčiau → tik aštuntą', 'ateiti su kuo? → su drauge']
+},
+r10: {
+  ask: 'Ką vyras sako moteriai?', who: ['Moteris', 'Vyras'],
+  q: [
+    'Labas, Arvydai! Seniai tave mačiau. Kaip gyveni?',
+    'Aš neseniai grįžau iš Ispanijos. Gyvenau ten pusę metų.',
+    'Mokiau vaikus anglų kalbos. Dabar vėl ieškau darbo.',
+    'Tikrai? Labai gerai! Gal galime susitikti ir pasikalbėti?',
+    'Rytoj man tinka. Kur susitinkame?',
+    'Žinoma, prisimenu! Ten buvo skaniausi pyragaičiai.',
+    'Ačiū! Tada iki rytojaus!'
+  ],
+  opts: [
+    'Gal toje pačioje kavinėje prie universiteto? Ar dar ją prisimeni?',
+    'Mano sesers mokykloje reikia anglų kalbos mokytojos. Galiu duoti jos numerį.',
+    'Ne, futbolo aš nežiūriu.',
+    'Oho! Ką ten veikei?',
+    'Jie ir dabar tokie pat skanūs. Šį kartą aš mokėsiu už mus abu.',
+    'Labas, Sigita! Gerai, tik labai daug dirbu. O tu?',
+    'Žinoma. Šį vakarą negaliu, bet rytoj po darbo esu laisvas.'
+  ],
+  a: [5, 3, 1, 6, 0, 4]
+},
+r11: {
+  kind: 'msg',
+  t: [
+    ['Živilė', 'Labas! Penktadienį Tado gimtadienis. Gal nupirkime jam dovaną kartu? Jis seniai nori kelioninės kuprinės. Mačiau gražią už 75 eurus. Jeigu sutinkate, rytoj po darbo ją nupirksiu. Pinigus atiduosite vėliau.'],
+    ['Nojus', 'Sveika, Živile! Puiki mintis, bet kuprinę jis jau turi – mačiau ją vakar. Gal geriau bilietas į krepšinio varžybas? Mano brolis dirba arenoje, todėl bilietas kainuos pigiau. O tortą iškepsiu aš.'],
+    ['Karina', 'Labas! Man patinka Nojaus pasiūlymas. Duosiu 25 eurus. Tik penktadienį vėluosiu, nes iki aštuonių mano anglų kalbos pamoka. Ar galite su tortu manęs palaukti? Atviruką jau nupiešiau!']
+  ],
+  ex: ['Rašo, kad draugas jau turi kuprinę.', 1],
+  items: [
+    ['Pirmas (-a) pasiūlė pirkti dovaną kartu.', 0],
+    ['Į šventę ateis vėliau.', 2],
+    ['Moka kepti tortą.', 1],
+    ['Mokosi užsienio kalbos.', 2],
+    ['Gali nupirkti dovaną rytoj.', 0],
+    ['Gali pigiau nupirkti bilietą.', 1]
+  ]
+},
+r12: {
+  l: [
+    'Labas, Renatai,\nar gali {0} padėti? Sugedo mano kompiuteris, {1} rytoj turiu išsiųsti labai svarbų darbą. Skambinau {2} taisyklą, bet ten niekas neatsako. Tu juk viską žinai {3} kompiuterius!\nSaulė',
+    'Sveika, Saule,\nnesijaudink! Atvažiuosiu pas tave šiandien {4} darbo, apie šeštą valandą. Atvešiu ir savo kompiuterį, {5} galėtum dirbti šį vakarą. Tik parašyk, {6} aukšte tu gyveni. Namo numerį prisimenu.\nRenatas'
+  ],
+  gaps: [['man'], ['o', 'bet', 'ir', 'tačiau'], ['į'], ['apie'], ['po', 'iš'], ['kad', 'kuriuo'], ['kelintame', 'kuriame', 'kokiame']],
+  why: ['kompiuteris sugedo, o rytoj turiu išsiųsti darbą', 'skambinau kur? → į taisyklą', 'žinai apie ką? → apie kompiuterius', 'kada? → po darbo', 'kam? → kad galėtum dirbti', 'kelintame aukšte?']
+},
+r13: {
+  ex: { q: 'Kirpykla dirba be registracijos – tiesiog ateikite!', o: ['Kirpykla šiandien nedirba.', 'Reikia užsiregistruoti internetu.', 'Registruotis nereikia.'], a: 2 },
+  items: [
+    { q: 'Vaidai, vėluoju 20 minučių. Užsakyk man kavos! Toma', lead: 'Vaidas turi', o: ['užsakyti kavos Tomai.', 'ateiti po 20 minučių.', 'nupirkti Tomai maisto.'], a: 0 },
+    { q: 'Batus pataisysime per dvi dienas. Jeigu reikia greičiau – per valandą, bet dvigubai brangiau.', o: ['Visada reikia laukti dvi dienas.', 'Jeigu skubate, mokėsite daugiau.', 'Per valandą batų pataisyti negali.'], a: 1 },
+    { q: 'Ieškau draugės, su kuria galėčiau kalbėti lietuviškai. Esu iš Gruzijos, skaniai gaminu! Nino', o: ['Nino parduoda maistą.', 'Nino nori daugiau kalbėti lietuviškai.', 'Nino moko gruzinų kalbos.'], a: 1 },
+    { q: 'Pirma paimkite numerėlį prie durų, tada laukite.', o: ['Čia nereikia laukti.', 'Laukti reikia lauke.', 'Pirmiausia turite paimti numerėlį.'], a: 2 },
+    { q: 'Labas, dabar negaliu kalbėti, esu pas gydytoją. Vakare paskambinsiu. Rita', o: ['Rita paskambins vėliau.', 'Rita prašo jai paskambinti vakare.', 'Rita dirba gydytoja.'], a: 0 },
+    { q: 'Taisome telefonus. Jeigu nepataisysime, mokėti nereikės.', o: ['Taisyti telefoną visada nemokama.', 'Čia parduoda naujus telefonus.', 'Mokėsite tik tada, kai telefonas veiks.'], a: 2 }
+  ]
+},
+r14: {
+  text: `Sveikas, Rimvydai,
+ar mane {0}? Prieš dvejus metus kartu lankėme lietuvių kalbos kursus. Vakar tvarkiau stalą ir {1} mūsų grupės nuotrauką. Kaip greitai bėga {2}!
+Dabar gyvenu Klaipėdoje ir dirbu kirpykloje. Turiu daug klientų, todėl lietuviškai kalbu kasdien. Kartais dar darau {3}, bet visi mane supranta.
+Kitą savaitę {4} į Vilnių. Gal galime susitikti? Norėčiau kartu {5} kur nors kavinėje ir prisiminti mokytoją Reginą. Ji buvo tokia {6}, niekada ant mūsų nepyko! Parašyk, kada turi laiko.
+Nijolė`,
+  gaps: [
+    [['pažadini', 'prisimeni', 'nusiperki'], 1],
+    [['radau', 'išgėriau', 'paklausiau'], 0, 'tvarkiau stalą ir radau nuotrauką'],
+    [['oras', 'darbas', 'laikas'], 2, 'greitai bėga laikas'],
+    [['pietų', 'klaidų', 'nuotraukų'], 1, 'dar darau klaidų, bet mane supranta'],
+    [['atvažiuosiu', 'gyvensiu', 'pasiliksiu'], 0, 'į Vilnių atvažiuosiu'],
+    [['paplaukioti', 'pamiegoti', 'papietauti'], 2, 'kavinėje galima papietauti'],
+    [['pikta', 'gera', 'griežta'], 1, 'niekada nepyko → gera']
+  ]
+},
+w3: {
+  pic: 'P08', task: 'Paveikslėlyje matote savo draugę Neringą. Ji išvažiuoja autobusu. Parašykite kitai draugei žinutę',
+  bullets: ['kur išvažiuoja Neringa', 'kas yra su ja stotyje', 'ką daro kiti žmonės', 'kada Neringa grįš'],
+  model: 'Labas, Daina! Šiandien Neringa išvažiavo į Rygą. Stotyje buvo jos vyras, jis stovėjo prie autobuso. Kiti žmonės dėjo lagaminus ir rodė bilietus. Neringa grįš sekmadienį vakare. Pasitikime ją kartu!'
 },
 s1: ['Ar turite daug draugų? Papasakokite apie geriausią draugą.', 'Ką veikiate su draugais savaitgalį?', 'Kaip švenčiate savo gimtadienį?', 'Kur susipažinote su savo draugais?', 'Kaip dažnai einate į kirpyklą?'],
 s2: { pics: ['P37', 'P31b'], topic: 'draugus ir šventes', q: ['Kada jūsų gimtadienis?', 'Ką paprastai dovanojate draugams?', 'Ar mėgstate žiūrėti filmus su draugais? Kokius?'], ask: ['Ar jūs dažnai susitinkate su draugais?', 'Kokios dovanos jums patinka?'] },

@@ -155,6 +155,13 @@ r7: {
     { q: 'Duoną geriausia laikyti', o: ['šaldytuve.', 'ant lango.', 'medinėje dėžutėje.'], a: 2 }
   ]
 },
+r8: {
+  title: 'Bulvės Lietuvoje',
+  text: `Šiandien sunku įsivaizduoti lietuvišką virtuvę be {0}. Bet bulvės nėra lietuviškos. Jos atkeliavo iš {1} Amerikos. Ilgai žmonės bulvių bijojo ir jų nevalgė, nes nežinojo, kaip jas gaminti. Tik {2} amžiuje bulvės tapo svarbiu maistu.
+
+Iš bulvių galima pagaminti daug {3} patiekalų. {4} patiekalas yra cepelinai. Juos valgome su {5} ir spirgučiais. Cepelinams pagaminti reikia daug laiko, todėl žmonės juos dažniausiai verda savaitgalį, kai visa šeima yra namie. Cepelinai patinka ir {6}, kurie atvažiuoja į Lietuvą. Tik nevalgykite per daug: du cepelinai – tai jau dideli pietūs!`,
+  gaps: [[['bulvėms', 'bulves', 'bulvių'], 2, 'be ko? → be bulvių'], [['tolima', 'tolimą', 'tolimos'], 2, 'iš kokios Amerikos? → iš tolimos'], [['devynioliktas', 'devynioliktame', 'devyniolikto'], 1, 'kada? → devynioliktame amžiuje'], [['skanūs', 'skanius', 'skanių'], 2, 'daug kokių patiekalų? → skanių'], [['Garsiausias', 'Garsiausią', 'Garsiausio'], 0, 'koks patiekalas? → garsiausias'], [['grietinė', 'grietine', 'grietinę'], 1, 'su kuo? → su grietine'], [['turistams', 'turistai', 'turistus'], 0, 'patinka kam? → turistams']]
+},
 w1: {
   icon: '📖', ad: ['Žurnalas „Skanūs namai“ ieško geriausio šeimos recepto!', 'Pirmos vietos prizas – nauja orkaitė.', 'Dalyvio anketą rasite čia: skanusnamai.lt'], title: 'DALYVIO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kiek jums metų?', 'Kokį patiekalą gaminate geriausiai?', 'Kokių produktų jam reikia?', 'Kas jus išmokė gaminti?', 'Koks jūsų el. pašto adresas?'],
@@ -164,6 +171,133 @@ w2: {
   task: 'Jūs švęsite gimtadienį kavinėje.', what: 'kvietimą draugui',
   bullets: ['kada ir kur bus šventė;', 'ką valgysite ir veiksite;', 'ką draugas turi atsinešti.'],
   model: 'Labas, Pavelai! Kviečiu tave į savo gimtadienį gegužės 15 dieną, 18 valandą, kavinėje „Liepa“. Valgysime picą ir tortą, šoksime. Atsinešk gitarą ir gerą nuotaiką! Iki! Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'draugų pietus prie ežero', q: 'Ką kas atneš?',
+  who: ['Neringa', 'Tomas', 'Vaidas', 'Giedrius', 'Aušra', 'Milda'],
+  opts: ['sūris', 'mėsa', 'pyragas', 'vaisiai', 'duona', 'sultys', 'salotos'], a: [2, 5, 1, 4, 0, 6],
+  s: `F Tomai, sekmadienį visi važiuojame prie ežero. Reikia nuspręsti, ką kas atneš.
+M Gerai. O ką atneši tu, Neringa?
+F Aš iškepsiu pyragą su slyvomis.
+M Skanu! O aš nupirksiu mėsos. Kepsime ją ant laužo.
+F Ne, Tomai, mėsą atneš Vaidas. Jo brolis turi ūkį.
+M Puiku. Tada aš atnešiu sulčių.
+F Gerai. Bus karšta, visi norės gerti. Nupirk kelis butelius.
+M Nupirksiu. O Giedrius? Gal jis atneš vaisių?
+F Giedrius gyvena šalia kepyklos. Geriau paprašykime jo šviežios duonos.
+M Gerai. O Aušra, kaip visada, padarys salotų?
+F Ne, šį kartą ji nori atnešti sūrio. Ji pati jį daro!
+M Tikrai? Labai noriu paragauti. Tai kas padarys salotas?
+F Milda. Ji turi daržą, ten labai daug pomidorų ir agurkų.
+M Puiku. O vaisių tikrai nereikia?
+F Ne. Prie ežero yra miškas, ten rasime uogų.
+M Tada viskas. Iki sekmadienio!`
+},
+l6: {
+  about: 'kvietimą į ūkininkų turgų',
+  ex: ['Turgus vyksta šeštadieniais.', 1],
+  items: [
+    ['Geriausia į turgų ateiti po pietų.', 0],
+    ['Produktų galima paragauti nemokamai.', 1],
+    ['Virėjas Paulius parodys, kaip kepti duoną.', 0],
+    ['Į turgų reikia ateiti su savo krepšiu.', 1],
+    ['Turguje visi ūkininkai priima korteles.', 0]
+  ],
+  s: `M Mieli miestiečiai! Kiekvieną šeštadienį kviečiame jus į ūkininkų turgų prie senosios stoties.
+F Čia rasite šviežių daržovių, sūrių, medaus ir skanios duonos. Viską augina ir gamina patys ūkininkai.
+M Turgus prasideda septintą valandą ryto. Ateikite anksti, nes po vienuoliktos geriausių produktų jau nebus.
+F Prieš pirkdami galite visko paragauti. Tai nieko nekainuoja.
+M Šį šeštadienį pas mus bus ir garsus virėjas Paulius. Jis parodys, kaip išvirti moliūgų sriubą.
+F Atsineškite savo krepšį, nes maišelių mes neduodame. Ir nepamirškite grynųjų pinigų: daug ūkininkų kortelių nepriima.
+M Automobilį galite palikti prie stoties, aikštelė nemokama. Laukiame jūsų!`
+},
+r9: {
+  l: [
+    'Miela Rasa,\nsekmadienį kepsiu {0} obuolių pyragą. Kviečiu tave {1} svečius! Ateik trečią valandą, {2} pyragas bus dar šiltas. Nieko nepirk – {3} jau turiu.\nOnutė',
+    'Labas, Onute,\načiū {4} kvietimą! Būtinai ateisiu. Tik noriu paklausti, {5} galiu ateiti su sūnumi? Gal gali iškepti ir mažą pyragą {6} riešutų? Sūnus jų nevalgo.\nRasa'
+  ],
+  cards: ['didelį', 'į', 'kai', 'viską', 'už', 'ar', 'be', 'kad', 'jai'],
+  why: ['kviečiu kur? → į svečius', 'kada? → kai pyragas bus šiltas', 'turiu ką? → viską', 'ačiū už ką? → už kvietimą', 'noriu paklausti, ar galiu', 'sūnus nevalgo riešutų → pyragas be riešutų']
+},
+r10: {
+  ask: 'Ką padavėja sako klientui?', who: ['Klientas', 'Padavėja'],
+  q: [
+    'Laba diena. Norėčiau užsakyti staliuką šiam vakarui.',
+    'Keturiems: dviem suaugusiesiems ir dviem vaikams.',
+    'Apie septintą. Ar galime sėdėti lauke?',
+    'Gerai, tegul bus prie lango. O ar turite patiekalų vaikams?',
+    'Puiku. Dar noriu pasakyti, kad mano žmona nevalgo mėsos.',
+    'Skamba skaniai. Ar reikia ką nors mokėti dabar?',
+    'Tomas Rimkus. Numerį tuoj pasakysiu.'
+  ],
+  opts: [
+    'Ne, mokėsite vakare. Pasakykite tik savo vardą, pavardę ir telefono numerį.',
+    'Deja, vakare lis, todėl terasa nedirbs. Bet turiu gražų staliuką prie lango.',
+    'Laba diena. Keliems žmonėms?',
+    'Žinoma. Vaikai labai mėgsta mūsų blynelius su uogiene.',
+    'Atsiprašome, bet kavos šiandien nėra.',
+    'Gerai. O kelintą valandą ateisite?',
+    'Nieko baisaus. Jai galime pasiūlyti žuvies arba daržovių sriubos.'
+  ],
+  a: [2, 5, 1, 3, 6, 0]
+},
+r11: {
+  kind: 'msg',
+  t: [
+    ['Urtė', 'Labas, Motiejau ir Elze! Šeštadienį noriu kepti picą. Gal ateisite pas mane apie šeštą? Viską turiu, tik nėra sūrio. Gal kas nors gali nupirkti? Po vakarienės galėsime žiūrėti filmą.'],
+    ['Motiejus', 'Sveika, Urte! Mielai ateisiu, tik truputį vėliau, nes iki septynių dirbu kavinėje. Sūrio nupirksiu. Ar gali kepti picą be grybų? Nuo jų man skauda pilvą.'],
+    ['Elzė', 'Labas visiems! Labai gaila, bet šeštadienį negaliu: pas mus atvažiuoja teta iš Vokietijos. Mama kepa žuvį, o aš darau desertą. Gal susitinkame sekmadienį prie upės? Atnešiu jums pyrago.']
+  ],
+  ex: ['Kviečia draugus vakarienės.', 0],
+  items: [
+    ['Nevalgo grybų.', 1],
+    ['Turės svečių iš užsienio.', 2],
+    ['Dirba šeštadienį.', 1],
+    ['Siūlo kartu žiūrėti filmą.', 0],
+    ['Siūlo susitikti kitą dieną.', 2],
+    ['Turi ne visus produktus.', 0]
+  ]
+},
+r12: {
+  l: [
+    'Miela Dalia,\nlabai ačiū {0} receptų knygą! Vakar išviriau šaltibarščius. Vyras sakė, {1} jie labai skanūs, ir suvalgė dvi lėkštes. Šiandien noriu kepti pyragą {2} obuoliais. Ar žinai, {3} laiko jis turi būti orkaitėje?\nJanina',
+    'Sveika, Janina,\npyragas turi kepti keturiasdešimt minučių. Tik iš karto jo nevalgyk, {4} jis bus labai karštas! Kitą savaitę atvažiuosiu {5} tave ir paragausiu. Kavą, kaip žinai, geriu {6} cukraus.\nDalia'
+  ],
+  gaps: [['už'], ['kad', 'jog'], ['su'], ['kiek'], ['nes', 'kadangi', 'mat'], ['pas'], ['be']],
+  why: ['sakė, kad jie skanūs', 'pyragas su kuo? → su obuoliais', 'kiek laiko? → keturiasdešimt minučių', 'kodėl nevalgyti? → nes jis bus karštas', 'atvažiuosiu pas ką? → pas tave', 'kava be cukraus']
+},
+r13: {
+  ex: { q: 'Kava išsinešti – 20 % pigiau!', o: ['Kava kainuoja mažiau, jeigu geriate ne kavinėje.', 'Kava šiandien nemokama.', 'Kavos išsinešti negalima.'], a: 0 },
+  items: [
+    { q: 'Dienos pietūs – 8,50 Eur: sriuba, karštas patiekalas ir gėrimas. Tik darbo dienomis iki 15 val.', o: ['Savaitgalį pietūs kainuoja pigiau.', 'Sekmadienį dienos pietų nėra.', 'Už gėrimą reikia mokėti papildomai.'], a: 1 },
+    { q: 'Gerda, šaldytuve yra žuvis. Suvalgykite ją šiandien, rytoj ji jau bus nebegera. Močiutė', lead: 'Gerda turi', o: ['nupirkti žuvies.', 'palikti žuvį rytojui.', 'šiandien valgyti žuvį.'], a: 2 },
+    { q: 'Šiandien restorane – vestuvės. Kitų svečių laukiame nuo sekmadienio.', o: ['Šiandien restorane yra šventė.', 'Sekmadienį restoranas nedirba.', 'Šiandien restorane yra laisvų vietų.'], a: 0 },
+    { q: 'Šis pyragas – be cukraus ir be pieno. Jame yra riešutų.', o: ['Pyrage yra cukraus.', 'Pyragą gali valgyti visi.', 'Pyragas netinka, jeigu negalite valgyti riešutų.'], a: 2 },
+    { q: 'Sveikas, Arnai! Vakarienė bus ne septintą, o aštuntą: dar neturiu mėsos. Viktorija', o: ['Viktorija nevalgo mėsos.', 'Vakarienė bus valanda vėliau.', 'Arnas turi ateiti septintą.'], a: 1 },
+    { q: 'Prašome kavinėje nevalgyti savo maisto. Ačiū!', o: ['Čia galima valgyti tik kavinės maistą.', 'Kavinėje maisto nėra.', 'Savo maistą reikia padėti ant stalo.'], a: 0 }
+  ]
+},
+r14: {
+  text: `Sveika, Gabriele,
+vakar pirmą kartą pats {0} cepelinus! Tai buvo sunkus darbas. Pirmiausia nuskutau du kilogramus {1}. Paskui paėmiau mėsą ir {2} ją labai mažais gabaliukais. Virtuvė atrodė baisiai, nes viskas krito ant {3}.
+Kai atėjo svečiai, cepelinai dar virė, todėl pirma mes {4} salotas. Vėliau visi sakė, kad cepelinai labai {5}. Tėtis suvalgė net keturis!
+Kitą kartą gaminkime kartu! Aš nupirksiu visus {6}, o tu atnešk savo didelį puodą.
+Vytautas`,
+  gaps: [
+    [['gėriau', 'gaminau', 'dainavau'], 1],
+    [['bulvių', 'miltų', 'kiaušinių'], 0, 'cepelinai yra iš bulvių, jas reikia nuskusti'],
+    [['suskaičiavau', 'suradau', 'supjausčiau'], 2, 'labai mažais gabaliukais → supjausčiau'],
+    [['lubų', 'grindų', 'sienų'], 1, 'viskas krenta žemyn, ant grindų'],
+    [['valgėme', 'gėrėme', 'skaitėme'], 0, 'salotas valgėme'],
+    [['alkani', 'skanūs', 'garsūs'], 1, 'tėtis suvalgė keturis → skanūs'],
+    [['svečius', 'puodus', 'produktus'], 2, 'gaminti reikia iš ko? nupirksiu produktus']
+  ]
+},
+w3: {
+  pic: 'P21', task: 'Paveikslėlyje matote savo ekskursiją Vilniuje. Parašykite draugui žinutę',
+  bullets: ['kur jūs esate', 'koks yra oras', 'ką veikia žmonės', 'ką veiksite vėliau'],
+  model: 'Labas, Martynai! Dabar esu Vilniuje, Katedros aikštėje. Lyja, todėl daug žmonių su skėčiais. Turistai klausosi gido ir fotografuoja. Po ekskursijos eisime į kavinę gerti karštos arbatos. Iki!'
 },
 s1: ['Ką paprastai valgote pusryčiams?', 'Kas jūsų šeimoje gamina maistą?', 'Koks jūsų mėgstamiausias patiekalas? Kaip jį gaminate?', 'Ar dažnai valgote kavinėse? Kokiose?', 'Ko jūs nevalgote ir negeriate? Kodėl?'],
 s2: { pics: ['P12', 'P26'], topic: 'maistą', q: ['Ką jūs vakar valgėte vakarienei?', 'Ar sveika valgyti greitą maistą? Kodėl?', 'Kokį lietuvišką patiekalą mėgstate?'], ask: ['Ar jums patinka cepelinai?', 'Kur jūs paprastai pietaujate?'] },

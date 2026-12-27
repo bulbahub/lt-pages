@@ -157,6 +157,15 @@ r7: {
     { q: 'Jeigu pasikeisite butais su kita šeima,', o: ['nemokėsite už nakvynę.', 'mokėsite daug brangiau.', 'gyvensite viešbutyje.'], a: 0 }
   ]
 },
+r8: {
+  title: 'Kelionė į Nidą',
+  text: `Nida yra mažas miestelis tarp {0} ir marių. Kiekvieną {1} čia atvažiuoja daug {2}. Iš Klaipėdos pirmiausia reikia plaukti {3} keltu, o paskui dar maždaug 50 kilometrų važiuoti autobusu.
+
+Žmonės čia maudosi, vaikšto pajūriu ir valgo rūkytą žuvį. Nidoje yra aukštos smėlio kopos, nuo {4} matyti ir jūra, ir marios. Vakare daug kas eina žiūrėti, kaip leidžiasi saulė.
+
+Miestelyje stovi rašytojo Tomo Mano namas. Dabar {5} name yra muziejus. Nida labai patinka {6} su vaikais: oras čia švarus, o gatvės ramios.`,
+  gaps: [[['jūros', 'jūra', 'jūrą'], 0, 'tarp ko? → tarp jūros ir marių'], [['vasara', 'vasarą', 'vasaros'], 1, 'kada? → kiekvieną vasarą'], [['turistų', 'turistai', 'turistus'], 0, 'daug ko? → turistų'], [['didelis', 'didelį', 'dideliu'], 2, 'plaukti kokiu keltu? → dideliu'], [['kurios', 'kurių', 'kurias'], 1, 'nuo ko? nuo kopų → nuo kurių'], [['šis', 'šį', 'šiame'], 2, 'kur? → šiame name'], [['šeimoms', 'šeimos', 'šeimas'], 0, 'patinka kam? → šeimoms']]
+},
 w1: {
   icon: '🚴', ad: ['Keliaukime kartu!', 'Kelionė dviračiais po Latviją, liepos 10–17 d.', 'Keliautojo anketa: ratais-kartu.lt'], title: 'KELIAUTOJO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Iš kokios šalies esate?', 'Kokias kalbas mokate?', 'Ar turite savo dviratį?', 'Kokiose šalyse jau buvote?', 'Kodėl norite keliauti su mumis?'],
@@ -166,6 +175,132 @@ w2: {
   task: 'Jūs radote lagaminą.', what: 'skelbimą',
   bullets: ['kur ir kada jį radote;', 'kaip jis atrodo;', 'kaip žmogus gali jį atsiimti.'],
   model: 'Dėmesio! Vakar vakare autobusų stotyje, prie kasos, radau mažą juodą lagaminą. Ant jo yra raudona juostelė. Lagaminą galima atsiimti Antakalnio gatvėje 20. Skambinkite telefonu +37061234567 po 17 valandos.'
+},
+// Papildomos užduotys
+l5: {
+  about: 'kolegų atostogas', q: 'Kur kas atostogaus?',
+  who: ['Sandra', 'Gytis', 'Audrius', 'Vilija', 'Nerijus', 'Ieva'],
+  opts: ['kalnuose', 'kaime', 'Paryžiuje', 'Latvijoje', 'prie jūros', 'Ispanijoje', 'namie'], a: [2, 4, 0, 6, 3, 5],
+  s: `F Gyti, greitai vasara! Ar jau žinai, kur atostogausi?
+M Dar galvoju. O tu, Sandra?
+F Aš su draugėmis skrendu į Paryžių. Jau turiu bilietus!
+M Puiku! Aš norėjau skristi į Ispaniją, bet bilietai per brangūs. Todėl važiuosiu prie jūros, į Palangą.
+F Palangoje vasarą labai gera. O Audrius, kaip visada, bus kaime?
+M Ne, šiemet ne. Jo tėvai pardavė namą kaime. Audrius su sūnumi važiuos į Lenkiją, į kalnus.
+F Kalnuose gražu, bet aš bijau aukščio. O kur atostogaus Vilija?
+M Vilija niekur nevažiuos. Ji nori dažyti sienas ir pirkti naujus baldus, todėl per atostogas bus namie.
+F Oi, tai sunkus darbas! O Nerijus?
+M Nerijaus žmona yra iš Latvijos, jos tėvai gyvena Rygoje. Nerijus su žmona ten bus dvi savaites.
+F Rygoje gražu. O Ieva vakar man rodė naujus saulės akinius. Ji skrenda į Ispaniją!
+M Tikrai? Ar ji pirko tokius brangius bilietus?
+F Ne, ji juos nusipirko dar žiemą, kai jie buvo pigūs. Kitais metais ir tu pirk anksčiau!
+M Taip ir padarysiu.`
+},
+l6: {
+  about: 'gidės pasakojimą turistams autobuse',
+  ex: ['Turistai pirmiausia važiuos į Kernavę.', 0],
+  items: [
+    ['Turistams reikės pirkti bilietus į pilį.', 0],
+    ['Už pietus turistai mokės patys.', 1],
+    ['Kernavėje reikės patogių batų.', 1],
+    ['Vandenį autobuse reikia pirkti.', 0],
+    ['Vakare autobusas sustos prie viešbučio.', 0]
+  ],
+  s: `F Labas rytas! Aš esu jūsų gidė Vaiva. Šiandien važiuosime į Trakus ir į Kernavę.
+F Pirmiausia sustosime Trakuose. Ten būsime tris valandas. Kartu aplankysime pilį, o paskui turėsite laisvo laiko.
+F Bilietus į pilį jau turime, todėl eilėje stovėti nereikės.
+F Pietausime prie ežero. Būtinai paragaukite kibinų! Už pietus mokėsite patys.
+F Antrą valandą važiuosime į Kernavę. Ten daug lipsime į piliakalnius, todėl apsiaukite patogius batus.
+F Šiandien karšta, beveik trisdešimt laipsnių. Autobuse rasite nemokamo vandens.
+F Į Vilnių grįšime apie septintą vakaro. Autobusas sustos prie traukinių stoties, o ne prie viešbučio.
+F Jeigu turite klausimų, klauskite manęs. Geros kelionės!`
+},
+r9: {
+  l: [
+    'Sveikas, Pauliau,\nmes jau {0}! Gyvename {1} pat jūros, gražiame viešbutyje {2} baseinu. Oras geras, {3} vanduo jūroje dar šaltas.\nLina',
+    'Sveika, Lina,\nlabai ačiū {4} laišką! Aš dirbu {5} penktadienio, o šeštadienį atvažiuosiu {6} jus. Ar viešbutyje dar yra laisvų kambarių?\nPaulius'
+  ],
+  cards: ['Palangoje', 'prie', 'su', 'bet', 'už', 'iki', 'pas', 'kad', 'apie'],
+  why: ['gyvename kur? → prie pat jūros', 'viešbutis su kuo? → su baseinu', 'oras geras, bet vanduo šaltas', 'ačiū už ką? → už laišką', 'dirbu iki kada? → iki penktadienio', 'atvažiuosiu pas ką? → pas jus']
+},
+r10: {
+  ask: 'Ką vyras sako moteriai?', who: ['Moteris', 'Vyras'],
+  q: [
+    'Rytoj keliamės penktą. Ar jau susidėjai daiktus?',
+    'Puiku. O kur mūsų pasai?',
+    'Gerai. Kaip važiuosime į oro uostą? Autobusai taip anksti nevažiuoja.',
+    'Šaunuolis! Ar žiūrėjai, koks oras bus Romoje?',
+    'Tai gerai, turėsiu daugiau vietos lagamine. O kas maitins mūsų katę?',
+    'Kokia ji gera! Ką jai parvešime?',
+    'Gera mintis. O dabar eikime miegoti.'
+  ],
+  opts: [
+    'Kalbėjau su kaimyne. Ji ateis kiekvieną vakarą.',
+    'Ne, viešbutyje baseino nėra.',
+    'Beveik. Lagaminas jau stovi prie durų.',
+    'Užsakiau taksi. Jis atvažiuos pusę šešių.',
+    'Taip, bus šilta ir saulėta. Striukių mums nereikės.',
+    'Gal itališko sūrio? Ji labai jį mėgsta.',
+    'Mano kuprinėje. Ten yra ir bilietai.'
+  ],
+  a: [2, 6, 3, 4, 0, 5]
+},
+r11: {
+  kind: 'ad',
+  t: [
+    ['VIEŠBUTIS „CENTRAS“', 'Šiuolaikinis viešbutis, 5 minutės nuo traukinių stoties. 80 kambarių, restoranas ir sporto salė. Pusryčiai – nuo 6 iki 11 val. Registratūra dirba visą parą. Automobilio vieta – 10 eurų už naktį. Su gyvūnais, deja, negalima.'],
+    ['KEMPINGAS „PRIE EŽERO“', 'Vieta palapinėms ir nameliams tarp miško ir ežero. Yra dušai, bendra virtuvė ir vieta laužui. Galima išsinuomoti valtį arba dviratį. Dirbame nuo gegužės iki rugsėjo. Restorano nėra, bet netoli yra parduotuvė.'],
+    ['SVEČIŲ NAMAI „PAS GENUTĘ“', 'Maži, jaukūs namai senamiestyje, tik 6 kambariai. Šeimininkė Genutė kiekvieną rytą kepa blynus. Gyvūnai laukiami! Mokėti galima tik grynaisiais pinigais. Prašome atvykti iki 20 val., nes vėliau šeimininkė miega.']
+  ],
+  ex: ['Čia galima sportuoti salėje.', 0],
+  items: [
+    ['Žiemą čia apsistoti negalima.', 1],
+    ['Čia galima atvažiuoti su šunimi.', 2],
+    ['Čia galima atvykti ir naktį.', 0],
+    ['Čia negalima mokėti kortele.', 2],
+    ['Čia svečiai gali patys gaminti maistą.', 1],
+    ['Čia reikia mokėti už automobilio vietą.', 0]
+  ]
+},
+r12: {
+  l: [
+    'Labas, Eglute,\nsveikinimai {0} Romos! Gyvename mažame viešbutyje, {1} yra netoli centro. Vakar buvome prie jūros. Nuo viešbučio {2} jūros – tik trisdešimt kilometrų. Šiandien einu pirkti dovanų: {3} tau parvežti?\nEmilija',
+    'Miela Emilija,\nlabai gražios nuotraukos! Man nieko nereikia, tik viską papasakok, {4} grįši. Pasiimk į lėktuvą striukę, {5} čia šalta ir lyja. Aš pasitiksiu tave oro uoste. Tavo katė miega tavo lovoje ir laukia, {6} tu grįši.\nEglutė'
+  ],
+  gaps: [['iš'], ['kuris'], ['iki', 'ligi'], ['ką', 'ko'], ['kai', 'kada'], ['nes', 'kadangi', 'mat'], ['kada', 'kol']],
+  why: ['viešbutis, kuris yra netoli centro', 'nuo viešbučio iki jūros', 'ką parvežti? → dovaną', 'papasakok kada? → kai grįši', 'kodėl striukę? → nes šalta ir lyja', 'laukia, kada tu grįši']
+},
+r13: {
+  ex: { q: 'Traukinys Vilnius–Kaunas vėluoja 25 minutes.', o: ['Traukinys atvyks anksčiau.', 'Traukinio reikės palaukti.', 'Traukinio šiandien nebus.'], a: 1 },
+  items: [
+    { q: 'Bilietus pirkite kasoje arba internetu. Vairuotojas bilietų neparduoda.', o: ['Autobuse bilieto nusipirkti negalima.', 'Bilietą reikia pirkti iš vairuotojo.', 'Internetu bilietų nėra.'], a: 0 },
+    { q: 'Vida, aš jau oro uoste. Mano lagaminas neatvyko! Palauk manęs, dar kalbu su darbuotojais. Pavelas', lead: 'Vida turi', o: ['ieškoti lagamino.', 'važiuoti namo.', 'laukti Pavelo.'], a: 2 },
+    { q: 'Iš kambario prašome išeiti iki 11 val. Lagaminus galite palikti pas mus.', o: ['Į kambarį galima įeiti vienuoliktą valandą.', 'Po vienuoliktos kambaryje būti negalima.', 'Lagaminų viešbutyje palikti negalima.'], a: 1 },
+    { q: 'Gatvė uždaryta, vyksta remontas. Į centrą važiuokite per tiltą.', o: ['Tiltas uždarytas.', 'Į centrą nuvažiuoti negalima.', 'Į centrą reikia važiuoti kitu keliu.'], a: 2 },
+    { q: 'Dviračių nuoma: pirma valanda – 5 Eur, kiekviena kita – 2 Eur. Reikia turėti pasą.', o: ['Kas nori išsinuomoti dviratį, turi parodyti pasą.', 'Antra valanda kainuoja brangiau.', 'Visa diena kainuoja 5 eurus.'], a: 0 },
+    { q: 'Labas, tėti! Jau atvažiavome. Vaikai miegojo visą kelią. Rytoj parašysiu daugiau. Rasa', o: ['Kelionėje vaikai garsiai žaidė.', 'Rasa dar važiuoja.', 'Rasa su vaikais jau yra vietoje.'], a: 2 }
+  ]
+},
+r14: {
+  text: `Miela Barbora,
+sveikinimai iš Talino! Mes čia {0} jau trečią dieną. Į Taliną {1} autobusu, kelionė truko beveik devynias valandas. Viešbutis nedidelis, bet švarus. Pro langą {2} senamiestį.
+Vakar visą dieną lijo, todėl vaikščiojome su {3}. Paskui mažoje kavinėje gėrėme karštą šokoladą. Šiandien oras daug {4}: šviečia saulė, todėl plauksime laivu į salą.
+Nupirkau tau dovaną, bet nesakysiu, kokią. Namo {5} sekmadienį. Ar gali mane pasitikti {6}? Autobusas atvyks dešimtą valandą vakaro.
+Indrė`,
+  gaps: [
+    [['esame', 'turime', 'einame'], 0],
+    [['atskridome', 'atplaukėme', 'atvažiavome'], 2, 'autobusu → atvažiavome'],
+    [['matome', 'girdime', 'rašome'], 0, 'pro langą matome'],
+    [['lagaminais', 'skėčiais', 'šaukštais'], 1, 'lijo → su skėčiais'],
+    [['blogesnis', 'geresnis', 'šaltesnis'], 1, 'vakar lijo, o šiandien šviečia saulė → oras geresnis'],
+    [['grįšime', 'gyvensime', 'pamiršime'], 0, 'namo grįšime'],
+    [['uoste', 'viešbutyje', 'stotyje'], 2, 'autobusas atvyksta į stotį → pasitikti stotyje']
+  ]
+},
+w3: {
+  pic: 'P37', task: 'Paveikslėlyje matote savo draugės gimtadienį. Parašykite žinutę draugui, kuris neatėjo',
+  bullets: ['kas švenčia ir kiek jai metų', 'kur vyksta šventė', 'kas yra ant stalo', 'ką veikia draugai'],
+  model: 'Labas, Dariau! Šiandien Ievos gimtadienis, jai trisdešimt metų. Švenčiame jos bute. Ant stalo yra tortas su žvakėmis, pica ir vaisiai. Draugai dovanoja dovanas ir šypsosi. Visiems linksma! Gaila, kad sergi.'
 },
 s1: ['Kokiose šalyse jau buvote?', 'Kuo dažniausiai važiuojate į darbą?', 'Kur norėtumėte keliauti? Kodėl?', 'Ką pasiimate į kelionę?', 'Ar jums labiau patinka keliauti su šeima, ar su draugais? Kodėl?'],
 s2: { pics: ['P08', 'P15a'], topic: 'keliones', q: ['Kur atostogavote praėjusią vasarą?', 'Kokį transportą labiausiai mėgstate? Kodėl?', 'Kokias gražias vietas Lietuvoje matėte?'], ask: ['Ar jūs mėgstate keliauti?', 'Kur jūs atostogausite kitais metais?'] },

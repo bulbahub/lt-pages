@@ -155,6 +155,15 @@ r7: {
     { q: 'Kai perkame mažiau,', o: ['turime daugiau draugų.', 'daugiau dirbame.', 'namuose yra daugiau vietos.'], a: 2 }
   ]
 },
+r8: {
+  title: 'Kaip atsirado džinsai?',
+  text: `Šiandien džinsus turi beveik {0} žmogus. Bet seniau tai buvo tik darbo drabužis. 1873 metais Amerikoje prekybininkas Levis Strausas ir siuvėjas Džeikobas Deivisas pradėjo siūti {1} kelnes.
+
+Kelnes pirko darbininkai, {2} reikėjo patogių drabužių. Jos turėjo kelias {3}, todėl {4} buvo lengva nešiotis įrankius. Vėliau džinsus pradėjo nešioti ir moterys, ir vaikai. Jaunimas matė džinsus kine ir norėjo tokių pačių.
+
+Po {5} metų džinsus jau nešiojo visas pasaulis. Dabar jie būna mėlyni, juodi, balti ir net {6}. Kai kurie žmonės su džinsais eina ir į darbą, ir į teatrą.`,
+  gaps: [[['kiekvienas', 'kiekvieną', 'kiekvieno'], 0, 'turi kas? → kiekvienas žmogus'], [['tvirtos', 'tvirtas', 'tvirtų'], 1, 'siūti kokias kelnes? → tvirtas'], [['kurie', 'kuriuos', 'kuriems'], 2, 'reikėjo kam? darbininkams → kuriems'], [['kišenės', 'kišenes', 'kišenių'], 1, 'turėjo ką? → kelias kišenes'], [['vyrams', 'vyrai', 'vyrus'], 0, 'lengva kam? → vyrams'], [['šimtas', 'šimtą', 'šimto'], 2, 'po ko? → po šimto metų'], [['raudoni', 'raudonus', 'raudonų'], 0, 'džinsai būna kokie? → raudoni']]
+},
 w1: {
   icon: '💳', ad: ['Gaukite parduotuvės „Mada“ kortelę!', 'Su kortele – 10 % nuolaida visoms prekėms.', 'Pirkėjo anketa: mada-kortele.lt'], title: 'PIRKĖJO ANKETA',
   q: ['Koks jūsų vardas, kokia pavardė?', 'Kada jūsų gimimo diena?', 'Kokie drabužiai jums patinka?', 'Koks jūsų drabužių dydis?', 'Kaip dažnai perkate drabužius?', 'Kur dažniau perkate: parduotuvėje ar internetu? Kodėl?'],
@@ -164,6 +173,130 @@ w2: {
   task: 'Jūs norite nupirkti dviratį vaikui.', what: 'skelbimą',
   bullets: ['kokio dviračio ieškote;', 'kiek galite mokėti;', 'kaip galima jums pranešti.'],
   model: 'Ieškau dviračio aštuonerių metų mergaitei. Dviratis gali būti senas, bet geras. Norėčiau raudonos arba geltonos spalvos. Galiu mokėti iki 100 eurų. Rašykite arba skambinkite telefonu +37061234567. Ivanas'
+},
+// Papildomos užduotys
+l5: {
+  about: 'šeimos pirkinius', q: 'Ką kas gavo?',
+  who: ['Mama', 'Tėtis', 'Jonukas', 'Kotryna', 'Močiutė', 'Senelis'],
+  opts: ['kuprinė', 'skėtis', 'batai', 'kepurė', 'suknelė', 'marškiniai', 'paltas'], a: [4, 2, 0, 6, 1, 3],
+  s: `M Na, mama, parodyk, ką šiandien nusipirkai!
+F Žiūrėk, tėti, kokia graži suknelė! Ir visai nebrangi. O ką nusipirkai tu?
+M Aš norėjau marškinių, bet neradau savo dydžio. Todėl nusipirkau batus. Jie labai patogūs.
+F Geri batai! O ką nupirkai Jonukui? Jam reikia kepurės.
+M Kepurę jis jau turi. Aš jam nupirkau kuprinę, nes sena suplyšo.
+F Teisingai, rugsėjį jis eis į mokyklą. O kur Kotryna?
+M Ji savo kambaryje, stovi prie veidrodžio. Ji pati išsirinko paltą. Jis brangus, bet labai šiltas.
+F Gerai, žiema bus šalta. Aš dar nupirkau dovaną močiutei: raudoną skėtį.
+M Puiku! Savo seną skėtį ji paliko autobuse. O seneliui?
+F Jis prašė nieko nepirkti. Bet parduotuvėje pamačiau gražią kepurę su nuolaida ir ją nupirkau.
+M Seneliui tikrai patiks!
+F Žinoma. O marškinių tu taip ir nenusipirkai?
+M Ne. Gal kitą savaitę nueisiu į kitą parduotuvę.`
+},
+l6: {
+  about: 'skelbimus parduotuvėje',
+  ex: ['Parduotuvė švenčia gimtadienį.', 1],
+  items: [
+    ['Batai šiandien kainuoja pigiau.', 0],
+    ['Už tortą mokėti nereikia.', 1],
+    ['Vaikai žaidimų kambaryje turi būti su tėvais.', 0],
+    ['Šiandien galima laimėti dviratį.', 1],
+    ['Šiandien parduotuvė užsidarys anksčiau.', 0]
+  ],
+  s: `M Mieli pirkėjai! Šiandien mūsų parduotuvei – dešimt metų. Švęskime kartu!
+F Tik šiandien visi vaikiški drabužiai kainuoja trisdešimt procentų pigiau. Batams nuolaidos nėra.
+M Antrame aukšte, prie kavinės, dvyliktą valandą visus vaišinsime tortu. Ateikite!
+F Vaikus kviečiame į žaidimų kambarį. Jie gali ten žaisti, kol jūs perkate. Vaikus prižiūri dvi auklės.
+M Penktą valandą vakaro prie durų bus loterija. Didžiausias prizas – dviratis! Neišmeskite čekio, be jo dalyvauti negalėsite.
+F Šiandien mūsų parduotuvė dirba ilgiau, iki vienuoliktos valandos vakaro.
+M Gerų pirkinių!`
+},
+r9: {
+  l: [
+    'Labas, Ramune,\nvakar nusipirkau {0} suknelę, {1} ji man per didelė. Gal tu jos nori? Ji žalia, {2} kišenėmis. Suknelė kainavo {3} dvidešimt eurų.\nVilma',
+    'Sveika, Vilma,\ntaip, labai noriu! Žalia spalva {4} tikrai tinka. Ar gali atnešti suknelę {5} darbą? Pinigus atiduosiu, {6} susitiksime.\nRamunė'
+  ],
+  cards: ['gražią', 'bet', 'su', 'apie', 'man', 'į', 'kai', 'prie', 'mane'],
+  why: ['suknelė graži, bet per didelė', 'suknelė su kuo? → su kišenėmis', 'kainavo apie dvidešimt eurų', 'tinka kam? → man', 'atnešti kur? → į darbą', 'atiduosiu kada? → kai susitiksime']
+},
+r10: {
+  ask: 'Ką pardavėja sako pirkėjui?', who: ['Pirkėjas', 'Pardavėja'],
+  q: [
+    'Laba diena. Ieškau dovanos žmonai.',
+    'Rankinių ji turi daug. Geriau šaliką.',
+    'Dažniausiai ji nešioja mėlynus drabužius.',
+    'Tikrai gražus! Ar jis vilnonis?',
+    'Gerai, pasakysiu žmonai. Kiek jis kainuoja?',
+    'Puiku, perku! O jeigu žmonai nepatiks?',
+    'Ačiū, čekio tikrai neišmesiu.'
+  ],
+  opts: [
+    'Taip, šimtas procentų vilnos. Skalbti jį reikia šaltame vandenyje.',
+    'Kokią spalvą ji mėgsta?',
+    'Keturiasdešimt eurų, bet šiandien turime nuolaidą – mokėsite trisdešimt du.',
+    'Laba diena. Gal norėtumėte šaliko arba rankinės?',
+    'Tokio dydžio batų, deja, jau neturime.',
+    'Tada siūlau šį: jis šviesiai mėlynas ir labai minkštas.',
+    'Galėsite jį pakeisti per dvi savaites. Tik turėkite čekį.'
+  ],
+  a: [3, 1, 5, 0, 2, 6]
+},
+r11: {
+  kind: 'ad',
+  t: [
+    ['KNYGYNAS „LAPAS“', 'Pas mus rasite naujų ir senų knygų, žemėlapių ir žaidimų. Šeštadieniais 11 val. aktorė skaito vaikams pasakas. Knygyne galima išgerti kavos. Jeigu knygos neturime, ją užsakysime ir parašysime jums žinutę. Sekmadieniais nedirbame.'],
+    ['BALDŲ PARDUOTUVĖ „KĖDĖ“', 'Stalai, spintos ir lovos iš lietuviško medžio. Baldus atvešime jums į namus. Perkate didelį virtuvės stalą? Keturias kėdes padovanosime! Parduotuvė yra už miesto, prie kelio į Kauną.'],
+    ['ELEKTRONIKOS PARDUOTUVĖ „LAIDAS“', 'Telefonai, kompiuteriai ir televizoriai. Sugedusį kompiuterį pataisysime per tris dienas. Už naują telefoną galite mokėti dalimis, po truputį kiekvieną mėnesį. Dirbame kasdien nuo 10 iki 22 val.']
+  ],
+  ex: ['Čia galima išgerti kavos.', 0],
+  items: [
+    ['Čia ne tik parduoda, bet ir taiso.', 2],
+    ['Čia galima gauti dovanų.', 1],
+    ['Čia nedirba vieną dieną per savaitę.', 0],
+    ['Čia nereikia mokėti visų pinigų iš karto.', 2],
+    ['Šeštadienį čia laukia vaikų.', 0],
+    ['Prekes atveža pirkėjui į namus.', 1]
+  ]
+},
+r12: {
+  l: [
+    'Sveika, Lina,\nvakar {0} mama buvome prekybos centre. Batai, {1} nusipirkau, labai gražūs. Tik namie pamačiau, {2} vienas batas didesnis už kitą! Vienas – trisdešimt aštunto dydžio, kitas – trisdešimt devinto. {3} man dabar daryti?\nSonata',
+    'Labas, Sonata,\nnesijaudink! Ar turi čekį? {4} čekio batų nepakeis. Nueik {5} parduotuvę šiandien, nes rytoj ji nedirba. Aš gerai pažįstu pardavėją Ritą. Tuoj paskambinsiu {6} ir viską paaiškinsiu.\nLina'
+  ],
+  gaps: [['su'], ['kuriuos'], ['kad', 'jog'], ['ką', 'kaip'], ['be'], ['į'], ['jai', 'ritai']],
+  why: ['batai, kuriuos nusipirkau', 'pamačiau, kad batas didesnis', 'ką daryti?', 'be čekio nepakeis', 'nueik kur? → į parduotuvę', 'paskambinsiu kam? Ritai → jai']
+},
+r13: {
+  ex: { q: 'Tik šiandien: perkate dvi prekes – trečia nemokamai!', o: ['Šiandien viskas nemokama.', 'Už tris prekes mokėsite kaip už dvi.', 'Galima pirkti tik dvi prekes.'], a: 1 },
+  items: [
+    { q: 'Prekes galima grąžinti per 14 dienų. Reikia turėti čekį.', o: ['Be čekio prekės grąžinti negalima.', 'Prekę galima grąžinti ir po mėnesio.', 'Čekį galima išmesti.'], a: 0 },
+    { q: 'Ši kasa nedirba. Prašome eiti į kitą kasą.', o: ['Parduotuvė uždaryta.', 'Mokėti reikia kitoje kasoje.', 'Šiandien galima mokėti tik kortele.'], a: 1 },
+    { q: 'Labas, Saule! Parduotuvėje yra tavo dydžio batų, bet tik rudų. Ar pirkti? Vaiva', o: ['Vaiva jau nupirko batus.', 'Saulei labai patinka rudi batai.', 'Vaiva laukia Saulės atsakymo.'], a: 2 },
+    { q: 'Nuo kovo 1 d. mūsų parduotuvės adresas naujas: Liepų g. 12.', o: ['Parduotuvė bus kitoje vietoje.', 'Kovo mėnesį parduotuvė nedirbs.', 'Parduotuvėje dirba dvylika žmonių.'], a: 0 },
+    { q: 'Jūsų siuntinys jau pašte. Pasiimkite jį per tris dienas.', o: ['Siuntinį atneš į namus.', 'Siuntinys atvyks po trijų dienų.', 'Siuntinio reikia nueiti į paštą.'], a: 2 },
+    { q: 'Matuotis galima ne daugiau kaip penkis drabužius iš karto.', o: ['Reikia nusipirkti penkis drabužius.', 'Dešimt suknelių iš karto matuotis negalima.', 'Drabužių matuotis negalima.'], a: 1 }
+  ]
+},
+r14: {
+  text: `Laba diena,
+prieš savaitę jūsų internetinėje parduotuvėje {0} mėlyną megztinį. Šiandien jį pagaliau {1}, bet turiu problemą. Megztinis yra ne mėlynas, o juodas, ir jo {2} man per mažas. Be to, nukrito viena {3}. Toks megztinis man {4}.
+Norėčiau gauti kitą megztinį. Jeigu mėlynų jau nėra, prašau grąžinti man {5}. Siunčiu jums nuotrauką.
+Laukiu jūsų {6}. Mano telefono numerį rasite užsakyme.
+Ivanas Petrovas`,
+  gaps: [
+    [['užsisakiau', 'pardaviau', 'pamečiau'], 0],
+    [['išsiunčiau', 'gavau', 'padovanojau'], 1, 'pirkau, o šiandien gavau'],
+    [['dydis', 'vardas', 'aukštas'], 0, 'per mažas → dydis'],
+    [['kojinė', 'spalva', 'saga'], 2, 'nuo megztinio gali nukristi saga'],
+    [['netinka', 'nekainuoja', 'nepadeda'], 0, 'per mažas → netinka'],
+    [['batus', 'draugus', 'pinigus'], 2, 'kito megztinio nėra → grąžinti pinigus'],
+    [['klausimo', 'atsakymo', 'gimtadienio'], 1, 'rašau laišką ir laukiu atsakymo']
+  ]
+},
+w3: {
+  pic: 'P34', task: 'Paveikslėlyje matote savo naujus kaimynus. Parašykite draugei žinutę apie juos',
+  bullets: ['kiek jų yra', 'kur jie dabar yra', 'ką jie veikia', 'ar jie jums patinka'],
+  model: 'Sveika, Asta! Turiu naujų kaimynų. Tai du vaikinai ir dvi merginos. Dabar jie namie. Vieni žiūri filmą, o kiti balkone geria arbatą. Jie labai malonūs ir tylūs. Man jie patinka!'
 },
 s1: ['Kur dažniausiai perkate maistą?', 'Kokie drabužiai jums patinka?', 'Kokiais drabužiais šiandien apsirengėte?', 'Ar mėgstate vaikščioti po parduotuves? Kodėl?', 'Ką paskutinį kartą pirkote internetu?'],
 s2: { pics: ['P29', 'A17'], topic: 'pirkinius', q: ['Kaip dažnai einate į parduotuvę?', 'Kas jūsų šeimoje perka maistą?', 'Ar jums patinka dideli prekybos centrai? Kodėl?'], ask: ['Kur jūs perkate drabužius?', 'Ar jums patinka pirkti internetu?'] },
